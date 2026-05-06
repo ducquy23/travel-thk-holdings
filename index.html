@@ -2477,7 +2477,8 @@
 			background: linear-gradient(90deg, #007BC2, #FFD700, #FF7F7F);
 			transform: scaleX(var(--prep-progress, 0));
 			transform-origin: left;
-			transition: transform 0.28s ease;
+			transition: transform 0.12s linear;
+			will-change: transform;
 		}
 
 		.prep-slider-status {
@@ -5515,6 +5516,7 @@
 		let prepAutoplayTimer = 0;
 		let prepResumeTimer = 0;
 		let prepAnimationFrame = 0;
+		let prepScrollFrame = 0;
 		let isPrepAnimating = false;
 		const prepCards = Array.from(prepStrip.querySelectorAll('.prep-mini-card'));
 		const shouldReduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -5590,12 +5592,25 @@
 			updatePrepActiveCard();
 		};
 
+		const requestPrepScrollUpdate = () => {
+			if (prepScrollFrame) {
+				return;
+			}
+
+			prepScrollFrame = window.requestAnimationFrame(() => {
+				prepScrollFrame = 0;
+				updatePrepScrollButtons();
+			});
+		};
+
 		const pausePrepAutoplay = () => {
 			window.clearTimeout(prepAutoplayTimer);
 			window.clearTimeout(prepResumeTimer);
 			window.cancelAnimationFrame(prepAnimationFrame);
+			window.cancelAnimationFrame(prepScrollFrame);
 			prepAutoplayTimer = 0;
 			prepAnimationFrame = 0;
+			prepScrollFrame = 0;
 			isPrepAnimating = false;
 			prepStrip.classList.remove('is-programmatic');
 		};
@@ -5746,7 +5761,7 @@
 		prepStrip.addEventListener('mouseleave', () => resumePrepAutoplaySoon(900));
 		prepStrip.addEventListener('focusin', pausePrepAutoplay);
 		prepStrip.addEventListener('focusout', () => resumePrepAutoplaySoon(900));
-		prepStrip.addEventListener('scroll', updatePrepScrollButtons, { passive: true });
+		prepStrip.addEventListener('scroll', requestPrepScrollUpdate, { passive: true });
 		window.addEventListener('resize', () => {
 			updatePrepScrollButtons();
 			pausePrepAutoplay();

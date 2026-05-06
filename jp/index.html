@@ -2477,7 +2477,8 @@
 			background: linear-gradient(90deg, #007BC2, #FFD700, #FF7F7F);
 			transform: scaleX(var(--prep-progress, 0));
 			transform-origin: left;
-			transition: transform 0.28s ease;
+			transition: transform 0.12s linear;
+			will-change: transform;
 		}
 
 		.prep-slider-status {
@@ -5447,22 +5448,23 @@
 	const itineraryTabs = document.querySelectorAll('[data-itinerary-tab]');
 	const itineraryPanels = document.querySelectorAll('[data-itinerary-panel]');
 	const prepStrip = document.querySelector('[data-prep-strip]');
-	const prepスクロールButtons = document.querySelectorAll('[data-prep-scroll]');
+	const prepScrollButtons = document.querySelectorAll('[data-prep-scroll]');
 	const prepProgress = document.querySelector('[data-prep-progress]');
 
 	if (prepStrip) {
 		let isPrepDragging = false;
 		let prepStartX = 0;
-		let prepStartスクロールLeft = 0;
+		let prepStartScrollLeft = 0;
 		let prepStartIndex = 0;
 		let prepAutoplayTimer = 0;
 		let prepResumeTimer = 0;
 		let prepAnimationFrame = 0;
+		let prepScrollFrame = 0;
 		let isPrepAnimating = false;
 		const prepCards = Array.from(prepStrip.querySelectorAll('.prep-mini-card'));
 		const shouldReduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-		const getPrepスクロールStep = () => {
+		const getPrepScrollStep = () => {
 			const firstCard = prepCards[0];
 
 			if (!firstCard) {
@@ -5488,8 +5490,8 @@
 
 		const getPrepCardTargetLeft = (index) => {
 			const card = prepCards[Math.min(Math.max(index, 0), prepCards.length - 1)];
-			const maxスクロールLeft = prepStrip.scrollWidth - prepStrip.clientWidth;
-			return Math.min(Math.max(card?.offsetLeft || 0, 0), maxスクロールLeft);
+			const maxScrollLeft = prepStrip.scrollWidth - prepStrip.clientWidth;
+			return Math.min(Math.max(card?.offsetLeft || 0, 0), maxScrollLeft);
 		};
 
 		const updatePrepActiveCard = () => {
@@ -5516,29 +5518,42 @@
 			});
 		};
 
-		const updatePrepスクロールButtons = () => {
-			const maxスクロールLeft = prepStrip.scrollWidth - prepStrip.clientWidth - 2;
+		const updatePrepScrollButtons = () => {
+			const maxScrollLeft = prepStrip.scrollWidth - prepStrip.clientWidth - 2;
 
-			prepスクロールButtons.forEach((button) => {
-				const direction = button.dataset.prepスクロール;
+			prepScrollButtons.forEach((button) => {
+				const direction = button.dataset.prepScroll;
 				button.disabled = direction === 'prev'
 					? prepStrip.scrollLeft <= 2
-					: prepStrip.scrollLeft >= maxスクロールLeft;
+					: prepStrip.scrollLeft >= maxScrollLeft;
 			});
 
-			const progress = maxスクロールLeft > 0
-				? Math.min(Math.max(prepStrip.scrollLeft / maxスクロールLeft, 0), 1)
+			const progress = maxScrollLeft > 0
+				? Math.min(Math.max(prepStrip.scrollLeft / maxScrollLeft, 0), 1)
 				: 0;
 			prepProgress?.style.setProperty('--prep-progress', progress.toFixed(3));
 			updatePrepActiveCard();
+		};
+
+		const requestPrepScrollUpdate = () => {
+			if (prepScrollFrame) {
+				return;
+			}
+
+			prepScrollFrame = window.requestAnimationFrame(() => {
+				prepScrollFrame = 0;
+				updatePrepScrollButtons();
+			});
 		};
 
 		const pausePrepAutoplay = () => {
 			window.clearTimeout(prepAutoplayTimer);
 			window.clearTimeout(prepResumeTimer);
 			window.cancelAnimationFrame(prepAnimationFrame);
+			window.cancelAnimationFrame(prepScrollFrame);
 			prepAutoplayTimer = 0;
 			prepAnimationFrame = 0;
+			prepScrollFrame = 0;
 			isPrepAnimating = false;
 			prepStrip.classList.remove('is-programmatic');
 		};
@@ -5549,7 +5564,7 @@
 				: 1 - Math.pow(-2 * progress + 2, 3) / 2;
 		};
 
-		const animatePrepスクロールTo = (targetLeft, onComplete) => {
+		const animatePrepScrollTo = (targetLeft, onComplete) => {
 			const startLeft = prepStrip.scrollLeft;
 			const distance = targetLeft - startLeft;
 			const duration = Math.min(Math.max(Math.abs(distance) * 2.2, 620), 980);
@@ -5595,11 +5610,11 @@
 					return;
 				}
 
-				const maxスクロールLeft = prepStrip.scrollWidth - prepStrip.clientWidth;
-				const nextLeft = prepStrip.scrollLeft + getPrepスクロールStep();
-				const targetLeft = nextLeft >= maxスクロールLeft - 8 ? 0 : Math.min(nextLeft, maxスクロールLeft);
+				const maxScrollLeft = prepStrip.scrollWidth - prepStrip.clientWidth;
+				const nextLeft = prepStrip.scrollLeft + getPrepScrollStep();
+				const targetLeft = nextLeft >= maxScrollLeft - 8 ? 0 : Math.min(nextLeft, maxScrollLeft);
 
-				animatePrepスクロールTo(targetLeft, () => queueNextPrepSlide());
+				animatePrepScrollTo(targetLeft, () => queueNextPrepSlide());
 			}, delay);
 		};
 
@@ -5621,11 +5636,11 @@
 			prepResumeTimer = window.setTimeout(startPrepAutoplay, delay);
 		};
 
-		prepスクロールButtons.forEach((button) => {
+		prepScrollButtons.forEach((button) => {
 			button.addEventListener('click', () => {
 				pausePrepAutoplay();
-				const direction = button.dataset.prepスクロール === 'prev' ? -1 : 1;
-				animatePrepスクロールTo(getPrepCardTargetLeft(getClosestPrepIndex() + direction));
+				const direction = button.dataset.prepScroll === 'prev' ? -1 : 1;
+				animatePrepScrollTo(getPrepCardTargetLeft(getClosestPrepIndex() + direction));
 				resumePrepAutoplaySoon();
 			});
 		});
@@ -5643,7 +5658,7 @@
 
 			isPrepDragging = true;
 			prepStartX = event.clientX;
-			prepStartスクロールLeft = prepStrip.scrollLeft;
+			prepStartScrollLeft = prepStrip.scrollLeft;
 			prepStartIndex = getClosestPrepIndex();
 			prepStrip.classList.add('is-dragging');
 			prepStrip.setPointerCapture(event.pointerId);
@@ -5655,7 +5670,7 @@
 			}
 
 			event.preventDefault();
-			prepStrip.scrollLeft = prepStartスクロールLeft - (event.clientX - prepStartX);
+			prepStrip.scrollLeft = prepStartScrollLeft - (event.clientX - prepStartX);
 		});
 
 		const stopPrepDrag = (event) => {
@@ -5671,12 +5686,12 @@
 			}
 
 			const dragDistance = event.type === 'pointercancel' ? 0 : event.clientX - prepStartX;
-			const swipeThreshold = Math.min(Math.max(getPrepスクロールStep() * 0.22, 36), 64);
+			const swipeThreshold = Math.min(Math.max(getPrepScrollStep() * 0.22, 36), 64);
 			const targetIndex = Math.abs(dragDistance) >= swipeThreshold
 				? prepStartIndex + (dragDistance < 0 ? 1 : -1)
 				: getClosestPrepIndex();
 
-			animatePrepスクロールTo(getPrepCardTargetLeft(targetIndex));
+			animatePrepScrollTo(getPrepCardTargetLeft(targetIndex));
 			resumePrepAutoplaySoon();
 		};
 
@@ -5689,13 +5704,13 @@
 		prepStrip.addEventListener('mouseleave', () => resumePrepAutoplaySoon(900));
 		prepStrip.addEventListener('focusin', pausePrepAutoplay);
 		prepStrip.addEventListener('focusout', () => resumePrepAutoplaySoon(900));
-		prepStrip.addEventListener('scroll', updatePrepスクロールButtons, { passive: true });
+		prepStrip.addEventListener('scroll', requestPrepScrollUpdate, { passive: true });
 		window.addEventListener('resize', () => {
-			updatePrepスクロールButtons();
+			updatePrepScrollButtons();
 			pausePrepAutoplay();
 			resumePrepAutoplaySoon(900);
 		});
-		updatePrepスクロールButtons();
+		updatePrepScrollButtons();
 		startPrepAutoplay();
 	}
 
