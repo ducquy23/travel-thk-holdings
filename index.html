@@ -5,6 +5,13 @@
 <head>
 	<meta charset="utf-8" />
 	<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+	<title>Company's Travel 2026 | THK Holding Việt Nam</title>
+	<meta name="description"
+		content="Cẩm nang du lịch nội bộ THK Holding Việt Nam 2026: thời gian tập trung, lịch trình, lưu trú, chuẩn bị hành lý và kênh hỗ trợ." />
+	<link rel="icon" type="image/png" href="images/logo_company.png" />
+	<link rel="apple-touch-icon" href="images/logo_company.png" />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 	<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 	<link
 		href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;family=Epilogue:wght@400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Be+Vietnam+Pro:wght@400;500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
@@ -1314,6 +1321,14 @@
 			animation: itineraryPanelIn 0.58s cubic-bezier(0.22, 1, 0.36, 1) both;
 		}
 
+		.itinerary-track {
+			display: grid;
+			grid-template-columns: 36px minmax(0, 1fr);
+			column-gap: 8px;
+			row-gap: 20px;
+			padding-left: 0 !important;
+		}
+
 		@keyframes itineraryPanelIn {
 			from {
 				opacity: 0;
@@ -1379,6 +1394,7 @@
 		}
 
 		.itinerary-card {
+			grid-column: 2;
 			position: relative;
 			overflow: hidden;
 			background: rgba(255, 255, 255, 0.92);
@@ -1446,7 +1462,11 @@
 		}
 
 		.itinerary-node {
-			position: relative;
+			position: relative !important;
+			left: auto !important;
+			top: auto !important;
+			grid-column: 1;
+			align-self: start;
 			z-index: 2;
 			animation: itineraryNodePulse 2.8s ease-in-out infinite;
 		}
@@ -2866,6 +2886,16 @@
 				box-shadow: none;
 			}
 
+			#home .hero-script {
+				font-size: clamp(2.9rem, 13vw, 4.15rem);
+				line-height: 0.92;
+				white-space: nowrap;
+			}
+
+			#home .hero-script span {
+				font-size: clamp(2.7rem, 12vw, 3.65rem);
+			}
+
 			.bottom-guide-nav .grid {
 				grid-template-columns: repeat(6, minmax(0, 1fr));
 				padding-left: 0.4rem;
@@ -3740,7 +3770,7 @@
 			}
 
 			.itinerary-track {
-				padding-left: 3rem !important;
+				padding-left: 0 !important;
 			}
 
 			.itinerary-card {
@@ -3769,14 +3799,14 @@
 			id="home">
 			<div class="hero-scroll-progress"></div>
 			<div class="hero-media absolute inset-0 z-0">
-				<img alt="Biển đảo Nha Trang" class="hero-slide"
-					src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=2200&q=86" />
-				<img alt="Resort biển Nha Trang" class="hero-slide"
-					src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2200&q=86" />
-				<img alt="Vịnh biển xanh Nha Trang" class="hero-slide"
-					src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=2200&q=86" />
-				<img alt="Du lịch biển đảo mùa hè" class="hero-slide"
-					src="https://images.unsplash.com/photo-1520454974749-611b7248ffdb?auto=format&fit=crop&w=2200&q=86" />
+				<img alt="Biển đảo Nha Trang" class="hero-slide" fetchpriority="high" decoding="async"
+					src="images/photo-1540541338287-41700207dee6.avif" />
+				<img alt="Resort biển Nha Trang" class="hero-slide" loading="lazy" decoding="async"
+					src="images/photo-1507525428034-b723cf961d3e.avif" />
+				<img alt="Vịnh biển xanh Nha Trang" class="hero-slide" loading="lazy" decoding="async"
+					src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1400&q=76" />
+				<img alt="Du lịch biển đảo mùa hè" class="hero-slide" loading="lazy" decoding="async"
+					src="https://images.unsplash.com/photo-1520454974749-611b7248ffdb?auto=format&fit=crop&w=1400&q=76" />
 				<div class="absolute inset-0 bg-gradient-to-b from-background/10 via-background/15 to-background/45">
 				</div>
 				<div class="hero-scroll-shade absolute inset-0 bg-primary"></div>
@@ -3803,7 +3833,7 @@
 			</div>
 			<!-- Wavy Bottom Transition -->
 			<div class="absolute bottom-0 left-0 w-full overflow-hidden leading-[0]">
-				<svg class="relative block w-[150%] h-[40px]" preserveaspectratio="none" viewbox="0 0 1200 120">
+				<svg class="relative block w-[150%] h-[40px]" preserveAspectRatio="none" viewBox="0 0 1200 120">
 					<path
 						d="M0,64L48,80C96,96,192,128,288,128C384,128,480,96,576,80C672,64,768,64,864,80C960,96,1056,128,1152,128C1248,128,1344,96,1392,80L1440,64L1440,120L1392,120C1344,120,1248,120,1152,120C1056,120,960,120,864,120C768,120,672,120,576,120C480,120,384,120,288,120C192,120,96,120,48,120L0,120Z"
 						fill="#E3F2FD"></path>
@@ -3833,23 +3863,26 @@
 				</div>
 				<div
 					class="logistics-motion mb-8 rounded-[1.5rem] border border-white/70 bg-white/65 p-1.5 shadow-[0_14px_42px_rgba(0,71,119,0.12)] backdrop-blur-xl">
-					<div class="grid grid-cols-2 gap-1">
+					<div class="grid grid-cols-2 gap-1" role="tablist" aria-label="Chọn chiều di chuyển">
 						<button
 							class="logistics-tab is-active flex items-center justify-center gap-2 rounded-2xl py-4 font-label-lg text-xs uppercase tracking-wider"
-							data-logistics-tab="outbound" type="button">
+							data-logistics-tab="outbound" type="button" role="tab" aria-selected="true"
+							aria-controls="logistics-panel-outbound" id="logistics-tab-outbound">
 							<span class="material-symbols-outlined text-base"
 								data-icon="flight_takeoff">flight_takeoff</span>
 							Chiều đi
 						</button>
 						<button
 							class="logistics-tab flex items-center justify-center gap-2 rounded-2xl py-4 font-label-lg text-xs uppercase tracking-wider"
-							data-logistics-tab="return" type="button">
+							data-logistics-tab="return" type="button" role="tab" aria-selected="false"
+							aria-controls="logistics-panel-return" id="logistics-tab-return">
 							<span class="material-symbols-outlined text-base" data-icon="flight_land">flight_land</span>
 							Chiều về
 						</button>
 					</div>
 				</div>
-				<div class="logistics-panel is-active" data-logistics-panel="outbound">
+				<div class="logistics-panel is-active" data-logistics-panel="outbound" role="tabpanel"
+					id="logistics-panel-outbound" aria-labelledby="logistics-tab-outbound">
 					<div class="space-y-5">
 						<div class="logistics-card logistics-motion rounded-[2rem] p-6">
 							<div class="relative z-10">
@@ -3960,7 +3993,8 @@
 						</div>
 					</div>
 				</div>
-				<div class="logistics-panel" data-logistics-panel="return">
+				<div class="logistics-panel" data-logistics-panel="return" role="tabpanel"
+					id="logistics-panel-return" aria-labelledby="logistics-tab-return" hidden>
 					<div class="space-y-5">
 						<div class="logistics-card rounded-[2rem] p-6">
 							<div class="relative z-10">
@@ -4121,7 +4155,7 @@
 			</div>
 			<!-- Wavy Divider -->
 			<div class="absolute -bottom-1 left-0 w-full overflow-hidden leading-[0] z-20">
-				<svg class="relative block w-[150%] h-[40px]" preserveaspectratio="none" viewbox="0 0 1200 120">
+				<svg class="relative block w-[150%] h-[40px]" preserveAspectRatio="none" viewBox="0 0 1200 120">
 					<path
 						d="M0,64L120,58.7C240,53,480,43,720,48C960,53,1200,75,1320,85.3L1440,96L1440,120L1320,120C1200,120,960,120,720,120C480,120,240,120,120,120L0,120Z"
 						fill="#F0F8FF"></path>
@@ -4244,12 +4278,12 @@
 								</div>
 							</div>
 						</div>
-						<button
+						<a href="https://www.amianaresort.com/" target="_blank" rel="noopener noreferrer"
 							class="mt-6 flex w-full items-center justify-center gap-2 rounded-2xl border-2 border-primary/20 bg-white py-4 text-xs font-black uppercase tracking-widest text-primary transition-all hover:bg-primary hover:text-white">
 							Xem chi tiết lưu trú
 							<span class="material-symbols-outlined text-sm"
 								data-icon="arrow_forward">arrow_forward</span>
-						</button>
+						</a>
 					</div>
 				</div>
 			</div>
@@ -4327,10 +4361,12 @@
 					</div>
 				</div>
 			</div>
-			<div class="itinerary-tabs relative z-10 mb-8 flex gap-3 px-6 pb-3 no-scrollbar">
+			<div class="itinerary-tabs relative z-10 mb-8 flex gap-3 px-6 pb-3 no-scrollbar" role="tablist"
+				aria-label="Chọn ngày trong lịch trình">
 				<button
 					class="itinerary-tab is-active min-w-[118px] rounded-2xl bg-white px-5 py-4 text-left text-primary border border-primary/10"
-					data-itinerary-tab="day1" type="button">
+					data-itinerary-tab="day1" type="button" role="tab" aria-selected="true"
+					aria-controls="itinerary-panel-day1" id="itinerary-tab-day1">
 					<span class="block font-label-lg text-xs uppercase tracking-widest">Ngày 1</span>
 					<span
 						class="itinerary-tab-date mt-1 block text-[10px] font-bold uppercase tracking-wider text-on-surface-variant">06
@@ -4338,7 +4374,8 @@
 				</button>
 				<button
 					class="itinerary-tab min-w-[118px] rounded-2xl bg-white px-5 py-4 text-left text-primary border border-primary/10 shadow-sm"
-					data-itinerary-tab="day2" type="button">
+					data-itinerary-tab="day2" type="button" role="tab" aria-selected="false"
+					aria-controls="itinerary-panel-day2" id="itinerary-tab-day2">
 					<span class="block font-label-lg text-xs uppercase tracking-widest">Ngày 2</span>
 					<span
 						class="itinerary-tab-date mt-1 block text-[10px] font-bold uppercase tracking-wider text-on-surface-variant">07
@@ -4346,7 +4383,8 @@
 				</button>
 				<button
 					class="itinerary-tab min-w-[118px] rounded-2xl bg-white px-5 py-4 text-left text-primary border border-primary/10 shadow-sm"
-					data-itinerary-tab="day3" type="button">
+					data-itinerary-tab="day3" type="button" role="tab" aria-selected="false"
+					aria-controls="itinerary-panel-day3" id="itinerary-tab-day3">
 					<span class="block font-label-lg text-xs uppercase tracking-widest">Ngày 3</span>
 					<span
 						class="itinerary-tab-date mt-1 block text-[10px] font-bold uppercase tracking-wider text-on-surface-variant">08
@@ -4354,7 +4392,8 @@
 				</button>
 				<button
 					class="itinerary-tab min-w-[118px] rounded-2xl bg-white px-5 py-4 text-left text-primary border border-primary/10 shadow-sm"
-					data-itinerary-tab="day4" type="button">
+					data-itinerary-tab="day4" type="button" role="tab" aria-selected="false"
+					aria-controls="itinerary-panel-day4" id="itinerary-tab-day4">
 					<span class="block font-label-lg text-xs uppercase tracking-widest">Ngày 4</span>
 					<span
 						class="itinerary-tab-date mt-1 block text-[10px] font-bold uppercase tracking-wider text-on-surface-variant">09
@@ -4362,7 +4401,8 @@
 				</button>
 			</div>
 			<div class="relative z-10 px-6">
-				<div class="itinerary-panel is-active" data-itinerary-panel="day1">
+				<div class="itinerary-panel is-active" data-itinerary-panel="day1" role="tabpanel"
+					id="itinerary-panel-day1" aria-labelledby="itinerary-tab-day1">
 					<div
 						class="itinerary-spotlight mb-6 rounded-[2rem] p-6 text-white shadow-[0_20px_52px_rgba(0,123,194,0.2)]">
 						<div class="itinerary-sticker">
@@ -4424,7 +4464,8 @@
 						</div>
 					</div>
 				</div>
-				<div class="itinerary-panel" data-itinerary-panel="day2">
+				<div class="itinerary-panel" data-itinerary-panel="day2" role="tabpanel"
+					id="itinerary-panel-day2" aria-labelledby="itinerary-tab-day2" hidden>
 					<div
 						class="itinerary-spotlight mb-6 rounded-[2rem] p-6 text-white shadow-[0_20px_52px_rgba(0,123,194,0.2)]">
 						<p class="text-[10px] font-black uppercase tracking-[0.22em] text-tertiary">Ngày đội nhóm</p>
@@ -4459,7 +4500,8 @@
 						</div>
 					</div>
 				</div>
-				<div class="itinerary-panel" data-itinerary-panel="day3">
+				<div class="itinerary-panel" data-itinerary-panel="day3" role="tabpanel"
+					id="itinerary-panel-day3" aria-labelledby="itinerary-tab-day3" hidden>
 					<div
 						class="itinerary-spotlight mb-6 rounded-[2rem] p-6 text-white shadow-[0_20px_52px_rgba(0,123,194,0.2)]">
 						<p class="text-[10px] font-black uppercase tracking-[0.22em] text-tertiary">Ngày khám phá</p>
@@ -4494,7 +4536,8 @@
 						</div>
 					</div>
 				</div>
-				<div class="itinerary-panel" data-itinerary-panel="day4">
+				<div class="itinerary-panel" data-itinerary-panel="day4" role="tabpanel"
+					id="itinerary-panel-day4" aria-labelledby="itinerary-tab-day4" hidden>
 					<div
 						class="itinerary-spotlight mb-6 rounded-[2rem] p-6 text-white shadow-[0_20px_52px_rgba(0,123,194,0.2)]">
 						<p class="text-[10px] font-black uppercase tracking-[0.22em] text-tertiary">Ngày khởi hành</p>
@@ -5091,7 +5134,7 @@
 						</div>
 						<div class="grid grid-cols-2 gap-3">
 							<a class="support-chip rounded-2xl bg-white/10 p-4 text-center border border-white/12"
-								href="#">
+								href="https://zalo.me/0901234567" target="_blank" rel="noopener noreferrer">
 								<span class="material-symbols-outlined text-2xl text-tertiary"
 									data-icon="forum">forum</span>
 								<p class="mt-2 text-[10px] font-black uppercase tracking-wider text-white">Group Zalo
@@ -5163,7 +5206,7 @@
 							</div>
 						</a>
 						<a class="flex items-center justify-between bg-white/10 backdrop-blur-xl p-6 rounded-[1.5rem] border border-white/20 hover:bg-white/20 transition-all"
-							href="#">
+							href="https://zalo.me/0901234567" target="_blank" rel="noopener noreferrer">
 							<div class="text-left">
 								<p class="text-[10px] uppercase tracking-widest text-white/70 mb-1">Group Zalo</p>
 								<p class="font-label-lg text-xl">Tham gia nhóm</p>
@@ -5300,11 +5343,15 @@
 				const selectedPanel = tab.dataset.logisticsTab;
 
 				logisticsTabs.forEach((item) => {
-					item.classList.toggle('is-active', item === tab);
+					const isSelected = item === tab;
+					item.classList.toggle('is-active', isSelected);
+					item.setAttribute('aria-selected', String(isSelected));
 				});
 
 				logisticsPanels.forEach((panel) => {
-					panel.classList.toggle('is-active', panel.dataset.logisticsPanel === selectedPanel);
+					const isActive = panel.dataset.logisticsPanel === selectedPanel;
+					panel.classList.toggle('is-active', isActive);
+					panel.toggleAttribute('hidden', !isActive);
 				});
 			});
 		});
@@ -5604,11 +5651,15 @@
 				const selectedPanel = tab.dataset.itineraryTab;
 
 				itineraryTabs.forEach((item) => {
-					item.classList.toggle('is-active', item === tab);
+					const isSelected = item === tab;
+					item.classList.toggle('is-active', isSelected);
+					item.setAttribute('aria-selected', String(isSelected));
 				});
 
 				itineraryPanels.forEach((panel) => {
-					panel.classList.toggle('is-active', panel.dataset.itineraryPanel === selectedPanel);
+					const isActive = panel.dataset.itineraryPanel === selectedPanel;
+					panel.classList.toggle('is-active', isActive);
+					panel.toggleAttribute('hidden', !isActive);
 				});
 
 				const activePanel = document.querySelector(`[data-itinerary-panel="${selectedPanel}"]`);
@@ -5723,7 +5774,7 @@
 			const distance = Math.min(Math.max(-rect.top, 0), rect.height);
 			const progress = distance / rect.height;
 			heroSection.style.setProperty('--hero-progress', progress.toFixed(3));
-			bottomNav?.classList.toggle('is-hidden', progress < 0.72);
+			bottomNav?.classList.toggle('is-hidden', progress < 0.24);
 			heroFrameRequested = false;
 		};
 
@@ -5757,7 +5808,7 @@
 			let animationFrame = 0;
 			let lastBurst = 0;
 			let burstCount = 0;
-			const maxBursts = 9;
+			const maxBursts = window.matchMedia('(pointer: coarse)').matches ? 4 : 9;
 
 			const resizeFireworks = () => {
 				const ratio = window.devicePixelRatio || 1;
