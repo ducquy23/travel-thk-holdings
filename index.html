@@ -882,6 +882,91 @@
 			animation: logisticsPanelIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
 		}
 
+		@media (min-width: 1024px) {
+			#logistics .logistics-tabs-wrap {
+				max-width: 860px;
+				margin-left: auto;
+				margin-right: auto;
+				margin-bottom: 2.25rem;
+				border-radius: 1.5rem;
+				padding: 0.55rem;
+				background: rgba(255, 255, 255, 0.82);
+				border-color: rgba(0, 123, 194, 0.14);
+				box-shadow: 0 18px 46px rgba(0, 71, 119, 0.12);
+			}
+
+			#logistics .logistics-tabs-wrap .grid {
+				gap: 0.55rem;
+			}
+
+			#logistics .logistics-tab {
+				min-height: 56px;
+				border-radius: 1.15rem;
+				font-size: 0.78rem;
+				letter-spacing: 0.12em;
+			}
+
+			.logistics-panels {
+				max-width: 1120px;
+				margin-left: auto;
+				margin-right: auto;
+			}
+
+			.logistics-panel.is-active > .space-y-5 {
+				display: grid;
+				gap: 1.5rem;
+			}
+
+			.logistics-panel.is-active > .space-y-5 > :not([hidden]) ~ :not([hidden]) {
+				margin-top: 0;
+				margin-bottom: 0;
+			}
+
+			.logistics-panel[data-logistics-panel="outbound"].is-active > .space-y-5 {
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+				align-items: stretch;
+			}
+
+			.logistics-panel[data-logistics-panel="outbound"].is-active .logistics-card {
+				display: flex;
+				min-height: 365px;
+				padding: 1.55rem;
+			}
+
+			.logistics-panel[data-logistics-panel="outbound"].is-active .logistics-card > .relative.z-10 {
+				display: flex;
+				width: 100%;
+				flex-direction: column;
+			}
+
+			.logistics-panel[data-logistics-panel="outbound"].is-active .logistics-bus-lane,
+			.logistics-panel[data-logistics-panel="outbound"].is-active .logistics-flight-lane {
+				flex: 1 1 auto;
+				min-height: 4.8rem;
+			}
+
+			.logistics-panel[data-logistics-panel="outbound"].is-active .logistics-flight-lane {
+				margin-top: 0.6rem;
+				margin-bottom: 0.35rem;
+			}
+
+			.logistics-panel[data-logistics-panel="outbound"].is-active .mt-5.grid.grid-cols-2,
+			.logistics-panel[data-logistics-panel="outbound"].is-active .mt-5.flex.items-start {
+				margin-top: 1.15rem;
+			}
+
+			.logistics-panel[data-logistics-panel="return"].is-active > .space-y-5 {
+				max-width: 760px;
+				margin-left: auto;
+				margin-right: auto;
+			}
+
+			.logistics-card {
+				height: 100%;
+				box-shadow: 0 24px 58px rgba(0, 71, 119, 0.12);
+			}
+		}
+
 		@keyframes logisticsPanelIn {
 			from {
 				opacity: 0;
@@ -4199,7 +4284,7 @@
 				<h2 class="font-headline-md text-3xl text-primary mt-4">Thời gian &amp; Địa điểm</h2>
 			</div>
 			<div
-					class="logistics-motion mb-8 rounded-[1.5rem] border border-white/70 bg-white/65 p-1.5 shadow-[0_14px_42px_rgba(0,71,119,0.12)] backdrop-blur-xl">
+					class="logistics-tabs-wrap logistics-motion mb-8 rounded-[1.5rem] border border-white/70 bg-white/65 p-1.5 shadow-[0_14px_42px_rgba(0,71,119,0.12)] backdrop-blur-xl">
 				<div class="grid grid-cols-2 gap-1" role="tablist" aria-label="Chọn chiều di chuyển">
 					<button
 							class="logistics-tab is-active flex items-center justify-center gap-2 rounded-2xl py-4 font-label-lg text-xs uppercase tracking-wider"
@@ -4218,6 +4303,7 @@
 					</button>
 				</div>
 			</div>
+			<div class="logistics-panels">
 			<div class="logistics-panel is-active" data-logistics-panel="outbound" role="tabpanel"
 				 id="logistics-panel-outbound" aria-labelledby="logistics-tab-outbound">
 				<div class="space-y-5">
@@ -4380,6 +4466,7 @@
 						</div>
 					</div>
 				</div>
+			</div>
 			</div>
 			<div class="hidden">
 				<div class="text-center mb-10">
@@ -5594,7 +5681,6 @@
 				<span class="nav-label">Hỗ trợ</span>
 			</a>
 		</div>
-		<a class="desktop-nav-cta" href="#guide" data-section="guide">Liên hệ hỗ trợ</a>
 		<div class="desktop-language-switch" aria-label="Chọn ngôn ngữ">
 			<a class="is-active" href="./" lang="vi" aria-current="page">VI</a>
 			<a href="jp/" lang="ja">JP</a>
