@@ -1,0 +1,5912 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ja">
+
+<head>
+	<meta charset="utf-8" />
+	<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+	<title>Company's Travel 2026 | THK Holding Vietnam</title>
+	<meta name="description"
+		content="THK Holding Vietnam 2026 社内旅行ガイド：集合時間、旅程、宿泊、荷物準備、サポート窓口をまとめています。" />
+	<link rel="icon" type="image/png" href="../images/logo_company.png" />
+	<link rel="apple-touch-icon" href="../images/logo_company.png" />
+	<link rel="alternate" hreflang="vi" href="../" />
+	<link rel="alternate" hreflang="ja" href="./" />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;family=Epilogue:wght@400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Be+Vietnam+Pro:wght@400;500&amp;family=Noto+Sans+JP:wght@400;500;700;900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+		rel="stylesheet" />
+	<script id="tailwind-config">
+		tailwind.config = {
+			darkMode: "class",
+			theme: {
+				extend: {
+					"colors": {
+						"primary": "#007BC2", // Bright Ocean Blue
+						"secondary": "#FF7F7F", // Coral Pink
+						"tertiary": "#FFD700", // Sun-kissed Yellow
+						"background": "#F7FCFF", // Airy ocean tint
+						"surface": "#FFFFFF",
+						"on-primary": "#ffffff",
+						"on-background": "#12324A",
+						"on-surface": "#12324A",
+						"on-surface-variant": "#516375",
+						"outline": "#71787E",
+						"outline-variant": "#D6E9F6",
+						"surface-container-low": "#EFF9FF",
+						"surface-container": "#E2F4FF",
+						"surface-container-high": "#D0ECFF",
+						"error": "#BA1A1A"
+					},
+					"borderRadius": {
+						"DEFAULT": "0.25rem",
+						"lg": "1rem",
+						"xl": "1.5rem",
+						"2xl": "2rem",
+						"3xl": "2.5rem",
+						"full": "9999px"
+					},
+					"spacing": {
+						"margin-desktop": "80px",
+						"section-gap": "80px",
+						"margin-mobile": "20px",
+						"gutter": "24px",
+						"unit": "8px"
+					},
+					"fontFamily": {
+						"display-lg": ["Epilogue"],
+						"body-md": ["Noto Sans JP", "Plus Jakarta Sans"],
+						"headline-lg": ["Noto Sans JP", "Epilogue"],
+						"body-lg": ["Noto Sans JP", "Plus Jakarta Sans"],
+						"headline-md": ["Noto Sans JP", "Epilogue"],
+						"accent-hand": ["Be Vietnam Pro"],
+						"label-lg": ["Noto Sans JP", "Plus Jakarta Sans"]
+					},
+					"fontSize": {
+						"display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+						"body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+						"headline-lg": ["40px", { "lineHeight": "1.2", "fontWeight": "600" }],
+						"body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+						"headline-md": ["28px", { "lineHeight": "1.3", "fontWeight": "600" }],
+						"accent-hand": ["20px", { "lineHeight": "1.2", "fontWeight": "500" }],
+						"label-lg": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }]
+					}
+				},
+			},
+		}
+	</script>
+	<style>
+		.material-symbols-outlined {
+			font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+			display: inline-block;
+			vertical-align: middle;
+		}
+
+		.no-scrollbar::-webkit-scrollbar {
+			display: none;
+		}
+
+		.no-scrollbar {
+			-ms-overflow-style: none;
+			scrollbar-width: none;
+		}
+
+		.wavy-bg {
+			background-image: radial-gradient(#00477722 0.5px, transparent 0.5px);
+			background-size: 20px 20px;
+			opacity: 0.3;
+		}
+
+		.hero-pattern {
+			background-color: #F7FCFF;
+			background-image: repeating-radial-gradient(circle at 0 0, transparent 0, #F7FCFF 10px), repeating-linear-gradient(#E8F7FF55, #E8F7FF);
+		}
+
+		@keyframes float {
+			0% {
+				transform: translateY(0px);
+			}
+
+			50% {
+				transform: translateY(-10px);
+			}
+
+			100% {
+				transform: translateY(0px);
+			}
+		}
+
+		.animate-float {
+			animation: float 3s ease-in-out infinite;
+		}
+
+		.hero-script {
+			font-family: "Caveat", "Comic Sans MS", cursive;
+			color: #ffffff;
+			letter-spacing: 0.04em;
+			text-shadow:
+				0 5px 12px rgba(0, 29, 53, 0.48),
+				0 2px 2px rgba(0, 29, 53, 0.42);
+		}
+
+		.hero-readable {
+			color: #ffffff;
+			text-shadow:
+				0 3px 10px rgba(0, 29, 53, 0.58),
+				0 1px 2px rgba(0, 29, 53, 0.45);
+		}
+
+		.hero-slide {
+			position: absolute;
+			inset: 0;
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			opacity: 0;
+			transform: scale(1.06);
+			animation: heroSlide 28s ease-in-out infinite;
+		}
+
+		.hero-slide:nth-child(1) {
+			animation-delay: 0s;
+		}
+
+		.hero-slide:nth-child(2) {
+			animation-delay: 7s;
+		}
+
+		.hero-slide:nth-child(3) {
+			animation-delay: 14s;
+		}
+
+		.hero-slide:nth-child(4) {
+			animation-delay: 21s;
+		}
+
+		@keyframes heroSlide {
+			0% {
+				opacity: 0;
+				transform: scale(1.06) translateX(0);
+			}
+
+			7%,
+			25% {
+				opacity: 1;
+			}
+
+			32%,
+			100% {
+				opacity: 0;
+				transform: scale(1.14) translateX(-10px);
+			}
+		}
+
+		:root {
+			--guide-width: 600px;
+			--brand-gradient:
+				radial-gradient(circle at 85% 30%, rgba(255, 200, 120, 0.35), transparent 35%),
+				radial-gradient(circle at 0% 50%, rgba(34, 211, 238, 0.35), transparent 40%),
+				linear-gradient(90deg, #9FD6DF 0%, #E1D2BB 140%);
+		}
+
+		body {
+			background:
+				radial-gradient(circle at 18% 20%, rgba(255, 215, 0, 0.24), transparent 28%),
+				radial-gradient(circle at 82% 34%, rgba(255, 127, 127, 0.22), transparent 30%),
+				linear-gradient(115deg, #0b6fb3 0%, #0e86d4 24%, #3fae9f 64%, #d8d1a1 100%);
+		}
+
+		.bg-primary {
+			background: var(--brand-gradient) !important;
+		}
+
+		.hover\:bg-primary:hover {
+			background: var(--brand-gradient) !important;
+		}
+
+		.guide-frame {
+			width: min(100%, var(--guide-width));
+			min-height: 100vh;
+			margin: 0 auto;
+			position: relative;
+			overflow: hidden;
+			padding-bottom: 86px;
+			background: #F7FCFF;
+			box-shadow: 0 28px 80px rgba(0, 29, 53, 0.18);
+		}
+
+		.fireworks-canvas {
+			position: fixed;
+			inset: 0;
+			z-index: 100;
+			width: 100%;
+			height: 100%;
+			pointer-events: none;
+			opacity: 1;
+			transition: opacity 0.8s ease;
+		}
+
+		.fireworks-canvas.is-finished {
+			opacity: 0;
+		}
+
+		.guide-header {
+			left: 50%;
+			transform: translateX(-50%);
+			width: min(100%, var(--guide-width));
+		}
+
+		.bottom-guide-nav {
+			position: fixed;
+			left: 50%;
+			bottom: 0;
+			z-index: 60;
+			width: min(100%, var(--guide-width));
+			opacity: 1;
+			transform: translate3d(-50%, 0, 0);
+			background: rgba(255, 255, 255, 0.96);
+			border-top: 1px solid rgba(0, 123, 194, 0.16);
+			box-shadow: 0 -16px 40px rgba(0, 71, 119, 0.16);
+			backdrop-filter: blur(18px);
+			transition:
+				opacity 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+				transform 0.56s cubic-bezier(0.22, 1, 0.36, 1),
+				filter 0.48s ease;
+			will-change: opacity, transform;
+		}
+
+		.bottom-guide-nav .nav-item {
+			color: #7b8794;
+			transition: color 0.38s cubic-bezier(0.22, 1, 0.36, 1), transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+		}
+
+		.bottom-guide-nav .nav-item .material-symbols-outlined {
+			transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.32s ease;
+		}
+
+		.bottom-guide-nav .nav-item span:not(.material-symbols-outlined) {
+			transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
+		}
+
+		.bottom-guide-nav .nav-label {
+			line-height: 1.15;
+			text-align: center;
+		}
+
+		.bottom-guide-nav .nav-item.is-active {
+			color: #007BC2;
+			transform: translateY(-2px);
+		}
+
+		.bottom-guide-nav .nav-item.is-active .material-symbols-outlined {
+			background: var(--brand-gradient);
+			background-clip: text;
+			-webkit-background-clip: text;
+			color: transparent;
+			transform: translateY(-1px) scale(1.08);
+			opacity: 1;
+		}
+
+		.bottom-guide-nav .nav-item.is-active span:not(.material-symbols-outlined) {
+			transform: translateY(-1px);
+			opacity: 1;
+		}
+
+		@media (hover: hover) and (pointer: fine) {
+			.bottom-guide-nav .nav-item:hover {
+				color: #007BC2;
+				transform: translateY(-2px);
+			}
+
+			.bottom-guide-nav .nav-item:hover .material-symbols-outlined {
+				background: var(--brand-gradient);
+				background-clip: text;
+				-webkit-background-clip: text;
+				color: transparent;
+				transform: translateY(-1px) scale(1.08);
+				opacity: 1;
+			}
+		}
+
+		.bottom-guide-nav .nav-home {
+			margin-top: 0;
+		}
+
+		.bottom-guide-nav .nav-home-button {
+			width: auto;
+			height: auto;
+			background: transparent;
+			box-shadow: none;
+			border: 0;
+		}
+
+		.bottom-guide-nav .nav-home.is-active .nav-home-button,
+		.bottom-guide-nav .nav-home:hover .nav-home-button {
+			background: transparent;
+		}
+
+		.bottom-guide-nav.is-hidden {
+			opacity: 0;
+			filter: blur(6px);
+			pointer-events: none;
+			transform: translate3d(-50%, calc(100% + 18px), 0) scale(0.98);
+		}
+
+		.reveal-motion {
+			opacity: 0;
+			transform: translateY(34px) scale(0.98);
+			filter: blur(8px);
+			transition:
+				opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+				transform 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+				filter 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+			transition-delay: var(--motion-delay, 0ms);
+		}
+
+		.reveal-motion.motion-left {
+			transform: translateX(-42px) rotate(-1.5deg) scale(0.98);
+		}
+
+		.reveal-motion.motion-right {
+			transform: translateX(42px) rotate(1.5deg) scale(0.98);
+		}
+
+		.reveal-motion.motion-pop {
+			transform: translateY(18px) scale(0.9);
+		}
+
+		.reveal-motion.is-visible {
+			opacity: 1;
+			transform: translate(0, 0) rotate(0) scale(1);
+			filter: blur(0);
+		}
+
+		#home {
+			--hero-progress: 0;
+			isolation: isolate;
+		}
+
+		.hero-scroll-progress {
+			position: absolute;
+			top: 0;
+			left: 0;
+			z-index: 30;
+			width: 100%;
+			height: 4px;
+			background: linear-gradient(90deg, #ff7f7f, #ffd700, #00a8d8);
+			transform: scaleX(var(--hero-progress));
+			transform-origin: left;
+			opacity: calc(0.25 + var(--hero-progress) * 0.75);
+		}
+
+		.hero-media {
+			transform: translateY(calc(var(--hero-progress) * -42px)) scale(calc(1 + var(--hero-progress) * 0.1));
+			transform-origin: center top;
+			will-change: transform;
+		}
+
+		.hero-scroll-shade {
+			opacity: calc(var(--hero-progress) * 0.34);
+		}
+
+		.hero-content {
+			transform: translateY(calc(var(--hero-progress) * -92px)) scale(calc(1 - var(--hero-progress) * 0.06));
+			opacity: calc(1 - var(--hero-progress) * 1.15);
+			filter: blur(calc(var(--hero-progress) * 7px));
+			will-change: transform, opacity, filter;
+		}
+
+		.language-switch {
+			position: fixed;
+			top: 16px;
+			right: calc((100vw - min(100%, var(--guide-width))) / 2 + 16px);
+			z-index: 70;
+			display: inline-flex;
+			align-items: center;
+			gap: 6px;
+			border-radius: 9999px;
+			border: 1px solid rgba(255, 255, 255, 0.42);
+			background: rgba(255, 255, 255, 0.72);
+			padding: 6px;
+			box-shadow: 0 12px 28px rgba(0, 71, 119, 0.14);
+			backdrop-filter: blur(14px);
+		}
+
+		.language-switch a {
+			border-radius: 9999px;
+			padding: 7px 10px;
+			color: #007BC2;
+			font-size: 10px;
+			font-weight: 900;
+			letter-spacing: 0.08em;
+			text-transform: uppercase;
+		}
+
+		.language-switch a.is-active {
+			background: var(--brand-gradient);
+			color: #ffffff;
+			box-shadow: 0 8px 18px rgba(0, 71, 119, 0.16);
+		}
+
+		.hero-scroll-cue {
+			transform: translate(-50%, calc(var(--hero-progress) * 52px));
+			opacity: calc(0.72 - var(--hero-progress) * 0.72);
+			will-change: transform, opacity;
+		}
+
+		#home .relative.z-10>* {
+			animation: heroContentIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+		}
+
+		#home .relative.z-10>*:nth-child(2) {
+			animation-delay: 0.14s;
+		}
+
+		#home .relative.z-10>*:nth-child(3) {
+			animation-delay: 0.28s;
+		}
+
+		#home .relative.z-10>*:nth-child(4) {
+			animation-delay: 0.42s;
+		}
+
+		#logistics {
+			isolation: isolate;
+			background:
+				linear-gradient(180deg, rgba(247, 252, 255, 0.92), rgba(226, 244, 255, 0.96)),
+				radial-gradient(circle at 18% 18%, rgba(255, 215, 0, 0.25), transparent 30%),
+				radial-gradient(circle at 88% 24%, rgba(255, 127, 127, 0.22), transparent 26%);
+		}
+
+		.logistics-aura {
+			position: absolute;
+			inset: 0;
+			overflow: hidden;
+			pointer-events: none;
+			z-index: 0;
+		}
+
+		.logistics-aura::before,
+		.logistics-aura::after {
+			content: "";
+			position: absolute;
+			width: 280px;
+			height: 280px;
+			border-radius: 9999px;
+			filter: blur(36px);
+			opacity: 0.34;
+			animation: logisticsDrift 10s ease-in-out infinite;
+		}
+
+		.logistics-aura::before {
+			left: -120px;
+			top: 90px;
+			background: #ffd700;
+		}
+
+		.logistics-aura::after {
+			right: -140px;
+			bottom: 90px;
+			background: #00a8d8;
+			animation-delay: -4s;
+		}
+
+		.logistics-sky-decor {
+			position: absolute;
+			inset: 0;
+			z-index: 1;
+			pointer-events: none;
+			overflow: hidden;
+		}
+
+		.logistics-cloud {
+			position: absolute;
+			width: 84px;
+			height: 28px;
+			border-radius: 9999px;
+			background: rgba(255, 255, 255, 0.64);
+			box-shadow:
+				24px -10px 0 rgba(255, 255, 255, 0.48),
+				46px 2px 0 rgba(255, 255, 255, 0.42);
+			filter: blur(0.2px);
+			animation: logisticsCloudDrift 18s linear infinite;
+		}
+
+		.logistics-cloud.cloud-one {
+			left: -120px;
+			top: 132px;
+		}
+
+		.logistics-cloud.cloud-two {
+			left: -160px;
+			top: 438px;
+			transform: scale(0.72);
+			animation-duration: 23s;
+			animation-delay: -7s;
+		}
+
+		@keyframes logisticsCloudDrift {
+			to {
+				transform: translateX(calc(var(--guide-width) + 220px));
+			}
+		}
+
+		.logistics-sparkle {
+			position: absolute;
+			width: 7px;
+			height: 7px;
+			border-radius: 9999px;
+			background: #FFD700;
+			opacity: 0.82;
+			animation: logisticsSparkle 2.8s ease-in-out infinite;
+		}
+
+		.logistics-sparkle.sparkle-one {
+			left: 18%;
+			top: 108px;
+		}
+
+		.logistics-sparkle.sparkle-two {
+			right: 18%;
+			top: 168px;
+			width: 5px;
+			height: 5px;
+			background: #FF7F7F;
+			animation-delay: -0.9s;
+		}
+
+		.logistics-sparkle.sparkle-three {
+			left: 72%;
+			top: 362px;
+			width: 6px;
+			height: 6px;
+			background: #00A8D8;
+			animation-delay: -1.7s;
+		}
+
+		@keyframes logisticsSparkle {
+
+			0%,
+			100% {
+				transform: scale(0.65);
+				opacity: 0.32;
+			}
+
+			50% {
+				transform: scale(1.3);
+				opacity: 1;
+			}
+		}
+
+		@keyframes logisticsDrift {
+
+			0%,
+			100% {
+				transform: translate3d(0, 0, 0) scale(1);
+			}
+
+			50% {
+				transform: translate3d(24px, -28px, 0) scale(1.12);
+			}
+		}
+
+		.logistics-tab {
+			position: relative;
+			overflow: hidden;
+			color: #007BC2;
+			transition: color 0.28s ease, transform 0.28s ease, background 0.28s ease;
+		}
+
+		.logistics-tab::after {
+			content: "";
+			position: absolute;
+			inset: 6px;
+			z-index: -1;
+			border-radius: 1rem;
+			background: var(--brand-gradient);
+			opacity: 0;
+			transform: scale(0.9);
+			transition: opacity 0.28s ease, transform 0.28s ease;
+		}
+
+		.logistics-tab.is-active {
+			color: #ffffff;
+			transform: translateY(-1px);
+		}
+
+		.logistics-tab.is-active::after {
+			opacity: 1;
+			transform: scale(1);
+			box-shadow: 0 14px 30px rgba(159, 214, 223, 0.34);
+		}
+
+		.logistics-tab.is-active::before {
+			content: "";
+			position: absolute;
+			inset: 0;
+			z-index: 0;
+			background: linear-gradient(110deg, transparent 0%, rgba(255, 255, 255, 0.32) 44%, transparent 64%);
+			transform: translateX(-120%);
+			animation: logisticsTabShimmer 2.6s ease-in-out infinite;
+		}
+
+		.logistics-tab>* {
+			position: relative;
+			z-index: 1;
+		}
+
+		@keyframes logisticsTabShimmer {
+			60% {
+				transform: translateX(-120%);
+			}
+
+			100% {
+				transform: translateX(120%);
+			}
+		}
+
+		.logistics-panel {
+			display: none;
+		}
+
+		.logistics-panel.is-active {
+			display: block;
+			animation: logisticsPanelIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+		}
+
+		@keyframes logisticsPanelIn {
+			from {
+				opacity: 0;
+				transform: translateY(18px) scale(0.98);
+				filter: blur(8px);
+			}
+
+			to {
+				opacity: 1;
+				transform: translateY(0) scale(1);
+				filter: blur(0);
+			}
+		}
+
+		.logistics-card {
+			position: relative;
+			overflow: visible;
+			border: 1px solid rgba(0, 123, 194, 0.12);
+			background:
+				linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(247, 252, 255, 0.92)),
+				linear-gradient(135deg, rgba(0, 123, 194, 0.08), rgba(255, 127, 127, 0.08));
+			box-shadow: 0 18px 50px rgba(0, 71, 119, 0.12);
+		}
+
+		.logistics-card::after {
+			content: "";
+			position: absolute;
+			inset: 0;
+			z-index: 0;
+			border-radius: inherit;
+			border: 1px solid rgba(255, 255, 255, 0.65);
+			box-shadow: inset 0 0 0 1px rgba(0, 168, 216, 0.08);
+			animation: logisticsCardGlow 3.8s ease-in-out infinite;
+			pointer-events: none;
+		}
+
+		@keyframes logisticsCardGlow {
+
+			0%,
+			100% {
+				opacity: 0.34;
+			}
+
+			50% {
+				opacity: 0.9;
+			}
+		}
+
+		.logistics-card::before {
+			content: "";
+			position: absolute;
+			inset: 0;
+			z-index: 0;
+			background: linear-gradient(105deg, transparent 0%, rgba(255, 255, 255, 0.68) 45%, transparent 62%);
+			transform: translateX(-120%);
+			animation: logisticsShine 5.5s ease-in-out infinite;
+		}
+
+		@keyframes logisticsShine {
+
+			0%,
+			58% {
+				transform: translateX(-120%);
+			}
+
+			82%,
+			100% {
+				transform: translateX(120%);
+			}
+		}
+
+		.logistics-route-line {
+			background-image: linear-gradient(90deg, rgba(255, 127, 127, 0.28) 50%, transparent 0);
+			background-size: 14px 1px;
+			animation: logisticsRoute 1.1s linear infinite;
+		}
+
+		@keyframes logisticsRoute {
+			to {
+				background-position: 14px 0;
+			}
+		}
+
+		.logistics-pin {
+			animation: logisticsPulse 2.4s ease-in-out infinite;
+		}
+
+		#logistics.is-section-visible .logistics-pin {
+			animation:
+				logisticsPulse 2.4s ease-in-out infinite,
+				logisticsPinWiggle 4.6s ease-in-out infinite;
+		}
+
+		@keyframes logisticsPinWiggle {
+
+			0%,
+			100% {
+				rotate: 0deg;
+			}
+
+			42% {
+				rotate: -4deg;
+			}
+
+			52% {
+				rotate: 4deg;
+			}
+
+			62% {
+				rotate: -2deg;
+			}
+		}
+
+		@keyframes logisticsPulse {
+
+			0%,
+			100% {
+				transform: scale(1);
+				box-shadow: 0 0 0 0 rgba(0, 123, 194, 0.24);
+			}
+
+			50% {
+				transform: scale(1.04);
+				box-shadow: 0 0 0 10px rgba(0, 123, 194, 0);
+			}
+		}
+
+		#stay {
+			position: relative;
+			overflow: hidden;
+			background:
+				linear-gradient(180deg, #F7FCFF 0%, #FFFFFF 46%, #F0F8FF 100%),
+				radial-gradient(circle at 20% 18%, rgba(255, 127, 127, 0.16), transparent 28%),
+				radial-gradient(circle at 82% 34%, rgba(0, 123, 194, 0.14), transparent 30%);
+			isolation: isolate;
+		}
+
+		.stay-wave {
+			position: absolute;
+			inset: auto -20% 0;
+			height: 180px;
+			background:
+				linear-gradient(90deg, rgba(0, 123, 194, 0.12), rgba(255, 215, 0, 0.12), rgba(255, 127, 127, 0.12));
+			clip-path: polygon(0 40%, 12% 34%, 25% 48%, 40% 30%, 56% 44%, 72% 28%, 88% 40%, 100% 30%, 100% 100%, 0 100%);
+			opacity: 0.8;
+			animation: stayWave 8s ease-in-out infinite;
+			z-index: -1;
+		}
+
+		@keyframes stayWave {
+
+			0%,
+			100% {
+				transform: translateX(0) translateY(0);
+			}
+
+			50% {
+				transform: translateX(-24px) translateY(12px);
+			}
+		}
+
+		.stay-card {
+			position: relative;
+			overflow: hidden;
+			border: 1px solid rgba(0, 123, 194, 0.12);
+			background: rgba(255, 255, 255, 0.9);
+			box-shadow: 0 24px 64px rgba(0, 71, 119, 0.14);
+		}
+
+		.stay-card::after {
+			content: "";
+			position: absolute;
+			inset: 0;
+			pointer-events: none;
+			background: linear-gradient(125deg, transparent 0%, rgba(255, 255, 255, 0.58) 44%, transparent 62%);
+			transform: translateX(-120%);
+			animation: stayShine 6.5s ease-in-out infinite;
+		}
+
+		@keyframes stayShine {
+
+			0%,
+			60% {
+				transform: translateX(-120%);
+			}
+
+			85%,
+			100% {
+				transform: translateX(120%);
+			}
+		}
+
+		.stay-photo {
+			transform: scale(1.04);
+			transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+		}
+
+		.stay-card:hover .stay-photo {
+			transform: scale(1.1);
+		}
+
+		.stay-sparkle,
+		.stay-bubble {
+			position: absolute;
+			z-index: 2;
+			pointer-events: none;
+		}
+
+		.stay-sparkle {
+			width: 8px;
+			height: 8px;
+			border-radius: 9999px;
+			background: #FFD700;
+			box-shadow: 0 0 18px rgba(255, 215, 0, 0.5);
+			animation: staySparkle 2.6s ease-in-out infinite;
+		}
+
+		.stay-sparkle.sparkle-a {
+			left: 20px;
+			top: 132px;
+		}
+
+		.stay-sparkle.sparkle-b {
+			right: 26px;
+			top: 108px;
+			width: 6px;
+			height: 6px;
+			background: #FF7F7F;
+			animation-delay: -0.8s;
+		}
+
+		.stay-sparkle.sparkle-c {
+			right: 112px;
+			bottom: 88px;
+			width: 7px;
+			height: 7px;
+			background: #7FE7FF;
+			animation-delay: -1.5s;
+		}
+
+		@keyframes staySparkle {
+
+			0%,
+			100% {
+				transform: scale(0.6) rotate(0deg);
+				opacity: 0.35;
+			}
+
+			50% {
+				transform: scale(1.35) rotate(90deg);
+				opacity: 1;
+			}
+		}
+
+		.stay-bubble {
+			border-radius: 9999px;
+			border: 1px solid rgba(255, 255, 255, 0.62);
+			background: var(--bubble-color, rgba(255, 255, 255, 0.32));
+			box-shadow: 0 0 18px var(--bubble-glow, rgba(255, 255, 255, 0.32));
+			backdrop-filter: blur(2px);
+			animation: stayBubbleRise 5.8s ease-in-out infinite;
+		}
+
+		.stay-bubble.bubble-a {
+			left: 34px;
+			bottom: 74px;
+			width: 18px;
+			height: 18px;
+			--bubble-color: rgba(255, 215, 0, 0.68);
+			--bubble-glow: rgba(255, 215, 0, 0.5);
+		}
+
+		.stay-bubble.bubble-b {
+			right: 74px;
+			bottom: 112px;
+			width: 13px;
+			height: 13px;
+			--bubble-color: rgba(255, 127, 127, 0.7);
+			--bubble-glow: rgba(255, 127, 127, 0.48);
+			animation-delay: -1.8s;
+		}
+
+		.stay-bubble.bubble-c {
+			left: 46%;
+			bottom: 62px;
+			width: 10px;
+			height: 10px;
+			--bubble-color: rgba(0, 168, 216, 0.72);
+			--bubble-glow: rgba(0, 168, 216, 0.5);
+			animation-delay: -3s;
+		}
+
+		.stay-bubble.bubble-d {
+			left: 18%;
+			top: 66px;
+			width: 12px;
+			height: 12px;
+			--bubble-color: rgba(139, 92, 246, 0.68);
+			--bubble-glow: rgba(139, 92, 246, 0.48);
+			animation-delay: -0.9s;
+		}
+
+		.stay-bubble.bubble-e {
+			right: 22%;
+			top: 46px;
+			width: 9px;
+			height: 9px;
+			--bubble-color: rgba(52, 211, 153, 0.7);
+			--bubble-glow: rgba(52, 211, 153, 0.5);
+			animation-delay: -2.4s;
+		}
+
+		.stay-bubble.bubble-f {
+			right: 34px;
+			bottom: 154px;
+			width: 16px;
+			height: 16px;
+			--bubble-color: rgba(251, 113, 133, 0.72);
+			--bubble-glow: rgba(251, 113, 133, 0.48);
+			animation-delay: -4s;
+		}
+
+		@keyframes stayBubbleRise {
+
+			0%,
+			100% {
+				transform: translateY(0) scale(0.9);
+				opacity: 0.45;
+			}
+
+			50% {
+				transform: translateY(-22px) scale(1.12);
+				opacity: 0.9;
+			}
+		}
+
+		.stay-room-key {
+			position: absolute;
+			right: 16px;
+			bottom: -22px;
+			z-index: 4;
+			display: flex;
+			align-items: center;
+			gap: 8px;
+			padding: 10px 12px;
+			border-radius: 18px;
+			background: rgba(255, 255, 255, 0.92);
+			color: #007BC2;
+			border: 1px solid rgba(0, 123, 194, 0.12);
+			box-shadow: 0 16px 34px rgba(0, 71, 119, 0.16);
+			backdrop-filter: blur(12px);
+			animation: stayKeyFloat 3.8s ease-in-out infinite;
+		}
+
+		@keyframes stayKeyFloat {
+
+			0%,
+			100% {
+				transform: translateY(0) rotate(-2deg);
+			}
+
+			50% {
+				transform: translateY(-8px) rotate(2deg);
+			}
+		}
+
+		.stay-time-card {
+			position: relative;
+			overflow: hidden;
+			transition: transform 0.3s ease, box-shadow 0.3s ease;
+		}
+
+		.stay-time-card::after {
+			content: "";
+			position: absolute;
+			inset: 0;
+			background: linear-gradient(110deg, transparent, rgba(255, 255, 255, 0.72), transparent);
+			transform: translateX(-120%);
+			animation: stayTimeShine 4.4s ease-in-out infinite;
+		}
+
+		.stay-time-card:hover {
+			transform: translateY(-3px);
+			box-shadow: 0 14px 30px rgba(0, 71, 119, 0.12);
+		}
+
+		@keyframes stayTimeShine {
+			64% {
+				transform: translateX(-120%);
+			}
+
+			100% {
+				transform: translateX(120%);
+			}
+		}
+
+		.stay-chip {
+			transition: transform 0.28s ease, background 0.28s ease, box-shadow 0.28s ease;
+		}
+
+		.stay-chip:hover {
+			transform: translateY(-3px);
+			background: #ffffff;
+			box-shadow: 0 12px 28px rgba(0, 71, 119, 0.12);
+		}
+
+		.stay-floating-badge {
+			animation: stayBadgeFloat 3.6s ease-in-out infinite;
+		}
+
+		@keyframes stayBadgeFloat {
+
+			0%,
+			100% {
+				transform: translateY(0) rotate(-2deg);
+			}
+
+			50% {
+				transform: translateY(-8px) rotate(2deg);
+			}
+		}
+
+		.logistics-bus-lane,
+		.logistics-flight-lane {
+			position: relative;
+			left: auto;
+			right: auto;
+			top: auto;
+			pointer-events: none;
+			overflow: hidden;
+			z-index: 1;
+			height: 58px;
+			margin: -4px 0 18px;
+			border-radius: 9999px;
+		}
+
+		.logistics-bus-lane {
+			height: 58px;
+		}
+
+		.logistics-flight-lane {
+			height: 56px;
+			overflow: hidden;
+		}
+
+		.logistics-bus-lane::before,
+		.logistics-flight-lane::before {
+			content: "";
+			position: absolute;
+			left: 42px;
+			right: 42px;
+			top: 42%;
+			border-top: 1px dashed rgba(0, 123, 194, 0.18);
+		}
+
+		.logistics-flight-lane::before {
+			content: "";
+		}
+
+		.logistics-moving-bus,
+		.logistics-moving-plane {
+			position: absolute;
+			top: 50%;
+			display: block;
+			width: 34px;
+			height: 34px;
+			object-fit: contain;
+			filter: drop-shadow(0 12px 14px rgba(0, 71, 119, 0.18));
+			transform: translateY(-50%);
+			will-change: transform;
+		}
+
+		.logistics-moving-bus {
+			width: 94px;
+			height: 60px;
+			z-index: 2;
+			animation: busDriveAcross 10.5s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+		}
+
+		.logistics-moving-plane {
+			width: 92px;
+			height: 58px;
+			z-index: 90;
+			animation: planeFlyAcross 7.2s cubic-bezier(0.45, 0, 0.35, 1) infinite;
+		}
+
+		.logistics-smoke-image {
+			position: absolute;
+			top: 50%;
+			display: block;
+			width: 104px;
+			height: 70px;
+			object-fit: contain;
+			mix-blend-mode: screen;
+			opacity: 0;
+			pointer-events: none;
+			filter: contrast(1.18) brightness(1.08) drop-shadow(0 8px 10px rgba(0, 71, 119, 0.1));
+			will-change: transform, opacity;
+		}
+
+		.logistics-plane-smoke-image {
+			width: 92px;
+			height: 58px;
+			animation: planeSmokeImageAcross 7.2s cubic-bezier(0.45, 0, 0.35, 1) infinite;
+		}
+
+		.logistics-ticket-badge {
+			position: relative;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			width: 94px;
+			height: 56px;
+			filter: drop-shadow(0 12px 18px rgba(0, 71, 119, 0.16));
+			animation: logisticsTicketFloat 3.4s ease-in-out infinite;
+		}
+
+		.logistics-ticket-badge img {
+			position: absolute;
+			inset: 0;
+			width: 100%;
+			height: 100%;
+			object-fit: contain;
+		}
+
+		@keyframes logisticsTicketFloat {
+
+			0%,
+			100% {
+				transform: translateY(0) rotate(-2deg);
+			}
+
+			50% {
+				transform: translateY(-5px) rotate(2deg);
+			}
+		}
+
+		@keyframes busDriveAcross {
+			0% {
+				transform: translate3d(-96px, -68%, 0) scale(0.94);
+				opacity: 0;
+			}
+
+			10%,
+			90% {
+				opacity: 1;
+			}
+
+			25% {
+				transform: translate3d(calc(var(--guide-width) * 0.16), -69%, 0) scale(0.99);
+			}
+
+			50% {
+				transform: translate3d(calc(var(--guide-width) * 0.42), -68%, 0) scale(1);
+			}
+
+			75% {
+				transform: translate3d(calc(var(--guide-width) * 0.68), -69%, 0) scale(0.99);
+			}
+
+			100% {
+				transform: translate3d(calc(var(--guide-width) + 96px), -68%, 0) scale(0.94);
+				opacity: 0;
+			}
+		}
+
+		@keyframes planeFlyAcross {
+			0% {
+				transform: translate3d(-96px, -50%, 0) rotate(-5deg) scale(0.9);
+				opacity: 0;
+			}
+
+			12%,
+			88% {
+				opacity: 1;
+			}
+
+			20% {
+				transform: translate3d(calc(var(--guide-width) * 0.14), -56%, 0) rotate(3deg) scale(0.96);
+			}
+
+			40% {
+				transform: translate3d(calc(var(--guide-width) * 0.34), -48%, 0) rotate(-2deg) scale(1.02);
+			}
+
+			62% {
+				transform: translate3d(calc(var(--guide-width) * 0.56), -58%, 0) rotate(4deg) scale(1);
+			}
+
+			80% {
+				transform: translate3d(calc(var(--guide-width) * 0.76), -52%, 0) rotate(-2deg) scale(0.98);
+			}
+
+			100% {
+				transform: translate3d(calc(var(--guide-width) + 96px), -54%, 0) rotate(5deg) scale(0.92);
+				opacity: 0;
+			}
+		}
+
+		@keyframes planeSmokeImageAcross {
+			0% {
+				transform: translate3d(-164px, -50%, 0) rotate(-5deg) scaleX(-1) scale(0.72);
+				opacity: 0;
+			}
+
+			14%,
+			78% {
+				opacity: 0.68;
+			}
+
+			20% {
+				transform: translate3d(calc(var(--guide-width) * 0.14 - 46px), -56%, 0) rotate(3deg) scaleX(-1) scale(0.88);
+			}
+
+			40% {
+				transform: translate3d(calc(var(--guide-width) * 0.34 - 48px), -48%, 0) rotate(-2deg) scaleX(-1) scale(0.94);
+			}
+
+			62% {
+				transform: translate3d(calc(var(--guide-width) * 0.56 - 46px), -58%, 0) rotate(4deg) scaleX(-1) scale(0.9);
+			}
+
+			80% {
+				transform: translate3d(calc(var(--guide-width) * 0.76 - 46px), -52%, 0) rotate(-2deg) scaleX(-1) scale(0.84);
+			}
+
+			100% {
+				transform: translate3d(calc(var(--guide-width) + 28px), -54%, 0) rotate(5deg) scaleX(-1) scale(0.7);
+				opacity: 0;
+			}
+		}
+
+		#itinerary {
+			background:
+				linear-gradient(180deg, #EAF7FF 0%, #F7FCFF 54%, #FFFFFF 100%),
+				radial-gradient(circle at 16% 12%, rgba(255, 215, 0, 0.18), transparent 30%),
+				radial-gradient(circle at 88% 28%, rgba(255, 127, 127, 0.16), transparent 28%);
+			isolation: isolate;
+		}
+
+		.itinerary-map-line {
+			position: absolute;
+			inset: 72px -20px auto;
+			height: 150px;
+			opacity: 0.34;
+			background-image:
+				linear-gradient(90deg, rgba(0, 123, 194, 0.16) 1px, transparent 1px),
+				linear-gradient(0deg, rgba(0, 123, 194, 0.12) 1px, transparent 1px);
+			background-size: 28px 28px;
+			transform: rotate(-6deg);
+			animation: itineraryMapMove 12s linear infinite;
+			pointer-events: none;
+		}
+
+		@keyframes itineraryMapMove {
+			to {
+				background-position: 56px 28px;
+			}
+		}
+
+		.itinerary-tab {
+			position: relative;
+			overflow: hidden;
+			transition: transform 0.28s ease, color 0.28s ease, background 0.28s ease, box-shadow 0.28s ease;
+		}
+
+		.itinerary-tab.is-active {
+			background: var(--brand-gradient);
+			color: #ffffff;
+			box-shadow: 0 16px 34px rgba(159, 214, 223, 0.34);
+			transform: translateY(-3px);
+			animation: itineraryTabPop 2.8s ease-in-out infinite;
+		}
+
+		.itinerary-tab.is-active .itinerary-tab-date {
+			color: rgba(255, 255, 255, 0.72);
+		}
+
+		@keyframes itineraryTabPop {
+
+			0%,
+			100% {
+				transform: translateY(-3px) scale(1);
+			}
+
+			50% {
+				transform: translateY(-5px) scale(1.03);
+			}
+		}
+
+		.itinerary-panel {
+			display: none;
+		}
+
+		.itinerary-panel.is-active {
+			display: block;
+			animation: itineraryPanelIn 0.58s cubic-bezier(0.22, 1, 0.36, 1) both;
+		}
+
+		.itinerary-track {
+			display: grid;
+			grid-template-columns: 36px minmax(0, 1fr);
+			column-gap: 8px;
+			row-gap: 20px;
+			padding-left: 0 !important;
+		}
+
+		@keyframes itineraryPanelIn {
+			from {
+				opacity: 0;
+				transform: translateY(18px) scale(0.98);
+				filter: blur(8px);
+			}
+
+			to {
+				opacity: 1;
+				transform: translateY(0) scale(1);
+				filter: blur(0);
+			}
+		}
+
+		.itinerary-track::before {
+			content: "";
+			position: absolute;
+			left: 17px;
+			top: 6px;
+			bottom: 6px;
+			width: 2px;
+			background: linear-gradient(180deg, #007BC2, #FF7F7F, #FFD700);
+			border-radius: 9999px;
+			transform-origin: top;
+			transform: scaleY(0);
+			transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+		}
+
+		#itinerary.is-section-visible .itinerary-track::before {
+			transform: scaleY(1);
+		}
+
+		.itinerary-track::after {
+			content: "";
+			position: absolute;
+			left: 12px;
+			top: 6px;
+			z-index: 1;
+			width: 12px;
+			height: 12px;
+			border-radius: 9999px;
+			background: #FFD700;
+			box-shadow: 0 0 0 5px rgba(255, 215, 0, 0.18), 0 0 18px rgba(255, 215, 0, 0.6);
+			animation: itineraryDotTravel 4.8s ease-in-out infinite;
+		}
+
+		@keyframes itineraryDotTravel {
+
+			0%,
+			100% {
+				transform: translateY(0) scale(0.85);
+				opacity: 0.4;
+			}
+
+			18%,
+			82% {
+				opacity: 1;
+			}
+
+			50% {
+				transform: translateY(210px) scale(1.08);
+			}
+		}
+
+		.itinerary-card {
+			grid-column: 2;
+			position: relative;
+			overflow: hidden;
+			background: rgba(255, 255, 255, 0.92);
+			border: 1px solid rgba(0, 123, 194, 0.12);
+			box-shadow: 0 16px 42px rgba(0, 71, 119, 0.1);
+			transition: transform 0.32s ease, box-shadow 0.32s ease, border-color 0.32s ease;
+		}
+
+		.itinerary-card:hover {
+			transform: translateY(-5px);
+			box-shadow: 0 22px 54px rgba(0, 71, 119, 0.16);
+			border-color: rgba(0, 123, 194, 0.24);
+		}
+
+		.itinerary-card h4 {
+			padding-right: 3rem;
+		}
+
+		.itinerary-card::before {
+			content: "";
+			position: absolute;
+			inset: 0;
+			background: linear-gradient(110deg, transparent 0%, rgba(255, 255, 255, 0.72) 48%, transparent 66%);
+			transform: translateX(-120%);
+			animation: itineraryCardShine 5.8s ease-in-out infinite;
+			pointer-events: none;
+		}
+
+		@keyframes itineraryCardShine {
+			64% {
+				transform: translateX(-120%);
+			}
+
+			100% {
+				transform: translateX(120%);
+			}
+		}
+
+		.itinerary-card-icon {
+			position: absolute;
+			right: 16px;
+			top: 16px;
+			z-index: 1;
+			display: flex;
+			width: 42px;
+			height: 42px;
+			align-items: center;
+			justify-content: center;
+			border-radius: 16px;
+			background: rgba(0, 123, 194, 0.08);
+			color: #007BC2;
+			animation: itineraryIconFloat 3.4s ease-in-out infinite;
+		}
+
+		@keyframes itineraryIconFloat {
+
+			0%,
+			100% {
+				transform: translateY(0) rotate(-2deg);
+			}
+
+			50% {
+				transform: translateY(-6px) rotate(3deg);
+			}
+		}
+
+		.itinerary-node {
+			position: relative !important;
+			left: auto !important;
+			top: auto !important;
+			grid-column: 1;
+			align-self: start;
+			z-index: 2;
+			animation: itineraryNodePulse 2.8s ease-in-out infinite;
+		}
+
+		@keyframes itineraryNodePulse {
+
+			0%,
+			100% {
+				box-shadow: 0 0 0 0 rgba(0, 123, 194, 0.2);
+			}
+
+			50% {
+				box-shadow: 0 0 0 9px rgba(0, 123, 194, 0);
+			}
+		}
+
+		.itinerary-spotlight {
+			position: relative;
+			overflow: hidden;
+			background: var(--brand-gradient);
+		}
+
+		.itinerary-spotlight>p,
+		.itinerary-spotlight>h3,
+		.itinerary-spotlight>.itinerary-sticker {
+			position: relative;
+			z-index: 2;
+		}
+
+		.itinerary-spotlight::after {
+			content: "";
+			position: absolute;
+			right: -26px;
+			top: -26px;
+			width: 104px;
+			height: 104px;
+			border-radius: 9999px;
+			background: rgba(255, 215, 0, 0.18);
+			animation: itinerarySpotlightOrb 4.4s ease-in-out infinite;
+		}
+
+		@keyframes itinerarySpotlightOrb {
+
+			0%,
+			100% {
+				transform: scale(1);
+				opacity: 0.5;
+			}
+
+			50% {
+				transform: scale(1.18);
+				opacity: 0.9;
+			}
+		}
+
+		.itinerary-sticker {
+			position: relative;
+			z-index: 2;
+			display: inline-flex;
+			width: fit-content;
+			align-items: center;
+			gap: 6px;
+			margin-bottom: 0.75rem;
+			border-radius: 9999px;
+			background: rgba(255, 255, 255, 0.18);
+			padding: 8px 10px;
+			color: #ffffff;
+			border: 1px solid rgba(255, 255, 255, 0.22);
+			backdrop-filter: blur(10px);
+			animation: itineraryStickerFloat 3.6s ease-in-out infinite;
+		}
+
+		@keyframes itineraryStickerFloat {
+
+			0%,
+			100% {
+				transform: translateY(0) rotate(1deg);
+			}
+
+			50% {
+				transform: translateY(-7px) rotate(-2deg);
+			}
+		}
+
+		.itinerary-sparkle {
+			position: absolute;
+			z-index: 0;
+			width: 8px;
+			height: 8px;
+			border-radius: 9999px;
+			background: #FF7F7F;
+			box-shadow: 0 0 16px rgba(255, 127, 127, 0.45);
+			animation: itinerarySparkle 2.7s ease-in-out infinite;
+			pointer-events: none;
+		}
+
+		.itinerary-sparkle.sparkle-a {
+			right: 42px;
+			top: 74px;
+			background: #FFD700;
+		}
+
+		.itinerary-sparkle.sparkle-b {
+			left: 34px;
+			bottom: 112px;
+			width: 6px;
+			height: 6px;
+			background: #00A8D8;
+			animation-delay: -1s;
+		}
+
+		.itinerary-sparkle.sparkle-c {
+			right: 86px;
+			bottom: 36px;
+			width: 10px;
+			height: 10px;
+			animation-delay: -1.8s;
+		}
+
+		@keyframes itinerarySparkle {
+
+			0%,
+			100% {
+				transform: scale(0.6);
+				opacity: 0.35;
+			}
+
+			50% {
+				transform: scale(1.35);
+				opacity: 1;
+			}
+		}
+
+		#souvenir-food {
+			position: relative;
+			isolation: isolate;
+			overflow: hidden;
+			--local-ease: cubic-bezier(0.22, 1, 0.36, 1);
+			background:
+				linear-gradient(180deg, #FFFFFF 0%, #FFF9F0 42%, #F7FCFF 100%),
+				linear-gradient(135deg, rgba(0, 123, 194, 0.08) 0 1px, transparent 1px 32px),
+				radial-gradient(circle at 18% 18%, rgba(255, 215, 0, 0.22), transparent 28%),
+				radial-gradient(circle at 86% 26%, rgba(255, 127, 127, 0.18), transparent 30%),
+				radial-gradient(circle at 54% 82%, rgba(0, 123, 194, 0.14), transparent 32%);
+		}
+
+		.souvenir-current {
+			position: absolute;
+			inset: auto -18% 0;
+			height: 170px;
+			background: linear-gradient(90deg, rgba(0, 123, 194, 0.13), rgba(255, 215, 0, 0.18), rgba(255, 127, 127, 0.13));
+			clip-path: polygon(0 50%, 12% 38%, 26% 54%, 42% 34%, 58% 52%, 74% 36%, 88% 48%, 100% 40%, 100% 100%, 0 100%);
+			opacity: 0.8;
+			animation: souvenirCurrent 8.5s ease-in-out infinite;
+			pointer-events: none;
+			z-index: -1;
+		}
+
+		@keyframes souvenirCurrent {
+
+			0%,
+			100% {
+				transform: translateX(0) translateY(0);
+			}
+
+			50% {
+				transform: translateX(-28px) translateY(12px);
+			}
+		}
+
+		.souvenir-float-icon {
+			position: absolute;
+			z-index: 0;
+			display: flex;
+			width: 52px;
+			height: 52px;
+			align-items: center;
+			justify-content: center;
+			border-radius: 20px;
+			background: rgba(255, 255, 255, 0.64);
+			color: #007BC2;
+			box-shadow: 0 16px 34px rgba(0, 71, 119, 0.1), inset 0 0 0 1px rgba(255, 255, 255, 0.74);
+			backdrop-filter: blur(10px);
+			animation: souvenirIconDrift 5.2s ease-in-out infinite;
+			pointer-events: none;
+		}
+
+		.souvenir-float-icon.icon-a {
+			right: 30px;
+			top: 88px;
+		}
+
+		.souvenir-float-icon.icon-b {
+			left: 24px;
+			top: 300px;
+			color: #FF7F7F;
+			animation-delay: -1.7s;
+		}
+
+		@keyframes souvenirIconDrift {
+
+			0%,
+			100% {
+				transform: translateY(0) rotate(-4deg);
+			}
+
+			50% {
+				transform: translateY(-12px) rotate(5deg);
+			}
+		}
+
+		.souvenir-feature-card,
+		.food-feature-card,
+		.local-tip-card {
+			position: relative;
+			overflow: hidden;
+			border: 1px solid rgba(255, 255, 255, 0.72);
+			background:
+				linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(247, 252, 255, 0.84)),
+				linear-gradient(135deg, rgba(0, 123, 194, 0.12), rgba(255, 127, 127, 0.1));
+			box-shadow: 0 22px 56px rgba(0, 71, 119, 0.13);
+			backdrop-filter: blur(16px);
+			transition: transform 0.36s var(--local-ease), box-shadow 0.36s var(--local-ease), border-color 0.36s ease;
+		}
+
+		.souvenir-feature-card:hover,
+		.food-feature-card:hover,
+		.local-tip-card:hover {
+			transform: translateY(-7px) scale(1.01);
+			border-color: rgba(0, 123, 194, 0.22);
+			box-shadow: 0 28px 68px rgba(0, 71, 119, 0.18);
+		}
+
+		.souvenir-feature-card::before,
+		.food-feature-card::before,
+		.local-tip-card::before {
+			content: "";
+			position: absolute;
+			inset: 0;
+			background: linear-gradient(110deg, transparent 0%, rgba(255, 255, 255, 0.66) 46%, transparent 64%);
+			transform: translateX(-120%);
+			animation: souvenirShine 6.2s ease-in-out infinite;
+			pointer-events: none;
+		}
+
+		.souvenir-feature-card::after,
+		.food-feature-card::after {
+			content: "";
+			position: absolute;
+			inset: 0;
+			border-radius: inherit;
+			border: 1px solid rgba(0, 123, 194, 0.08);
+			box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.58);
+			pointer-events: none;
+		}
+
+		@keyframes souvenirShine {
+			62% {
+				transform: translateX(-120%);
+			}
+
+			100% {
+				transform: translateX(120%);
+			}
+		}
+
+		.local-item-icon {
+			display: flex;
+			width: 42px;
+			height: 42px;
+			flex: 0 0 auto;
+			align-items: center;
+			justify-content: center;
+			border-radius: 16px;
+			background: rgba(0, 123, 194, 0.08);
+			color: #007BC2;
+			animation: localIconBob 3.3s ease-in-out infinite;
+			box-shadow: inset 0 0 0 1px rgba(0, 123, 194, 0.08);
+		}
+
+		@keyframes localIconBob {
+
+			0%,
+			100% {
+				transform: translateY(0) rotate(-2deg);
+			}
+
+			50% {
+				transform: translateY(-6px) rotate(3deg);
+			}
+		}
+
+		.local-mini-list li {
+			display: flex;
+			gap: 12px;
+			align-items: flex-start;
+			padding: 14px 0;
+			border-top: 1px solid rgba(0, 123, 194, 0.1);
+			opacity: 0;
+			transform: translateX(-18px);
+		}
+
+		.local-mini-list li:first-child {
+			border-top: 0;
+			padding-top: 0;
+		}
+
+		#souvenir-food.is-section-visible .local-mini-list li {
+			animation: localListIn 0.62s var(--local-ease) both;
+		}
+
+		#souvenir-food.is-section-visible .local-mini-list li:nth-child(2) {
+			animation-delay: 0.12s;
+		}
+
+		#souvenir-food.is-section-visible .local-mini-list li:nth-child(3) {
+			animation-delay: 0.24s;
+		}
+
+		@keyframes localListIn {
+			to {
+				opacity: 1;
+				transform: translateX(0);
+			}
+		}
+
+		.local-quick-chip {
+			display: inline-flex;
+			align-items: center;
+			gap: 6px;
+			border-radius: 9999px;
+			background: rgba(255, 255, 255, 0.72);
+			border: 1px solid rgba(0, 123, 194, 0.12);
+			padding: 8px 10px;
+			color: #007BC2;
+			box-shadow: 0 10px 24px rgba(0, 71, 119, 0.08);
+			backdrop-filter: blur(12px);
+			opacity: 0;
+			transform: translateY(10px) scale(0.94);
+		}
+
+		#souvenir-food.is-section-visible .local-quick-chip {
+			animation: localChipIn 0.52s var(--local-ease) both;
+		}
+
+		#souvenir-food.is-section-visible .local-quick-chip:nth-child(2) {
+			animation-delay: 0.1s;
+		}
+
+		#souvenir-food.is-section-visible .local-quick-chip:nth-child(3) {
+			animation-delay: 0.2s;
+		}
+
+		@keyframes localChipIn {
+			to {
+				opacity: 1;
+				transform: translateY(0) scale(1);
+			}
+		}
+
+		.local-tabs {
+			display: grid;
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			gap: 8px;
+			border-radius: 1.25rem;
+			background: rgba(255, 255, 255, 0.7);
+			border: 1px solid rgba(0, 123, 194, 0.12);
+			padding: 6px;
+			box-shadow: 0 14px 34px rgba(0, 71, 119, 0.1);
+			backdrop-filter: blur(16px);
+		}
+
+		.local-tab {
+			position: relative;
+			overflow: hidden;
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			gap: 8px;
+			min-height: 46px;
+			border-radius: 1rem;
+			color: #007BC2;
+			transition: color 0.28s var(--local-ease), transform 0.28s var(--local-ease), box-shadow 0.28s ease;
+		}
+
+		.local-tab::before {
+			content: "";
+			position: absolute;
+			inset: 0;
+			z-index: -1;
+			border-radius: inherit;
+			background: var(--brand-gradient);
+			opacity: 0;
+			transform: scale(0.92);
+			transition: opacity 0.28s ease, transform 0.28s var(--local-ease);
+		}
+
+		.local-tab.is-active {
+			color: #ffffff;
+			transform: translateY(-1px);
+			box-shadow: 0 14px 28px rgba(0, 71, 119, 0.14);
+		}
+
+		.local-tab.is-active::before {
+			opacity: 1;
+			transform: scale(1);
+		}
+
+		.local-panel {
+			display: none;
+		}
+
+		.local-panel.is-active {
+			display: block;
+			animation: localPanelSlideIn 0.58s var(--local-ease) both;
+		}
+
+		.local-panel.slide-from-left {
+			--local-slide-x: -42px;
+		}
+
+		.local-panel.slide-from-right {
+			--local-slide-x: 42px;
+		}
+
+		@keyframes localPanelSlideIn {
+			from {
+				opacity: 0;
+				transform: translateX(var(--local-slide-x, 32px)) scale(0.98);
+				filter: blur(8px);
+			}
+
+			to {
+				opacity: 1;
+				transform: translateX(0) scale(1);
+				filter: blur(0);
+			}
+		}
+
+		.local-panel.is-active .souvenir-feature-card,
+		.local-panel.is-active .food-feature-card {
+			animation: localCardSlideSettle 0.72s var(--local-ease) both;
+		}
+
+		@keyframes localCardSlideSettle {
+			0% {
+				transform: translateX(calc(var(--local-slide-x, 32px) * 0.42)) scale(0.985);
+			}
+
+			100% {
+				transform: translateX(0) scale(1);
+			}
+		}
+
+		.local-panel.is-active .local-mini-list li {
+			animation: localRowSlideIn 0.58s var(--local-ease) both;
+		}
+
+		.local-panel.is-active .local-mini-list li:nth-child(2) {
+			animation-delay: 0.08s;
+		}
+
+		.local-panel.is-active .local-mini-list li:nth-child(3) {
+			animation-delay: 0.16s;
+		}
+
+		@keyframes localRowSlideIn {
+			from {
+				opacity: 0;
+				transform: translateX(calc(var(--local-slide-x, 32px) * 0.55));
+			}
+
+			to {
+				opacity: 1;
+				transform: translateX(0);
+			}
+		}
+
+		.local-photo-grid {
+			display: grid;
+			grid-template-columns: 1.12fr 0.88fr;
+			gap: 10px;
+		}
+
+		.local-photo {
+			position: relative;
+			overflow: hidden;
+			min-height: 116px;
+			border-radius: 1.5rem;
+			background: rgba(0, 123, 194, 0.08);
+			box-shadow: 0 14px 28px rgba(0, 71, 119, 0.1), inset 0 0 0 1px rgba(255, 255, 255, 0.55);
+			transform: translateY(16px) scale(0.96);
+			opacity: 0;
+		}
+
+		.local-photo img {
+			width: 100%;
+			height: 100%;
+			min-height: inherit;
+			object-fit: cover;
+			transform: scale(1.06);
+			transition: transform 0.85s var(--local-ease), filter 0.85s var(--local-ease);
+			filter: saturate(1.04) contrast(1.02);
+			will-change: transform;
+		}
+
+		.local-photo:hover img {
+			transform: scale(1.14);
+			filter: saturate(1.16) contrast(1.06);
+		}
+
+		.local-photo::after {
+			content: "";
+			position: absolute;
+			inset: 0;
+			background: linear-gradient(180deg, transparent 42%, rgba(0, 29, 53, 0.54) 100%);
+			opacity: 0.86;
+			pointer-events: none;
+		}
+
+		#souvenir-food.is-section-visible .local-photo {
+			animation: localPhotoIn 0.7s var(--local-ease) both;
+		}
+
+		#souvenir-food.is-section-visible .local-photo:nth-child(2) {
+			animation-delay: 0.12s;
+		}
+
+		#souvenir-food.is-section-visible .local-photo:nth-child(3) {
+			animation-delay: 0.22s;
+		}
+
+		#souvenir-food.is-section-visible .local-photo img {
+			animation: localImageDrift 8s ease-in-out infinite;
+		}
+
+		@keyframes localPhotoIn {
+			to {
+				opacity: 1;
+				transform: translateY(0) scale(1);
+			}
+		}
+
+		@keyframes localImageDrift {
+
+			0%,
+			100% {
+				transform: scale(1.06) translate3d(0, 0, 0);
+			}
+
+			50% {
+				transform: scale(1.12) translate3d(-3px, -5px, 0);
+			}
+		}
+
+		.local-photo.tall {
+			grid-row: span 2;
+		}
+
+		.local-photo-caption {
+			position: absolute;
+			left: 10px;
+			bottom: 10px;
+			z-index: 2;
+			border-radius: 9999px;
+			background: rgba(18, 50, 74, 0.76);
+			padding: 6px 10px;
+			color: #ffffff;
+			font-size: 9px;
+			font-weight: 900;
+			letter-spacing: 0.12em;
+			text-transform: uppercase;
+			backdrop-filter: blur(10px);
+		}
+
+		.food-photo-strip {
+			display: grid;
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+			gap: 10px;
+		}
+
+		.food-photo-strip .local-photo {
+			min-height: 98px;
+			border-radius: 1.25rem;
+		}
+
+		.food-dish-card {
+			position: relative;
+			overflow: hidden;
+			transform-style: preserve-3d;
+			backface-visibility: hidden;
+			will-change: transform, opacity;
+			transition: transform 0.3s var(--local-ease), box-shadow 0.3s var(--local-ease), background 0.3s ease;
+		}
+
+		.food-dish-card::after {
+			content: "";
+			position: absolute;
+			inset: auto 14px 0;
+			height: 3px;
+			border-radius: 9999px 9999px 0 0;
+			background: linear-gradient(90deg, #007BC2, #FFD700, #FF7F7F);
+			transform: scaleX(0);
+			transform-origin: left;
+			transition: transform 0.32s var(--local-ease);
+		}
+
+		.food-dish-card:hover {
+			transform: translateY(0);
+			box-shadow: 0 16px 30px rgba(0, 71, 119, 0.12);
+			background: rgba(255, 255, 255, 0.88);
+		}
+
+		.food-dish-card:hover::after {
+			transform: scaleX(1);
+		}
+
+		.food-dish-card.is-flipping {
+			animation: foodDishFlipIn 0.86s var(--local-ease) both;
+			animation-delay: var(--flip-delay, 0ms);
+		}
+
+		@keyframes foodDishFlipIn {
+			0% {
+				opacity: 0;
+				transform: perspective(900px) rotateX(82deg) translateY(34px) scale(0.9);
+				transform-origin: center bottom;
+				filter: blur(7px);
+			}
+
+			58% {
+				opacity: 1;
+				transform: perspective(900px) rotateX(-13deg) translateY(-6px) scale(1.03);
+				filter: blur(0);
+			}
+
+			100% {
+				opacity: 1;
+				transform: perspective(900px) rotateX(0deg) translateY(0) scale(1);
+				filter: blur(0);
+			}
+		}
+
+		#preparation {
+			position: relative;
+			isolation: isolate;
+			background:
+				linear-gradient(180deg, #FFFFFF 0%, #F7FCFF 48%, #EAF7FF 100%),
+				radial-gradient(circle at 18% 24%, rgba(255, 215, 0, 0.16), transparent 30%),
+				radial-gradient(circle at 86% 20%, rgba(255, 127, 127, 0.14), transparent 28%);
+		}
+
+		.prep-orbit {
+			position: absolute;
+			inset: 30px -90px auto auto;
+			width: 240px;
+			height: 240px;
+			border: 1px dashed rgba(0, 123, 194, 0.24);
+			border-radius: 9999px;
+			animation: prepOrbit 16s linear infinite;
+			pointer-events: none;
+		}
+
+		.prep-orbit::before,
+		.prep-orbit::after {
+			content: "";
+			position: absolute;
+			width: 18px;
+			height: 18px;
+			border-radius: 9999px;
+			background: #FFD700;
+			box-shadow: 0 10px 24px rgba(255, 215, 0, 0.28);
+		}
+
+		.prep-orbit::before {
+			left: 34px;
+			top: 18px;
+		}
+
+		.prep-orbit::after {
+			right: 38px;
+			bottom: 24px;
+			background: #FF7F7F;
+		}
+
+		@keyframes prepOrbit {
+			to {
+				transform: rotate(360deg);
+			}
+		}
+
+		.prep-summary {
+			position: relative;
+			overflow: hidden;
+			background: var(--brand-gradient);
+			box-shadow: 0 22px 58px rgba(159, 214, 223, 0.3);
+		}
+
+		.prep-progress {
+			position: relative;
+			overflow: hidden;
+		}
+
+		.prep-progress::after {
+			content: "";
+			position: absolute;
+			inset: 0;
+			background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+			transform: translateX(-100%);
+			animation: prepProgressShine 2.8s ease-in-out infinite;
+		}
+
+		@keyframes prepProgressShine {
+			to {
+				transform: translateX(120%);
+			}
+		}
+
+		.prep-card {
+			position: relative;
+			overflow: hidden;
+			border: 1px solid rgba(0, 123, 194, 0.12);
+			background: rgba(255, 255, 255, 0.9);
+			box-shadow: 0 16px 42px rgba(0, 71, 119, 0.1);
+			transition: transform 0.32s ease, box-shadow 0.32s ease, border-color 0.32s ease;
+		}
+
+		.prep-card:hover {
+			transform: translateY(-5px);
+			box-shadow: 0 22px 52px rgba(0, 71, 119, 0.16);
+			border-color: rgba(0, 123, 194, 0.24);
+		}
+
+		.prep-card::before {
+			content: "";
+			position: absolute;
+			right: -44px;
+			top: -44px;
+			width: 128px;
+			height: 128px;
+			border-radius: 9999px;
+			background: rgba(0, 123, 194, 0.08);
+		}
+
+		.prep-check {
+			transition: transform 0.28s ease, background 0.28s ease;
+		}
+
+		.prep-card:hover .prep-check {
+			transform: scale(1.08) rotate(4deg);
+			background: #007BC2;
+			color: #ffffff;
+		}
+
+		.prep-pill {
+			animation: prepPillFloat 3.2s ease-in-out infinite;
+		}
+
+		@keyframes prepPillFloat {
+
+			0%,
+			100% {
+				transform: translateY(0);
+			}
+
+			50% {
+				transform: translateY(-5px);
+			}
+		}
+
+		.prep-visual-board {
+			position: relative;
+			overflow: hidden;
+			border: 1px solid rgba(255, 255, 255, 0.56);
+			background:
+				linear-gradient(145deg, rgba(0, 123, 194, 0.98), rgba(28, 174, 160, 0.92)),
+				radial-gradient(circle at 20% 18%, rgba(255, 215, 0, 0.34), transparent 30%),
+				radial-gradient(circle at 90% 12%, rgba(255, 127, 127, 0.28), transparent 28%);
+			box-shadow: 0 24px 66px rgba(0, 71, 119, 0.2);
+		}
+
+		.prep-visual-board::before {
+			content: "";
+			position: absolute;
+			inset: 0;
+			background-image:
+				linear-gradient(rgba(255, 255, 255, 0.13) 1px, transparent 1px),
+				linear-gradient(90deg, rgba(255, 255, 255, 0.13) 1px, transparent 1px);
+			background-size: 28px 28px;
+			mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.48), transparent 82%);
+			pointer-events: none;
+		}
+
+		.prep-visual-board::after {
+			content: "";
+			position: absolute;
+			right: -58px;
+			top: -44px;
+			width: 180px;
+			height: 180px;
+			border-radius: 9999px;
+			border: 24px solid rgba(255, 255, 255, 0.12);
+			pointer-events: none;
+		}
+
+		.prep-board-hero {
+			position: relative;
+			overflow: hidden;
+			background:
+				linear-gradient(135deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.08)),
+				radial-gradient(circle at 82% 22%, rgba(255, 215, 0, 0.46), transparent 30%);
+			border: 1px solid rgba(255, 255, 255, 0.34);
+			box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 18px 38px rgba(0, 29, 53, 0.16);
+			backdrop-filter: blur(14px);
+		}
+
+		.prep-board-hero::before,
+		.prep-board-hero::after {
+			content: "";
+			position: absolute;
+			top: 50%;
+			width: 22px;
+			height: 22px;
+			border-radius: 9999px;
+			background: #F7FCFF;
+			transform: translateY(-50%);
+		}
+
+		.prep-board-hero::before {
+			left: -11px;
+		}
+
+		.prep-board-hero::after {
+			right: -11px;
+		}
+
+		.prep-section-label {
+			display: inline-flex;
+			align-items: center;
+			gap: 8px;
+			width: auto;
+			background: rgba(255, 255, 255, 0.18);
+			color: #ffffff;
+			border: 1px solid rgba(255, 255, 255, 0.24);
+			box-shadow: 0 12px 26px rgba(0, 29, 53, 0.12);
+			backdrop-filter: blur(12px);
+		}
+
+		.prep-dark-label {
+			display: inline-flex;
+			align-items: center;
+			background: rgba(0, 71, 119, 0.1);
+			color: #007BC2;
+			border: 1px solid rgba(0, 123, 194, 0.16);
+			box-shadow: none;
+		}
+
+		.prep-scroll-strip {
+			overflow-x: auto;
+			overflow-y: hidden;
+			scroll-snap-type: x mandatory;
+			scroll-behavior: smooth;
+			cursor: grab;
+			overscroll-behavior-x: contain;
+			touch-action: pan-x;
+			user-select: none;
+			-webkit-overflow-scrolling: touch;
+			padding-top: 0.4rem;
+		}
+
+		.prep-scroll-strip.is-dragging {
+			cursor: grabbing;
+			scroll-snap-type: none;
+			scroll-behavior: auto;
+		}
+
+		.prep-scroll-strip.is-programmatic {
+			scroll-snap-type: none;
+			scroll-behavior: auto;
+		}
+
+		.prep-scroll-strip.is-auto-sliding .prep-mini-card.is-active {
+			transform: translateY(-5px) scale(1.02);
+			border-color: rgba(255, 215, 0, 0.72);
+			box-shadow: 0 24px 48px rgba(0, 29, 53, 0.2);
+		}
+
+		.prep-slider-meter {
+			position: relative;
+			overflow: hidden;
+			height: 4px;
+			border-radius: 9999px;
+			background: rgba(0, 123, 194, 0.12);
+		}
+
+		.prep-slider-meter::after {
+			content: "";
+			position: absolute;
+			inset: 0;
+			border-radius: inherit;
+			background: linear-gradient(90deg, #007BC2, #FFD700, #FF7F7F);
+			transform: scaleX(var(--prep-progress, 0));
+			transform-origin: left;
+			transition: transform 0.28s ease;
+		}
+
+		.prep-slider-status {
+			color: #007BC2;
+		}
+
+		.prep-scroll-button {
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			width: 38px;
+			height: 38px;
+			border-radius: 9999px;
+			background: rgba(255, 255, 255, 0.18);
+			color: #ffffff;
+			border: 1px solid rgba(255, 255, 255, 0.26);
+			box-shadow: 0 10px 24px rgba(0, 29, 53, 0.12);
+			backdrop-filter: blur(12px);
+			transition: transform 0.25s ease, background 0.25s ease;
+		}
+
+		.prep-scroll-button:hover {
+			transform: translateY(-2px);
+			background: rgba(255, 255, 255, 0.26);
+		}
+
+		.prep-scroll-button:disabled {
+			opacity: 0.38;
+			pointer-events: none;
+		}
+
+		.prep-mini-card {
+			scroll-snap-align: start;
+			scroll-snap-stop: always;
+			position: relative;
+			overflow: hidden;
+			background: rgba(255, 255, 255, 0.96);
+			border: 1px solid rgba(255, 255, 255, 0.74);
+			box-shadow: 0 18px 38px rgba(0, 29, 53, 0.16);
+			transition: transform 0.32s ease, box-shadow 0.32s ease, border-color 0.32s ease;
+		}
+
+		.prep-mini-card::before {
+			content: "";
+			position: absolute;
+			inset: 10px;
+			border: 0;
+			border-radius: 1.1rem;
+			pointer-events: none;
+		}
+
+		.prep-mini-card::after {
+			content: "";
+			position: absolute;
+			right: -22px;
+			bottom: -22px;
+			width: 70px;
+			height: 70px;
+			border-radius: 9999px;
+			background: rgba(255, 215, 0, 0.2);
+		}
+
+		.prep-mini-card:hover {
+			transform: translateY(-7px) rotate(-1deg);
+			border-color: rgba(255, 215, 0, 0.72);
+			box-shadow: 0 24px 46px rgba(0, 29, 53, 0.2);
+		}
+
+		@media (pointer: coarse) {
+			.prep-scroll-strip {
+				cursor: auto;
+				scroll-snap-type: x proximity;
+				touch-action: pan-x pan-y;
+				padding-top: 0.65rem;
+				padding-bottom: 0.45rem;
+			}
+
+			.prep-mini-card {
+				scroll-snap-stop: normal;
+			}
+
+			.prep-scroll-strip.is-auto-sliding .prep-mini-card.is-active {
+				transform: none;
+			}
+
+			.prep-mini-card:hover {
+				transform: none;
+			}
+		}
+
+		.prep-illustration {
+			width: 100%;
+			height: auto;
+			overflow: visible;
+		}
+
+		.prep-illustration .sketch-line {
+			fill: none;
+			stroke: #12324A;
+			stroke-width: 3;
+			stroke-linecap: round;
+			stroke-linejoin: round;
+			stroke-dasharray: 720;
+			stroke-dashoffset: 720;
+		}
+
+		.is-section-visible .prep-illustration .sketch-line {
+			animation: prepSketchDraw 1.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+			animation-delay: var(--sketch-delay, 0ms);
+		}
+
+		.prep-illustration .soft-fill {
+			opacity: 0;
+			transform-origin: center;
+		}
+
+		.is-section-visible .prep-illustration .soft-fill {
+			animation: prepFillPop 0.7s ease forwards;
+			animation-delay: calc(var(--sketch-delay, 0ms) + 420ms);
+		}
+
+		@keyframes prepSketchDraw {
+			to {
+				stroke-dashoffset: 0;
+			}
+		}
+
+		@keyframes prepFillPop {
+			from {
+				opacity: 0;
+				transform: scale(0.92);
+			}
+
+			to {
+				opacity: 1;
+				transform: scale(1);
+			}
+		}
+
+		.prep-dimension-line {
+			position: absolute;
+			background: #007BC2;
+			transform-origin: center;
+		}
+
+		.prep-dimension-line::before,
+		.prep-dimension-line::after {
+			content: "";
+			position: absolute;
+			width: 10px;
+			height: 10px;
+			background: #007BC2;
+			transform: rotate(45deg);
+		}
+
+		.prep-dimension-line.vertical {
+			width: 2px;
+			height: 112px;
+			right: 37px;
+			top: 94px;
+		}
+
+		.prep-dimension-line.vertical::before,
+		.prep-dimension-line.vertical::after {
+			left: -4px;
+		}
+
+		.prep-dimension-line.vertical::before {
+			top: -4px;
+		}
+
+		.prep-dimension-line.vertical::after {
+			bottom: -4px;
+		}
+
+		.prep-dimension-line.depth {
+			width: 74px;
+			height: 2px;
+			left: 60px;
+			bottom: 37px;
+			transform: rotate(24deg);
+		}
+
+		.prep-dimension-line.width {
+			width: 108px;
+			height: 2px;
+			right: 68px;
+			bottom: 31px;
+			transform: rotate(-12deg);
+		}
+
+		.prep-dimension-line.depth::before,
+		.prep-dimension-line.width::before {
+			left: -4px;
+			top: -4px;
+		}
+
+		.prep-dimension-line.depth::after,
+		.prep-dimension-line.width::after {
+			right: -4px;
+			top: -4px;
+		}
+
+		.carry-on-visual .prep-dimension-line.vertical {
+			right: 12px;
+			top: 86px;
+			height: 118px;
+		}
+
+		.carry-on-visual .prep-dimension-line.depth {
+			left: 24px;
+			bottom: 58px;
+			width: 82px;
+			transform: rotate(25deg);
+		}
+
+		.carry-on-visual .prep-dimension-line.width {
+			right: 48px;
+			bottom: 55px;
+			width: 116px;
+			transform: rotate(-11deg);
+		}
+
+		.personal-item-visual .prep-dimension-line.vertical {
+			right: 24px;
+			top: 42px;
+			height: 90px;
+		}
+
+		.personal-item-visual .prep-dimension-line.depth {
+			left: 28px;
+			bottom: 46px;
+			width: 72px;
+			transform: rotate(24deg);
+		}
+
+		.personal-item-visual .prep-dimension-line.width {
+			right: 58px;
+			bottom: 42px;
+			width: 112px;
+			transform: rotate(-10deg);
+		}
+
+		.prep-baggage-card {
+			position: relative;
+			overflow: hidden;
+			background: rgba(255, 255, 255, 0.97);
+			border: 1px solid rgba(255, 255, 255, 0.74);
+			box-shadow: 0 20px 46px rgba(0, 29, 53, 0.18);
+		}
+
+		.prep-baggage-card::after {
+			content: none;
+		}
+
+		.prep-stat-row {
+			display: grid;
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+			gap: 8px;
+		}
+
+		.prep-stat-chip {
+			border-radius: 1rem;
+			background: rgba(0, 123, 194, 0.08);
+			border: 1px solid rgba(0, 123, 194, 0.12);
+			padding: 10px 8px;
+			text-align: center;
+		}
+
+		.prep-stat-chip b {
+			display: block;
+			color: #007BC2;
+			font-size: 13px;
+			line-height: 1.1;
+		}
+
+		.prep-stat-chip span {
+			display: block;
+			margin-top: 4px;
+			color: #516375;
+			font-size: 9px;
+			font-weight: 900;
+			text-transform: uppercase;
+			letter-spacing: 0.08em;
+		}
+
+		.prep-total-badge {
+			background: linear-gradient(135deg, #007BC2, #22c7b7);
+			border: 1px solid rgba(255, 255, 255, 0.3);
+			box-shadow: 0 16px 34px rgba(0, 123, 194, 0.24);
+		}
+
+		.prep-counter-scene {
+			background:
+				radial-gradient(circle at 50% 10%, rgba(255, 215, 0, 0.2), transparent 32%),
+				linear-gradient(180deg, transparent 74%, rgba(0, 123, 194, 0.8) 74% 76%, transparent 76%),
+				linear-gradient(180deg, rgba(226, 244, 255, 0.2), rgba(226, 244, 255, 0.72));
+			border-radius: 1.25rem;
+		}
+
+		.prep-float-item {
+			animation: prepItemFloat 3.4s ease-in-out infinite;
+		}
+
+		.prep-mini-card:nth-child(2) .prep-float-item {
+			animation-delay: 0.4s;
+		}
+
+		.prep-mini-card:nth-child(3) .prep-float-item {
+			animation-delay: 0.8s;
+		}
+
+		@keyframes prepItemFloat {
+
+			0%,
+			100% {
+				transform: translateY(0) rotate(0deg);
+			}
+
+			50% {
+				transform: translateY(-7px) rotate(-1.5deg);
+			}
+		}
+
+		#guide {
+			isolation: isolate;
+			background:
+				linear-gradient(160deg, #005f99 0%, #007BC2 46%, #00A8D8 100%),
+				radial-gradient(circle at 18% 18%, rgba(255, 215, 0, 0.24), transparent 30%),
+				radial-gradient(circle at 86% 28%, rgba(255, 127, 127, 0.22), transparent 28%);
+		}
+
+		.support-radar {
+			position: absolute;
+			right: -120px;
+			top: 40px;
+			width: 280px;
+			height: 280px;
+			border-radius: 9999px;
+			border: 1px solid rgba(255, 255, 255, 0.2);
+			background:
+				radial-gradient(circle, rgba(255, 255, 255, 0.18) 0 2px, transparent 3px),
+				conic-gradient(from 0deg, rgba(255, 215, 0, 0.22), transparent 34%, rgba(255, 255, 255, 0.16), transparent 70%);
+			animation: supportRadar 9s linear infinite;
+			pointer-events: none;
+		}
+
+		@keyframes supportRadar {
+			to {
+				transform: rotate(360deg);
+			}
+		}
+
+		.support-card {
+			position: relative;
+			overflow: hidden;
+			background: rgba(255, 255, 255, 0.12);
+			border: 1px solid rgba(255, 255, 255, 0.22);
+			backdrop-filter: blur(18px);
+			box-shadow: 0 18px 46px rgba(0, 29, 53, 0.18);
+			transition: transform 0.32s ease, background 0.32s ease, border-color 0.32s ease;
+		}
+
+		.support-card:hover {
+			transform: translateY(-5px);
+			background: rgba(255, 255, 255, 0.18);
+			border-color: rgba(255, 255, 255, 0.34);
+		}
+
+		.support-card::before {
+			content: "";
+			position: absolute;
+			inset: 0;
+			background: linear-gradient(115deg, transparent 0%, rgba(255, 255, 255, 0.2) 48%, transparent 64%);
+			transform: translateX(-120%);
+			animation: supportShine 5.8s ease-in-out infinite;
+		}
+
+		@keyframes supportShine {
+
+			0%,
+			62% {
+				transform: translateX(-120%);
+			}
+
+			88%,
+			100% {
+				transform: translateX(120%);
+			}
+		}
+
+		.support-call-button {
+			animation: supportPulse 2.4s ease-in-out infinite;
+		}
+
+		@keyframes supportPulse {
+
+			0%,
+			100% {
+				box-shadow: 0 0 0 0 rgba(255, 127, 127, 0.34);
+			}
+
+			50% {
+				box-shadow: 0 0 0 12px rgba(255, 127, 127, 0);
+			}
+		}
+
+		.support-chip {
+			transition: transform 0.28s ease, background 0.28s ease;
+		}
+
+		.support-chip:hover {
+			transform: translateY(-3px);
+			background: rgba(255, 255, 255, 0.18);
+		}
+
+		@keyframes heroContentIn {
+			from {
+				opacity: 0;
+				transform: translateY(24px) scale(0.97);
+				filter: blur(8px);
+			}
+
+			to {
+				opacity: 1;
+				transform: translateY(0) scale(1);
+				filter: blur(0);
+			}
+		}
+
+		#logistics .bg-white,
+		#logistics .logistics-card,
+		#stay .bg-white,
+		#itinerary .bg-white,
+		#preparation .min-w-\[300px\],
+		#guide a {
+			transition:
+				transform 0.35s ease,
+				box-shadow 0.35s ease,
+				border-color 0.35s ease;
+		}
+
+		#logistics .bg-white:hover,
+		#logistics .logistics-card:hover,
+		#stay .bg-white:hover,
+		#itinerary .bg-white:hover,
+		#preparation .min-w-\[300px\]:hover,
+		#guide a:hover {
+			transform: translateY(-5px);
+			box-shadow: 0 18px 42px rgba(0, 71, 119, 0.16);
+			border-color: rgba(0, 123, 194, 0.24);
+		}
+
+		.material-symbols-outlined {
+			transition: transform 0.35s ease;
+		}
+
+		.reveal-motion.is-visible .material-symbols-outlined,
+		#guide.is-section-visible .material-symbols-outlined {
+			animation: iconFloat 3.8s ease-in-out infinite;
+		}
+
+		#logistics .logistics-moving-bus {
+			animation: busDriveAcross 10.5s cubic-bezier(0.37, 0, 0.63, 1) infinite !important;
+		}
+
+		#logistics .logistics-moving-plane {
+			animation: planeFlyAcross 7.2s cubic-bezier(0.45, 0, 0.35, 1) infinite !important;
+		}
+
+		@keyframes iconFloat {
+
+			0%,
+			100% {
+				transform: translateY(0) rotate(0deg);
+			}
+
+			50% {
+				transform: translateY(-4px) rotate(3deg);
+			}
+		}
+
+		#itinerary .absolute.left-0.top-0.bottom-0 {
+			transform-origin: top;
+			transform: scaleY(0);
+			transition: transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+		}
+
+		#itinerary.is-section-visible .absolute.left-0.top-0.bottom-0 {
+			transform: scaleY(1);
+		}
+
+		@media (prefers-reduced-motion: reduce) {
+
+			*,
+			*::before,
+			*::after {
+				animation-duration: 0.01ms !important;
+				animation-iteration-count: 1 !important;
+				scroll-behavior: auto !important;
+				transition-duration: 0.01ms !important;
+			}
+
+			.reveal-motion {
+				opacity: 1;
+				transform: none;
+				filter: none;
+			}
+		}
+
+		@media (max-width: 640px) {
+			.guide-frame {
+				box-shadow: none;
+			}
+
+			#home .hero-script {
+				font-size: clamp(2.9rem, 13vw, 4.15rem);
+				line-height: 0.92;
+				white-space: nowrap;
+			}
+
+			#home .hero-script span {
+				font-size: clamp(2.7rem, 12vw, 3.65rem);
+			}
+
+			.bottom-guide-nav .grid {
+				grid-template-columns: repeat(6, minmax(0, 1fr));
+				padding-left: 0.4rem;
+				padding-right: 0.4rem;
+			}
+
+			.bottom-guide-nav .nav-item {
+				gap: 0.2rem;
+				font-size: 0.5rem;
+			}
+
+			.bottom-guide-nav .nav-item .material-symbols-outlined {
+				font-size: 1.25rem;
+			}
+
+			.bottom-guide-nav .nav-home .material-symbols-outlined {
+				font-size: 1.5rem;
+			}
+
+			#logistics {
+				padding: 3.5rem 1rem;
+			}
+
+			#logistics h2 {
+				font-size: 1.65rem;
+				line-height: 1.18;
+			}
+
+			#logistics .logistics-motion.mb-8 {
+				margin-bottom: 1.25rem;
+			}
+
+			#logistics .logistics-tab {
+				border-radius: 1rem;
+				gap: 0.35rem;
+				padding-top: 0.8rem;
+				padding-bottom: 0.8rem;
+				font-size: 0.68rem;
+				letter-spacing: 0.06em;
+			}
+
+			#logistics .logistics-tab .material-symbols-outlined {
+				font-size: 1rem;
+			}
+
+			#logistics .logistics-card {
+				border-radius: 1.25rem !important;
+				padding: 1rem !important;
+			}
+
+			#logistics .logistics-card h3 {
+				font-size: 1.35rem;
+				line-height: 1.18;
+			}
+
+			#logistics .logistics-card p {
+				font-size: 0.78rem;
+			}
+
+			#logistics .logistics-card p.text-\[10px\] {
+				font-size: 0.58rem;
+				letter-spacing: 0.08em;
+			}
+
+			#logistics .logistics-pin {
+				height: 3rem;
+				width: 3rem;
+				border-radius: 1rem;
+			}
+
+			#logistics .logistics-pin img {
+				height: 2.55rem;
+				width: 2.55rem;
+			}
+
+			#logistics .logistics-bus-lane,
+			#logistics .logistics-flight-lane {
+				height: 3.25rem;
+				margin: 0 0 1rem;
+			}
+
+			#logistics .logistics-flight-lane {
+				margin-top: 0;
+			}
+
+			#logistics .logistics-bus-lane::before,
+			#logistics .logistics-flight-lane::before {
+				content: "";
+				left: 1rem;
+				right: 1rem;
+				top: 50%;
+				border-top: 1px dashed rgba(0, 123, 194, 0.2);
+			}
+
+			#logistics .logistics-moving-bus {
+				width: 4.9rem;
+				height: 3rem;
+			}
+
+			#logistics .logistics-moving-plane {
+				width: 4.6rem;
+				height: 2.9rem;
+			}
+
+			#logistics .logistics-smoke-image {
+				width: 4.7rem;
+				height: 3.15rem;
+			}
+
+			#logistics .logistics-plane-smoke-image {
+				width: 4.25rem;
+				height: 2.75rem;
+			}
+
+			#logistics .grid.grid-cols-\[92px_1fr\] {
+				grid-template-columns: 4.5rem minmax(0, 1fr);
+				gap: 0.75rem;
+				border-radius: 1rem;
+				padding: 0.8rem;
+			}
+
+			#logistics .grid.grid-cols-\[92px_1fr\] .rounded-2xl {
+				border-radius: 0.85rem;
+				padding: 0.65rem;
+			}
+
+			#logistics .grid.grid-cols-\[92px_1fr\] .font-display-lg.text-3xl {
+				font-size: 1.65rem;
+			}
+
+			#logistics .font-display-lg.text-4xl {
+				font-size: 1.9rem;
+			}
+
+			#logistics .rounded-\[1\.5rem\] {
+				border-radius: 1rem;
+			}
+
+			#logistics .bg-primary.p-5 {
+				padding: 0.95rem;
+			}
+
+			#logistics .bg-primary .font-display-lg.text-3xl {
+				font-size: 1.55rem;
+			}
+
+			#logistics .bg-primary .mx-4 {
+				margin-left: 0.6rem;
+				margin-right: 0.6rem;
+			}
+
+			#logistics .mt-5.grid.grid-cols-2 {
+				gap: 0.75rem;
+			}
+
+			#logistics .mt-5.grid.grid-cols-2>div {
+				border-radius: 1rem;
+				padding: 0.85rem;
+			}
+
+			#logistics .mt-5.grid.grid-cols-2 .font-display-lg.text-2xl {
+				font-size: 1.35rem;
+				line-height: 1;
+			}
+
+			#logistics .logistics-ticket-badge {
+				width: 4.25rem;
+				height: 3rem;
+			}
+
+			#itinerary {
+				padding-top: 3.5rem;
+				padding-bottom: 3.5rem;
+			}
+
+			#itinerary .px-6 {
+				padding-left: 1rem;
+				padding-right: 1rem;
+			}
+
+			#stay {
+				padding-top: 3.5rem;
+				padding-bottom: 3.5rem;
+			}
+
+			#stay .px-6 {
+				padding-left: 1rem;
+				padding-right: 1rem;
+			}
+
+			#stay h2 {
+				font-size: 1.65rem;
+				line-height: 1.18;
+			}
+
+			#stay .stay-card {
+				border-radius: 1.25rem;
+			}
+
+			#stay .stay-card>.relative.h-\[340px\] {
+				height: 20rem;
+			}
+
+			#stay .stay-card h3 {
+				font-size: 1.35rem;
+				line-height: 1.18;
+			}
+
+			#stay .stay-card>.relative.h-\[340px\]>.absolute.bottom-5 {
+				bottom: 4rem;
+			}
+
+			#stay .stay-room-key {
+				left: auto;
+				right: 1rem;
+				bottom: 0.85rem;
+				padding: 0.45rem 0.7rem;
+			}
+
+			#stay .stay-card>.relative.z-10 {
+				padding: 1rem;
+			}
+
+			#stay .stay-card p {
+				font-size: 0.82rem;
+			}
+
+			#stay .stay-time-card {
+				border-radius: 1rem;
+				padding: 0.85rem;
+			}
+
+			#stay .stay-time-card p:first-child {
+				font-size: 0.58rem;
+				letter-spacing: 0.08em;
+			}
+
+			#stay .stay-time-card .font-display-lg {
+				font-size: 1.35rem;
+				line-height: 1;
+			}
+
+			#stay .stay-chip {
+				border-radius: 1rem;
+				gap: 0.45rem;
+				padding: 0.75rem;
+			}
+
+			#stay .stay-chip .material-symbols-outlined {
+				font-size: 1.15rem;
+			}
+
+			#stay .stay-chip span:last-child {
+				font-size: 0.58rem;
+				letter-spacing: 0.04em;
+			}
+
+			#stay button {
+				border-radius: 1rem;
+				padding-top: 0.85rem;
+				padding-bottom: 0.85rem;
+				font-size: 0.65rem;
+				letter-spacing: 0.08em;
+			}
+
+			#souvenir-food {
+				padding-top: 3.5rem;
+				padding-bottom: 3.5rem;
+			}
+
+			#souvenir-food .px-6 {
+				padding-left: 1rem;
+				padding-right: 1rem;
+			}
+
+			#souvenir-food .souvenir-float-icon.icon-a {
+				top: 0.9rem;
+				right: 0.9rem;
+				width: 2.5rem;
+				height: 2.5rem;
+				border-radius: 0.9rem;
+			}
+
+			#souvenir-food .souvenir-float-icon.icon-a .material-symbols-outlined {
+				font-size: 1.35rem;
+			}
+
+			#souvenir-food h2 {
+				font-size: 1.65rem;
+				line-height: 1.18;
+			}
+
+			#souvenir-food .relative.z-10.px-6.mb-8 {
+				margin-bottom: 1.25rem;
+			}
+
+			#souvenir-food .relative.z-10.px-6.mb-8>p {
+				font-size: 0.82rem;
+			}
+
+			#souvenir-food .local-quick-chip {
+				border-radius: 9999px;
+				padding: 0.42rem 0.65rem;
+				font-size: 0.58rem;
+				letter-spacing: 0.04em;
+			}
+
+			#souvenir-food .local-tabs {
+				border-radius: 1rem;
+				padding: 0.35rem;
+			}
+
+			#souvenir-food .local-tab {
+				border-radius: 0.85rem;
+				gap: 0.35rem;
+				padding: 0.72rem 0.5rem;
+				font-size: 0.62rem;
+				letter-spacing: 0.06em;
+			}
+
+			#souvenir-food .local-tab .material-symbols-outlined {
+				font-size: 1rem;
+			}
+
+			#souvenir-food .souvenir-feature-card,
+			#souvenir-food .food-feature-card,
+			#souvenir-food .local-tip-card {
+				border-radius: 1.25rem !important;
+				padding: 1rem !important;
+			}
+
+			#souvenir-food .souvenir-feature-card h3,
+			#souvenir-food .food-feature-card h3 {
+				font-size: 1.35rem;
+				line-height: 1.18;
+			}
+
+			#souvenir-food .souvenir-feature-card p.text-\[10px\],
+			#souvenir-food .food-feature-card p.text-\[10px\] {
+				font-size: 0.58rem;
+				letter-spacing: 0.08em;
+			}
+
+			#souvenir-food .souvenir-feature-card .h-14,
+			#souvenir-food .food-feature-card .h-14 {
+				height: 3rem;
+				width: 3rem;
+				border-radius: 1rem;
+			}
+
+			#souvenir-food .souvenir-feature-card .text-3xl,
+			#souvenir-food .food-feature-card .text-3xl {
+				font-size: 1.45rem;
+			}
+
+			#souvenir-food .local-photo-grid,
+			#souvenir-food .food-photo-strip {
+				gap: 0.55rem;
+				margin-top: 1rem;
+			}
+
+			#souvenir-food .local-photo {
+				border-radius: 1rem;
+				min-height: 7.5rem;
+			}
+
+			#souvenir-food .local-photo.tall {
+				min-height: 10rem;
+			}
+
+			#souvenir-food .local-photo-caption {
+				left: 0.55rem;
+				right: 0.55rem;
+				bottom: 0.55rem;
+				padding: 0.35rem 0.45rem;
+				font-size: 0.58rem;
+				letter-spacing: 0.04em;
+			}
+
+			#souvenir-food .local-mini-list {
+				margin-top: 1rem;
+				gap: 0.75rem;
+			}
+
+			#souvenir-food .local-mini-list li {
+				border-radius: 1rem;
+				gap: 0.65rem;
+				padding: 0.75rem;
+			}
+
+			#souvenir-food .local-item-icon {
+				height: 2.4rem;
+				width: 2.4rem;
+				border-radius: 0.85rem;
+			}
+
+			#souvenir-food .local-mini-list h4,
+			#souvenir-food .food-dish-card h4 {
+				font-size: 0.78rem;
+				line-height: 1.25;
+			}
+
+			#souvenir-food .local-mini-list p,
+			#souvenir-food .food-dish-card p,
+			#souvenir-food .local-tip-card p {
+				font-size: 0.72rem;
+			}
+
+			#souvenir-food .food-feature-card .mt-5.grid.grid-cols-2 {
+				gap: 0.75rem;
+				margin-top: 1rem;
+			}
+
+			#souvenir-food .food-dish-card {
+				border-radius: 1rem !important;
+				padding: 0.85rem !important;
+			}
+
+			#souvenir-food .food-dish-card .material-symbols-outlined {
+				font-size: 1.2rem;
+			}
+
+			#preparation {
+				padding-top: 3.5rem;
+				padding-bottom: 3.5rem;
+			}
+
+			#preparation .px-6 {
+				padding-left: 1rem;
+				padding-right: 1rem;
+			}
+
+			#preparation h2 {
+				font-size: 1.65rem;
+				line-height: 1.18;
+			}
+
+			#preparation .relative.z-10.px-6.mb-8 {
+				margin-bottom: 1.25rem;
+			}
+
+			#preparation .prep-visual-board {
+				border-radius: 1.25rem !important;
+				padding: 1rem !important;
+			}
+
+			#preparation .prep-board-hero {
+				border-radius: 1.15rem !important;
+				padding: 1rem !important;
+			}
+
+			#preparation .prep-board-hero h3 {
+				font-size: 1.35rem;
+				line-height: 1.18;
+			}
+
+			#preparation .prep-board-hero p.text-\[10px\] {
+				font-size: 0.58rem;
+				letter-spacing: 0.08em;
+			}
+
+			#preparation .prep-board-hero .h-14 {
+				height: 3rem;
+				width: 3rem;
+				border-radius: 1rem;
+			}
+
+			#preparation .prep-board-hero .text-3xl {
+				font-size: 1.45rem;
+			}
+
+			#preparation .prep-board-hero .grid {
+				gap: 0.4rem;
+				font-size: 0.56rem;
+				letter-spacing: 0.04em;
+			}
+
+			#preparation .prep-board-hero .grid span {
+				padding: 0.45rem 0.35rem;
+			}
+
+			#preparation .prep-section-label,
+			#preparation .prep-dark-label {
+				padding: 0.55rem 0.85rem;
+				font-size: 0.62rem;
+				letter-spacing: 0.06em;
+			}
+
+			#preparation .prep-scroll-button {
+				height: 2.25rem;
+				width: 2.25rem;
+				border-radius: 0.85rem;
+			}
+
+			#preparation .prep-scroll-strip {
+				gap: 0.75rem;
+				margin-top: 1rem;
+			}
+
+			#preparation .prep-mini-card {
+				min-width: 9.5rem !important;
+				border-radius: 1rem !important;
+				padding: 0.85rem !important;
+			}
+
+			#preparation .prep-mini-card img {
+				height: 5.5rem;
+			}
+
+			#preparation .prep-mini-card h3 {
+				font-size: 0.88rem;
+				line-height: 1.2;
+			}
+
+			#preparation .prep-mini-card p {
+				font-size: 0.7rem;
+			}
+
+			#preparation .prep-baggage-card {
+				border-radius: 1.15rem !important;
+				padding: 1rem !important;
+			}
+
+			#preparation .carry-on-visual {
+				max-width: 15.5rem;
+				padding-bottom: 3.4rem;
+				padding-right: 1.75rem;
+			}
+
+			#preparation .carry-on-visual img {
+				height: 12rem;
+			}
+
+			#preparation .carry-on-visual .prep-dimension-line.vertical {
+				right: 1.85rem;
+				top: 3.05rem;
+				height: 7rem;
+			}
+
+			#preparation .carry-on-visual .prep-dimension-line.depth {
+				left: 1.75rem;
+				bottom: 3.45rem;
+				width: 4.75rem;
+				transform: rotate(31deg);
+			}
+
+			#preparation .carry-on-visual .prep-dimension-line.width {
+				right: 3.7rem;
+				bottom: 3.2rem;
+				width: 4.75rem;
+				transform: rotate(-35deg);
+			}
+
+			#preparation .personal-item-visual {
+				max-width: 15.5rem;
+				padding-bottom: 3.75rem;
+				padding-right: 1.45rem;
+			}
+
+			#preparation .personal-item-visual img {
+				height: 11rem;
+			}
+
+			#preparation .personal-item-visual .prep-dimension-line.vertical {
+				right: 1.15rem;
+				top: 3.35rem;
+				height: 5.65rem;
+			}
+
+			#preparation .personal-item-visual .prep-dimension-line.depth {
+				left: 1.65rem;
+				bottom: 4.05rem;
+				width: 4rem;
+				transform: rotate(25deg);
+			}
+
+			#preparation .personal-item-visual .prep-dimension-line.width {
+				right: 2.35rem;
+				bottom: 2.95rem;
+				width: 5.25rem;
+				transform: rotate(-9deg);
+			}
+
+			#preparation .prep-counter-scene img {
+				height: 10.5rem;
+			}
+
+			#preparation .carry-on-visual span,
+			#preparation .personal-item-visual span {
+				font-size: 0.68rem;
+				padding: 0.2rem 0.45rem;
+				z-index: 2;
+			}
+
+			#preparation .carry-on-visual span:nth-of-type(1) {
+				right: 2.45rem;
+				top: 5.85rem;
+			}
+
+			#preparation .carry-on-visual span:nth-of-type(2) {
+				left: 1.55rem;
+				bottom: 1.25rem;
+			}
+
+			#preparation .carry-on-visual span:nth-of-type(3) {
+				right: 2.35rem;
+				bottom: 1.2rem;
+			}
+
+			#preparation .personal-item-visual span:nth-of-type(1) {
+				right: -1.8rem;
+				top: 4.6rem;
+			}
+
+			#preparation .personal-item-visual span:nth-of-type(2) {
+				left: 1.25rem;
+				bottom: 1.25rem;
+			}
+
+			#preparation .personal-item-visual span:nth-of-type(3) {
+				right: 1.25rem;
+				bottom: 1rem;
+			}
+
+			#preparation .prep-stat-row {
+				gap: 0.5rem;
+			}
+
+			#preparation .prep-stat-chip {
+				border-radius: 0.85rem;
+				padding: 0.65rem 0.45rem;
+			}
+
+			#preparation .prep-stat-chip b {
+				font-size: 0.72rem;
+			}
+
+			#preparation .prep-stat-chip span {
+				font-size: 0.54rem;
+				letter-spacing: 0.04em;
+			}
+
+			#preparation .prep-total-badge {
+				border-radius: 1rem;
+				margin-top: 1rem;
+				padding: 0.85rem;
+				font-size: 0.78rem;
+			}
+
+			#preparation .prep-baggage-card h4 {
+				font-size: 0.92rem;
+			}
+
+			#preparation .prep-baggage-card p {
+				font-size: 0.72rem;
+			}
+
+			#guide {
+				border-top-left-radius: 2rem !important;
+				border-top-right-radius: 2rem !important;
+				padding: 3.5rem 1rem 5.75rem !important;
+			}
+
+			#guide .support-radar {
+				right: -4.5rem;
+				top: 0.8rem;
+				width: 11rem;
+				height: 11rem;
+				opacity: 0.58;
+			}
+
+			#guide .inline-flex {
+				max-width: 100%;
+				gap: 0.35rem;
+				padding: 0.45rem 0.75rem;
+				font-size: 0.58rem;
+				letter-spacing: 0.12em;
+				white-space: normal;
+			}
+
+			#guide h2 {
+				margin-top: 0.85rem;
+				margin-bottom: 0.45rem;
+				font-size: 2rem;
+				line-height: 1.05;
+			}
+
+			#guide p.mx-auto {
+				max-width: 15rem;
+				margin-bottom: 1.25rem;
+				font-size: 0.68rem;
+				letter-spacing: 0.1em;
+			}
+
+			#guide .support-card {
+				border-radius: 1.25rem !important;
+				padding: 1rem !important;
+			}
+
+			#guide .support-hotline-row {
+				align-items: center;
+				gap: 0.75rem;
+				margin-bottom: 1.25rem !important;
+			}
+
+			#guide .support-card p.text-\[10px\] {
+				font-size: 0.58rem;
+				letter-spacing: 0.1em;
+			}
+
+			#guide .support-card a[href^="tel"].block {
+				margin-top: 0.35rem;
+				font-size: 2rem;
+				line-height: 1;
+				overflow-wrap: anywhere;
+			}
+
+			#guide .support-card .text-xs {
+				font-size: 0.68rem;
+				letter-spacing: 0.06em;
+			}
+
+			#guide .support-call-button {
+				width: 3rem;
+				height: 3rem;
+				border-radius: 1rem;
+			}
+
+			#guide .support-call-button .material-symbols-outlined {
+				font-size: 1.55rem;
+			}
+
+			#guide .support-card .grid.grid-cols-2 {
+				gap: 0.55rem;
+			}
+
+			#guide .support-chip {
+				display: flex;
+				min-height: 4.9rem;
+				flex-direction: column;
+				align-items: center;
+				justify-content: center;
+				border-radius: 1rem !important;
+				padding: 0.7rem 0.45rem !important;
+			}
+
+			#guide .support-chip .material-symbols-outlined {
+				font-size: 1.45rem;
+			}
+
+			#guide .support-chip p {
+				margin-top: 0.35rem;
+				font-size: 0.56rem;
+				line-height: 1.2;
+				letter-spacing: 0.06em;
+			}
+
+			#guide .support-card .mt-5.rounded-\[1\.5rem\] {
+				margin-top: 0.85rem;
+				border-radius: 1rem;
+				padding: 0.85rem;
+			}
+
+			#guide .support-card .mt-5.rounded-\[1\.5rem\] .material-symbols-outlined {
+				font-size: 1.25rem;
+			}
+
+			#guide .support-card .mt-5.rounded-\[1\.5rem\] p.text-sm {
+				font-size: 0.72rem;
+				letter-spacing: 0.06em;
+			}
+
+			#guide .mt-5.grid.grid-cols-3 {
+				gap: 0.5rem;
+			}
+
+			#guide .mt-5.grid.grid-cols-3>div {
+				border-radius: 1rem;
+				padding: 0.65rem 0.35rem;
+			}
+
+			#guide .mt-5.grid.grid-cols-3 .text-xl {
+				font-size: 1rem;
+				line-height: 1;
+			}
+
+			#guide .mt-5.grid.grid-cols-3 .text-\[9px\] {
+				font-size: 0.5rem;
+				line-height: 1.2;
+				letter-spacing: 0.05em;
+			}
+
+			.itinerary-tabs {
+				overflow-x: scroll;
+				overflow-y: hidden;
+				gap: 0.625rem;
+				margin-bottom: 1.5rem;
+				padding-top: 0.35rem;
+				padding-bottom: 0.65rem;
+				padding-left: 1rem;
+				padding-right: 1rem;
+				min-height: 5.35rem;
+				align-items: flex-start;
+				scroll-snap-type: x mandatory;
+				-webkit-overflow-scrolling: touch;
+				overscroll-behavior-x: contain;
+			}
+
+			.itinerary-tabs.no-scrollbar {
+				-ms-overflow-style: auto;
+				scrollbar-width: thin;
+				scrollbar-color: rgba(0, 123, 194, 0.38) rgba(0, 123, 194, 0.08);
+			}
+
+			.itinerary-tabs.no-scrollbar::-webkit-scrollbar {
+				display: block;
+				height: 4px;
+			}
+
+			.itinerary-tabs.no-scrollbar::-webkit-scrollbar-track {
+				border-radius: 9999px;
+				background: rgba(0, 123, 194, 0.08);
+			}
+
+			.itinerary-tabs.no-scrollbar::-webkit-scrollbar-thumb {
+				border-radius: 9999px;
+				background: rgba(0, 123, 194, 0.38);
+			}
+
+			.itinerary-tab {
+				flex: 0 0 auto;
+				min-width: 5.75rem !important;
+				border-radius: 1rem;
+				padding: 0.72rem 1rem 0.68rem;
+				text-align: center;
+				scroll-snap-align: start;
+				box-shadow: 0 8px 18px rgba(0, 71, 119, 0.08);
+			}
+
+			.itinerary-tab.is-active {
+				animation: none;
+				transform: none;
+			}
+
+			.itinerary-tab .font-label-lg {
+				font-size: 0.62rem;
+				letter-spacing: 0.07em;
+				white-space: nowrap;
+			}
+
+			.itinerary-tab-date {
+				margin-top: 0.2rem;
+				font-size: 0.58rem;
+				letter-spacing: 0.02em;
+				white-space: nowrap;
+			}
+
+			.itinerary-spotlight {
+				border-radius: 1.25rem !important;
+				padding: 1.1rem !important;
+			}
+
+			.itinerary-spotlight h3 {
+				font-size: 1.25rem;
+			}
+
+			.itinerary-sticker {
+				position: static;
+				width: fit-content;
+				margin-bottom: 0.75rem;
+				padding: 0.35rem 0.55rem;
+			}
+
+			.itinerary-track {
+				padding-left: 0 !important;
+			}
+
+			.itinerary-card {
+				border-radius: 1rem !important;
+				padding: 1rem !important;
+			}
+
+			.itinerary-card h4 {
+				padding-right: 0;
+				font-size: 1.05rem;
+			}
+
+			.itinerary-card-icon {
+				display: none;
+			}
+		}
+	</style>
+</head>
+
+<body class="bg-background text-on-background font-body-md overflow-x-hidden selection:bg-primary/20">
+	<canvas class="fireworks-canvas" id="fireworksCanvas" aria-hidden="true"></canvas>
+	<div class="language-switch" aria-label="言語を選択">
+		<a href="../" lang="vi">VI</a>
+		<a class="is-active" href="./" lang="ja" aria-current="page">JP</a>
+	</div>
+	<div class="guide-frame">
+		<!-- Section 1: FULL-SCREEN HERO -->
+		<section
+			class="relative h-screen flex flex-col items-center justify-center text-center px-6 overflow-hidden hero-pattern"
+			id="home">
+			<div class="hero-scroll-progress"></div>
+			<div class="hero-media absolute inset-0 z-0">
+				<img alt="ニャチャンの海と島" class="hero-slide" fetchpriority="high" decoding="async"
+					src="../images/photo-1540541338287-41700207dee6.avif" />
+				<img alt="ニャチャンのビーチリゾート" class="hero-slide" loading="lazy" decoding="async"
+					src="../images/photo-1507525428034-b723cf961d3e.avif" />
+				<img alt="ニャチャンの青い湾" class="hero-slide" loading="lazy" decoding="async"
+					src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1400&q=76" />
+				<img alt="夏のビーチ旅行" class="hero-slide" loading="lazy" decoding="async"
+					src="https://images.unsplash.com/photo-1520454974749-611b7248ffdb?auto=format&fit=crop&w=1400&q=76" />
+				<div class="absolute inset-0 bg-gradient-to-b from-background/10 via-background/15 to-background/45">
+				</div>
+				<div class="hero-scroll-shade absolute inset-0 bg-primary"></div>
+			</div>
+			<div class="hero-content relative z-10 space-y-4">
+				<span
+					class="inline-block bg-tertiary text-primary font-bold font-label-lg px-4 py-1.5 rounded-full uppercase tracking-[0.2em] text-[10px] border border-primary/10 shadow-sm">THK
+					HOLDING Vietnam</span>
+				<h1 class="hero-script text-[62px] leading-[0.9] tracking-wide">Company's Travel<br /><span
+						class="block mt-3 text-[58px] animate-float">2026</span></h1>
+				<div class="flex flex-col gap-3 w-full max-w-[260px] mx-auto pt-8">
+					<button
+						class="bg-primary text-white py-4 rounded-xl font-label-lg shadow-lg flex items-center justify-center gap-2 uppercase tracking-widest text-xs transform transition-transform active:scale-95"
+						type="button" data-scroll-target="logistics">
+						ガイドを見る
+						<span class="material-symbols-outlined text-sm" data-icon="arrow_downward">arrow_downward</span>
+					</button>
+				</div>
+			</div>
+			<!-- スクロール Indicator -->
+			<div class="hero-scroll-cue absolute bottom-12 left-1/2 flex flex-col items-center gap-2">
+				<div class="w-[1px] h-12 bg-primary"></div>
+				<span class="text-[10px] uppercase tracking-widest font-bold text-primary vertical-text">スクロール</span>
+			</div>
+			<!-- Wavy Bottom Transition -->
+			<div class="absolute bottom-0 left-0 w-full overflow-hidden leading-[0]">
+				<svg class="relative block w-[150%] h-[40px]" preserveAspectRatio="none" viewBox="0 0 1200 120">
+					<path
+						d="M0,64L48,80C96,96,192,128,288,128C384,128,480,96,576,80C672,64,768,64,864,80C960,96,1056,128,1152,128C1248,128,1344,96,1392,80L1440,64L1440,120L1392,120C1344,120,1248,120,1152,120C1056,120,960,120,864,120C768,120,672,120,576,120C480,120,384,120,288,120C192,120,96,120,48,120L0,120Z"
+						fill="#E3F2FD"></path>
+				</svg>
+			</div>
+		</section>
+		<!-- Section 2: LOGISTICS -->
+		<section class="py-20 px-6 bg-surface-container-low relative overflow-hidden" id="logistics">
+			<div class="absolute inset-0 wavy-bg pointer-events-none"></div>
+			<div class="logistics-aura"></div>
+			<div class="logistics-sky-decor">
+				<span class="logistics-cloud cloud-one"></span>
+				<span class="logistics-cloud cloud-two"></span>
+				<span class="logistics-sparkle sparkle-one"></span>
+				<span class="logistics-sparkle sparkle-two"></span>
+				<span class="logistics-sparkle sparkle-three"></span>
+			</div>
+			<div class="relative z-10">
+				<div class="text-center mb-8 logistics-motion">
+					<span
+						class="inline-flex items-center gap-2 rounded-full bg-white/80 px-4 py-2 text-[10px] font-black uppercase tracking-[0.2em] text-secondary shadow-sm border border-white">
+						<span class="material-symbols-outlined text-sm"
+							data-icon="event_available">event_available</span>
+						集合時間
+					</span>
+					<h2 class="font-headline-md text-3xl text-primary mt-4">時間・集合場所</h2>
+				</div>
+				<div
+					class="logistics-motion mb-8 rounded-[1.5rem] border border-white/70 bg-white/65 p-1.5 shadow-[0_14px_42px_rgba(0,71,119,0.12)] backdrop-blur-xl">
+					<div class="grid grid-cols-2 gap-1" role="tablist" aria-label="移動方向を選択">
+						<button
+							class="logistics-tab is-active flex items-center justify-center gap-2 rounded-2xl py-4 font-label-lg text-xs uppercase tracking-wider"
+							data-logistics-tab="outbound" type="button" role="tab" aria-selected="true"
+							aria-controls="logistics-panel-outbound" id="logistics-tab-outbound">
+							<span class="material-symbols-outlined text-base"
+								data-icon="flight_takeoff">flight_takeoff</span>
+							往路
+						</button>
+						<button
+							class="logistics-tab flex items-center justify-center gap-2 rounded-2xl py-4 font-label-lg text-xs uppercase tracking-wider"
+							data-logistics-tab="return" type="button" role="tab" aria-selected="false"
+							aria-controls="logistics-panel-return" id="logistics-tab-return">
+							<span class="material-symbols-outlined text-base" data-icon="flight_land">flight_land</span>
+							復路
+						</button>
+					</div>
+				</div>
+				<div class="logistics-panel is-active" data-logistics-panel="outbound" role="tabpanel"
+					id="logistics-panel-outbound" aria-labelledby="logistics-tab-outbound">
+					<div class="space-y-5">
+						<div class="logistics-card logistics-motion rounded-[2rem] p-6">
+							<div class="relative z-10">
+								<div class="flex items-start justify-between gap-4">
+									<div>
+										<p class="text-[10px] font-black uppercase tracking-[0.22em] text-secondary">
+											最初の集合場所</p>
+										<h3 class="mt-2 font-headline-md text-2xl leading-tight text-primary">The West
+											Tower</h3>
+									</div>
+									<div class="logistics-pin flex h-16 w-16 shrink-0 items-center justify-center">
+										<img alt="Xe bus" class="h-14 w-14 object-contain drop-shadow-lg"
+											src="../images/bus-icon.png" />
+									</div>
+								</div>
+								<div class="logistics-bus-lane">
+									<img alt="Xe bus" class="logistics-moving-bus" src="../images/bus.png" />
+								</div>
+								<div
+									class="grid grid-cols-[92px_1fr] gap-4 rounded-[1.5rem] bg-surface-container-low/90 p-4 border border-primary/10">
+									<div class="rounded-2xl bg-white p-3 text-center shadow-sm">
+										<p class="text-[10px] font-black uppercase tracking-widest text-primary">月曜日
+										</p>
+										<p class="font-display-lg text-3xl leading-none text-secondary">06</p>
+										<p class="text-[10px] font-bold uppercase text-on-surface-variant">7月</p>
+									</div>
+									<div class="flex flex-col justify-center">
+										<p
+											class="text-[10px] font-black uppercase tracking-[0.18em] text-on-surface-variant">
+											バス出発</p>
+										<p class="mt-1 font-display-lg text-4xl leading-none text-primary">午前5:30</p>
+										<p
+											class="mt-2 inline-flex w-fit rounded-full bg-error/10 px-3 py-1 text-[10px] font-black uppercase tracking-wider text-error">
+											15分前にお集まりください</p>
+									</div>
+								</div>
+								<div
+									class="mt-5 flex items-start gap-3 rounded-[1.25rem] border border-dashed border-primary/20 bg-white/75 p-4">
+									<span class="material-symbols-outlined mt-0.5 text-secondary"
+										data-icon="location_on">location_on</span>
+									<div>
+										<p class="font-headline-md text-lg leading-tight text-primary">265 Cau Giay, Hanoi</p>
+										<p class="mt-1 text-xs leading-relaxed text-on-surface-variant">集合場所：
+											メインロビーに集合し、乗車前に名簿で出席確認を行います。</p>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="logistics-card logistics-motion rounded-[2rem] p-6 pb-8">
+							<div class="relative z-10">
+								<div class="flex items-center justify-between">
+									<div>
+										<p class="text-[10px] font-black uppercase tracking-[0.22em] text-secondary">
+											フライト</p>
+										<h3 class="mt-2 font-headline-md text-2xl text-primary">VN1593</h3>
+									</div>
+									<div class="logistics-ticket-badge" aria-label="第1ターミナル">
+										<img alt="Vé máy bay 第1ターミナル" src="../images/tl.webp" />
+									</div>
+								</div>
+								<div class="logistics-flight-lane">
+									<img alt="" aria-hidden="true"
+										class="logistics-smoke-image logistics-plane-smoke-image"
+										src="../images/pngtree-smoke-white-cartoon-escape-png-image_1177712.jpg" />
+									<img alt="飛行機" class="logistics-moving-plane"
+										src="../images/pngtree-airplane-icon-png-image_239094.jpg" />
+								</div>
+								<div
+									class="rounded-[1.5rem] bg-primary p-5 text-white shadow-[0_18px_42px_rgba(0,123,194,0.22)]">
+									<div class="flex items-center justify-between">
+										<div>
+											<p class="font-display-lg text-3xl leading-none">09:40</p>
+											<p
+												class="mt-1 text-[10px] font-bold uppercase tracking-wider text-white/70">
+												HAN ハノイ</p>
+										</div>
+										<div class="mx-4 flex flex-1 items-center">
+											<div class="logistics-route-line h-[1px] flex-1"></div>
+											<span class="material-symbols-outlined mx-2 animate-float text-tertiary"
+												data-icon="flight">flight</span>
+											<div class="logistics-route-line h-[1px] flex-1"></div>
+										</div>
+										<div class="text-right">
+											<p class="font-display-lg text-3xl leading-none">11:35</p>
+											<p
+												class="mt-1 text-[10px] font-bold uppercase tracking-wider text-white/70">
+												CXR Cam Ranh</p>
+										</div>
+									</div>
+								</div>
+								<div class="mt-5 grid grid-cols-2 gap-3">
+									<div class="rounded-2xl bg-surface-container-low p-4 border border-primary/10">
+										<p
+											class="text-[10px] font-black uppercase tracking-widest text-on-surface-variant">
+											集合</p>
+										<p class="mt-1 font-display-lg text-2xl text-primary">午前8:15</p>
+									</div>
+									<div class="rounded-2xl bg-surface-container-low p-4 border border-primary/10">
+										<p
+											class="text-[10px] font-black uppercase tracking-widest text-on-surface-variant">
+											場所</p>
+										<p class="mt-1 font-headline-md text-base leading-tight text-primary">Sân bay
+											ノイバイ</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="logistics-panel" data-logistics-panel="return" role="tabpanel"
+					id="logistics-panel-return" aria-labelledby="logistics-tab-return" hidden>
+					<div class="space-y-5">
+						<div class="logistics-card rounded-[2rem] p-6">
+							<div class="relative z-10">
+								<div class="mb-6 flex items-start justify-between gap-4">
+									<div>
+										<p class="text-[10px] font-black uppercase tracking-[0.22em] text-secondary">
+											ハノイへの復路</p>
+										<h3 class="mt-2 font-headline-md text-2xl leading-tight text-primary">カムラン空港</h3>
+									</div>
+									<div
+										class="logistics-pin flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-secondary text-white shadow-lg">
+										<span class="material-symbols-outlined"
+											data-icon="flight_land">flight_land</span>
+									</div>
+								</div>
+								<div class="rounded-[1.5rem] bg-white/80 p-4 border border-primary/10">
+									<div
+										class="flex items-center justify-between border-b border-dashed border-primary/20 pb-4">
+										<div>
+											<p
+												class="text-[10px] font-black uppercase tracking-widest text-on-surface-variant">
+												集合</p>
+											<p class="mt-1 font-display-lg text-3xl text-primary">14:00</p>
+										</div>
+										<div class="text-right">
+											<p
+												class="text-[10px] font-black uppercase tracking-widest text-on-surface-variant">
+												日付</p>
+											<p class="mt-1 font-headline-md text-lg text-primary">09/07/2026</p>
+										</div>
+									</div>
+									<div class="pt-4">
+										<p class="font-headline-md text-lg text-primary">カムラン空港 出発ロビー
+										</p>
+										<p class="mt-1 text-xs leading-relaxed text-on-surface-variant">Thông tin chuyến
+											bay chiều về có thể cập nhật theo vé đoàn.</p>
+									</div>
+								</div>
+								<div
+									class="mt-5 flex items-center gap-3 rounded-[1.25rem] bg-tertiary/25 p-4 text-primary">
+									<span class="material-symbols-outlined text-secondary" data-icon="info">info</span>
+									<p class="text-xs font-bold leading-relaxed">リゾート出発前に身分証明書/パスポートと機内持ち込み手荷物を準備してください。</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="hidden">
+					<div class="text-center mb-10">
+						<h2 class="font-headline-md text-3xl text-primary">時間・集合場所</h2>
+						<p class="text-secondary font-label-lg uppercase tracking-widest text-[10px] mt-1 font-bold">
+							Meeting
+							Time</p>
+					</div>
+					<!-- Prominent Mobile Tabs -->
+					<div class="flex gap-2 mb-10 bg-white/50 backdrop-blur p-1.5 rounded-2xl border border-primary/10">
+						<button
+							class="flex-1 py-4 bg-primary text-white rounded-xl font-label-lg shadow-md text-sm uppercase tracking-wider transition-all">Chiều
+							Đi</button>
+						<button
+							class="flex-1 py-4 text-primary font-label-lg text-sm uppercase tracking-wider hover:bg-white/50 rounded-xl">Chiều
+							Về</button>
+					</div>
+					<div class="space-y-8">
+						<!-- Shuttle Bus Card -->
+						<div class="bg-white p-6 rounded-3xl border border-primary/10 shadow-sm space-y-6">
+							<div
+								class="flex items-center justify-between border-b border-dashed border-primary/20 pb-4">
+								<span class="font-display-lg text-lg uppercase tracking-tighter text-primary">Xe
+									buýt</span>
+								<span class="material-symbols-outlined text-secondary"
+									data-icon="directions_bus">directions_bus</span>
+							</div>
+							<div class="grid grid-cols-[80px_1fr] gap-4">
+								<div
+									class="flex flex-col items-center justify-center bg-surface-container-low rounded-2xl p-2 border border-primary/5">
+									<span class="material-symbols-outlined text-primary mb-1"
+										data-icon="schedule">schedule</span>
+									<span class="text-[10px] text-primary font-bold uppercase">Thời gian</span>
+								</div>
+								<div>
+									<p class="text-xs text-on-surface-variant mb-0.5">06 7月, 2026</p>
+									<p class="text-2xl font-display-lg leading-none text-primary">午前5:30</p>
+									<p class="text-[10px] text-error font-bold mt-1 uppercase">Vui lòng đúng giờ!</p>
+								</div>
+							</div>
+							<div class="grid grid-cols-[80px_1fr] gap-4">
+								<div
+									class="flex flex-col items-center justify-center bg-surface-container-low rounded-2xl p-2 border border-primary/5">
+									<span class="material-symbols-outlined text-primary mb-1"
+										data-icon="location_on">location_on</span>
+									<span class="text-[10px] text-primary font-bold uppercase">場所</span>
+								</div>
+								<div>
+									<p class="text-xs text-on-surface-variant mb-0.5">Điểm tập trung 1</p>
+									<p class="text-lg font-headline-md leading-tight text-primary">The West Tower</p>
+									<p class="text-[10px] text-on-surface-variant mt-1 uppercase">265 Cau Giay, Hanoi
+									</p>
+								</div>
+							</div>
+						</div>
+						<!-- Flight Card -->
+						<div
+							class="bg-white p-6 rounded-3xl border border-primary/10 shadow-sm space-y-6 relative overflow-hidden">
+							<div class="absolute -right-4 -top-4 opacity-[0.05] text-primary">
+								<span class="material-symbols-outlined text-9xl"
+									data-icon="flight_takeoff">flight_takeoff</span>
+							</div>
+							<div
+								class="flex items-center justify-between border-b border-dashed border-primary/20 pb-4">
+								<span class="font-display-lg text-lg uppercase tracking-tighter text-primary">Máy
+									bay</span>
+								<span class="material-symbols-outlined text-secondary"
+									data-icon="local_airport">local_airport</span>
+							</div>
+							<div class="grid grid-cols-[80px_1fr] gap-4">
+								<div
+									class="flex flex-col items-center justify-center bg-surface-container-low rounded-2xl p-2 border border-primary/5">
+									<span class="material-symbols-outlined text-primary mb-1"
+										data-icon="nest_clock_farsight_analog">nest_clock_farsight_analog</span>
+									<span class="text-[10px] text-primary font-bold uppercase">集合</span>
+								</div>
+								<div>
+									<p class="text-xs text-on-surface-variant mb-0.5">06 7月, 2026</p>
+									<p class="text-2xl font-display-lg leading-none text-primary">午前8:15</p>
+									<p class="text-[10px] text-error font-bold mt-1 uppercase">Tại ノイバイ空港</p>
+								</div>
+							</div>
+							<div class="bg-surface-container-low p-4 rounded-2xl space-y-3">
+								<div
+									class="flex justify-between items-center text-[10px] font-bold text-primary uppercase tracking-widest border-b border-primary/10 pb-2">
+									<span>VN1593</span>
+									<span>第1ターミナル</span>
+								</div>
+								<div class="flex justify-between items-center">
+									<div class="text-left">
+										<p class="text-lg font-display-lg text-primary">09:40</p>
+										<p class="text-[10px] text-on-surface-variant">HAN • ハノイ</p>
+									</div>
+									<div class="flex-1 flex flex-col items-center px-4">
+										<div class="w-full border-t border-dashed border-secondary relative h-[1px]">
+											<span
+												class="material-symbols-outlined absolute -top-2 left-1/2 -translate-x-1/2 text-secondary bg-surface-container-low px-1 text-xs"
+												data-icon="flight">flight</span>
+										</div>
+									</div>
+									<div class="text-right">
+										<p class="text-lg font-display-lg text-primary">11:35</p>
+										<p class="text-[10px] text-on-surface-variant">CXR • Cam Ranh</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- Wavy Divider -->
+			<div class="absolute -bottom-1 left-0 w-full overflow-hidden leading-[0] z-20">
+				<svg class="relative block w-[150%] h-[40px]" preserveAspectRatio="none" viewBox="0 0 1200 120">
+					<path
+						d="M0,64L120,58.7C240,53,480,43,720,48C960,53,1200,75,1320,85.3L1440,96L1440,120L1320,120C1200,120,960,120,720,120C480,120,240,120,120,120L0,120Z"
+						fill="#F0F8FF"></path>
+				</svg>
+			</div>
+		</section>
+		<!-- Section 3: ACCOMMODATION -->
+		<section class="py-20 bg-background" id="stay">
+			<div class="stay-wave"></div>
+			<div class="px-6 mb-10 text-center relative z-10">
+				<span
+					class="inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-2 text-[10px] font-black uppercase tracking-[0.2em] text-primary border border-primary/10">
+					<span class="material-symbols-outlined text-sm" data-icon="villa">villa</span>
+					リゾート滞在
+				</span>
+				<h2 class="font-headline-md text-3xl text-primary mt-4">宿泊先</h2>
+			</div>
+			<div class="space-y-6 px-6 relative z-10">
+				<div class="stay-card rounded-[2rem]">
+					<div class="relative h-[340px] overflow-hidden">
+						<img alt="Amiana Resort Nha Trang" class="stay-photo h-full w-full object-cover"
+							src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/173068744.jpg?k=3de408ee3981131dd68468182154e96169d5497d8e41e91e3d5ec174c89120a7&o=" />
+						<div class="absolute inset-0 bg-gradient-to-t from-black/42 via-transparent to-transparent">
+						</div>
+						<span class="stay-sparkle sparkle-a"></span>
+						<span class="stay-sparkle sparkle-b"></span>
+						<span class="stay-sparkle sparkle-c"></span>
+						<span class="stay-bubble bubble-a"></span>
+						<span class="stay-bubble bubble-b"></span>
+						<span class="stay-bubble bubble-c"></span>
+						<span class="stay-bubble bubble-d"></span>
+						<span class="stay-bubble bubble-e"></span>
+						<span class="stay-bubble bubble-f"></span>
+						<div
+							class="stay-floating-badge absolute right-4 top-4 rounded-full bg-tertiary px-4 py-2 text-[10px] font-black uppercase tracking-widest text-primary shadow-lg">
+							Selected
+						</div>
+						<div class="stay-room-key">
+							<span class="material-symbols-outlined text-lg" data-icon="key">key</span>
+							<span class="text-[10px] font-black uppercase tracking-wider">客室準備完了</span>
+						</div>
+						<div class="absolute bottom-5 left-5 right-5">
+							<div class="mb-3 flex flex-wrap gap-2">
+								<span
+									class="inline-flex items-center gap-1 rounded-full bg-white/90 px-3 py-1.5 text-[10px] font-black uppercase tracking-wider text-primary backdrop-blur">
+									<span class="material-symbols-outlined text-xs text-secondary"
+										data-icon="star">star</span>
+									5.0 Deluxe
+								</span>
+								<span
+									class="inline-flex items-center gap-1 rounded-full bg-white/90 px-3 py-1.5 text-[10px] font-black uppercase tracking-wider text-primary backdrop-blur">
+									<span class="material-symbols-outlined text-xs text-secondary"
+										data-icon="waves">waves</span>
+									Ocean Front
+								</span>
+							</div>
+							<h3 class="font-headline-md text-3xl leading-tight text-white drop-shadow">Amiana Resort Nha
+								Trang</h3>
+						</div>
+					</div>
+					<div class="relative z-10 p-6">
+						<p class="font-body-md text-on-surface-variant text-sm leading-relaxed">
+							Nép mình bên vịnh nhỏ biệt lập, resort có hồ bơi nước mặn tự nhiên, không gian yên tĩnh và
+							nhiều góc nghỉ dưỡng sát biển.
+						</p>
+						<div class="mt-6 grid grid-cols-2 gap-3">
+							<div
+								class="stay-time-card rounded-2xl bg-surface-container-low p-4 border border-primary/10">
+								<div class="relative z-10">
+									<p class="text-[10px] font-black uppercase tracking-widest text-on-surface-variant">
+										チェックイン</p>
+									<p class="mt-1 font-display-lg text-2xl text-primary">14:00</p>
+								</div>
+							</div>
+							<div
+								class="stay-time-card rounded-2xl bg-surface-container-low p-4 border border-primary/10">
+								<div class="relative z-10">
+									<p class="text-[10px] font-black uppercase tracking-widest text-on-surface-variant">
+										チェックアウト</p>
+									<p class="mt-1 font-display-lg text-2xl text-primary">12:00</p>
+								</div>
+							</div>
+						</div>
+						<div class="mt-6 grid grid-cols-2 gap-3">
+							<div
+								class="stay-chip flex items-center gap-3 rounded-2xl bg-white/70 p-4 border border-primary/10">
+								<span class="material-symbols-outlined text-secondary" data-icon="pool">pool</span>
+								<span class="text-[10px] font-black uppercase tracking-wider text-primary">Ocean
+									Pool</span>
+							</div>
+							<div
+								class="stay-chip flex items-center gap-3 rounded-2xl bg-white/70 p-4 border border-primary/10">
+								<span class="material-symbols-outlined text-secondary" data-icon="spa">spa</span>
+								<span class="text-[10px] font-black uppercase tracking-wider text-primary">Mud
+									Bath</span>
+							</div>
+							<div
+								class="stay-chip flex items-center gap-3 rounded-2xl bg-white/70 p-4 border border-primary/10">
+								<span class="material-symbols-outlined text-secondary"
+									data-icon="restaurant">restaurant</span>
+								<span
+									class="text-[10px] font-black uppercase tracking-wider text-primary">Breakfast</span>
+							</div>
+							<div
+								class="stay-chip flex items-center gap-3 rounded-2xl bg-white/70 p-4 border border-primary/10">
+								<span class="material-symbols-outlined text-secondary"
+									data-icon="beach_access">beach_access</span>
+								<span class="text-[10px] font-black uppercase tracking-wider text-primary">Private
+									Bay</span>
+							</div>
+						</div>
+						<div class="mt-6 rounded-[1.5rem] bg-primary p-5 text-white">
+							<div class="flex items-start gap-3">
+								<span class="material-symbols-outlined mt-0.5 text-tertiary"
+									data-icon="location_on">location_on</span>
+								<div>
+									<p class="font-headline-md text-lg leading-tight">ニャチャン、カインホア</p>
+									<p class="mt-1 text-xs leading-relaxed text-white/72">Khu nghỉ dưỡng ven biển, phù
+										hợp nghỉ ngơi sau lịch trình di chuyển và hoạt động tập thể.</p>
+								</div>
+							</div>
+						</div>
+						<a href="https://www.amianaresort.com/" target="_blank" rel="noopener noreferrer"
+							class="mt-6 flex w-full items-center justify-center gap-2 rounded-2xl border-2 border-primary/20 bg-white py-4 text-xs font-black uppercase tracking-widest text-primary transition-all hover:bg-primary hover:text-white">
+							宿泊先の詳細を見る
+							<span class="material-symbols-outlined text-sm"
+								data-icon="arrow_forward">arrow_forward</span>
+						</a>
+					</div>
+				</div>
+			</div>
+			<div class="hidden">
+				<div class="px-6 mb-10 text-center">
+					<h2 class="font-headline-md text-3xl text-primary">宿泊先</h2>
+					<p class="text-secondary font-label-lg uppercase tracking-widest text-[10px] mt-1 font-bold">Resort
+					</p>
+				</div>
+				<div class="space-y-10 px-6">
+					<div class="bg-white rounded-[2rem] overflow-hidden shadow-xl border border-primary/5 relative">
+						<div
+							class="absolute top-4 right-4 z-10 bg-tertiary text-primary text-[10px] font-black px-3 py-1 rounded-full shadow-lg uppercase tracking-widest">
+							Selected</div>
+						<div class="h-72 relative">
+							<img alt="Resort" class="w-full h-full object-cover"
+								src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR6HnHm_Szhj6zTM3wWpmmmttLhv86FTWDnlGOkUdKEugHfJV9ILK70gtUezRMQ3UbIFtEVX-WI1A6cP0E3tvkKAt2cr1lEWYqhSXiQNuRr6URWttJenrTnl1u_cD4qz91CcFTyesn9p3_sa80s11_PM2ms43ZeHG6TWXe8DFxbheAF_7dBLXu4ypCb_ECcearXywUZ_7bRPsB5sgdU9uT4dLbsdiOvMJOE2NBrTwdAZlor_c3nnA4oBn4LOpIhK4N1grhFaIbrA" />
+							<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent"></div>
+							<div class="absolute bottom-4 left-4 flex items-center gap-2">
+								<div
+									class="bg-white/90 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1">
+									<span class="material-symbols-outlined text-secondary text-[10px]" data-icon="star"
+										data-weight="fill">star</span>
+									<span class="font-label-lg text-primary text-[10px] font-bold">5.0 Deluxe</span>
+								</div>
+							</div>
+						</div>
+						<div class="p-8">
+							<h3 class="font-headline-md text-2xl mb-2 text-primary">Amiana Resort Nha Trang</h3>
+							<p class="font-body-md text-on-surface-variant mb-6 text-sm leading-relaxed">Nép mình bên
+								vịnh nhỏ
+								biệt lập, mang đến không gian yên tĩnh tuyệt đối với hồ bơi nước mặn tự nhiên.</p>
+							<div class="grid grid-cols-2 gap-4 border-t border-primary/10 pt-6">
+								<div class="flex items-center gap-2 text-[10px] uppercase font-bold text-primary">
+									<span class="material-symbols-outlined text-secondary text-sm"
+										data-icon="pool">pool</span>
+									Ocean Pool
+								</div>
+								<div class="flex items-center gap-2 text-[10px] uppercase font-bold text-primary">
+									<span class="material-symbols-outlined text-secondary text-sm"
+										data-icon="spa">spa</span>
+									Mud Bath
+								</div>
+							</div>
+							<button
+								class="w-full mt-8 border-2 border-primary/20 text-primary py-4 rounded-2xl font-label-lg text-xs uppercase tracking-widest hover:bg-primary/5 transition-colors">Xem
+								chi tiết</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Section 4: ITINERARY -->
+		<section class="py-20 bg-surface-container-low relative overflow-hidden" id="itinerary">
+			<div class="itinerary-map-line"></div>
+			<span class="itinerary-sparkle sparkle-a"></span>
+			<span class="itinerary-sparkle sparkle-b"></span>
+			<span class="itinerary-sparkle sparkle-c"></span>
+			<div class="relative z-10 px-6 mb-8">
+				<div class="flex items-start justify-between gap-4">
+					<div>
+						<span
+							class="inline-flex items-center gap-2 rounded-full bg-white/80 px-4 py-2 text-[10px] font-black uppercase tracking-[0.2em] text-secondary shadow-sm border border-primary/10">
+							<span class="material-symbols-outlined text-sm" data-icon="route">route</span>
+							旅行計画
+						</span>
+						<h2 class="font-headline-md text-3xl text-primary mt-4">旅程</h2>
+						<p class="mt-3 max-w-[330px] text-sm leading-relaxed text-on-surface-variant">
+							日ごとの主な時間、目的地、準備事項を確認できます。
+						</p>
+					</div>
+					<div class="hidden rounded-2xl bg-tertiary px-4 py-3 text-center text-primary shadow-lg sm:block">
+						<p class="text-[10px] font-black uppercase tracking-widest">期間</p>
+						<p class="font-display-lg text-2xl leading-none">3泊4日</p>
+					</div>
+				</div>
+			</div>
+			<div class="itinerary-tabs relative z-10 mb-8 flex gap-3 px-6 pb-3 no-scrollbar" role="tablist"
+				aria-label="旅程の日付を選択">
+				<button
+					class="itinerary-tab is-active min-w-[118px] rounded-2xl bg-white px-5 py-4 text-left text-primary border border-primary/10"
+					data-itinerary-tab="day1" type="button" role="tab" aria-selected="true"
+					aria-controls="itinerary-panel-day1" id="itinerary-tab-day1">
+					<span class="block font-label-lg text-xs uppercase tracking-widest">1日目</span>
+					<span
+						class="itinerary-tab-date mt-1 block text-[10px] font-bold uppercase tracking-wider text-on-surface-variant">06
+						7月</span>
+				</button>
+				<button
+					class="itinerary-tab min-w-[118px] rounded-2xl bg-white px-5 py-4 text-left text-primary border border-primary/10 shadow-sm"
+					data-itinerary-tab="day2" type="button" role="tab" aria-selected="false"
+					aria-controls="itinerary-panel-day2" id="itinerary-tab-day2">
+					<span class="block font-label-lg text-xs uppercase tracking-widest">2日目</span>
+					<span
+						class="itinerary-tab-date mt-1 block text-[10px] font-bold uppercase tracking-wider text-on-surface-variant">07
+						7月</span>
+				</button>
+				<button
+					class="itinerary-tab min-w-[118px] rounded-2xl bg-white px-5 py-4 text-left text-primary border border-primary/10 shadow-sm"
+					data-itinerary-tab="day3" type="button" role="tab" aria-selected="false"
+					aria-controls="itinerary-panel-day3" id="itinerary-tab-day3">
+					<span class="block font-label-lg text-xs uppercase tracking-widest">3日目</span>
+					<span
+						class="itinerary-tab-date mt-1 block text-[10px] font-bold uppercase tracking-wider text-on-surface-variant">08
+						7月</span>
+				</button>
+				<button
+					class="itinerary-tab min-w-[118px] rounded-2xl bg-white px-5 py-4 text-left text-primary border border-primary/10 shadow-sm"
+					data-itinerary-tab="day4" type="button" role="tab" aria-selected="false"
+					aria-controls="itinerary-panel-day4" id="itinerary-tab-day4">
+					<span class="block font-label-lg text-xs uppercase tracking-widest">4日目</span>
+					<span
+						class="itinerary-tab-date mt-1 block text-[10px] font-bold uppercase tracking-wider text-on-surface-variant">09
+						7月</span>
+				</button>
+			</div>
+			<div class="relative z-10 px-6">
+				<div class="itinerary-panel is-active" data-itinerary-panel="day1" role="tabpanel"
+					id="itinerary-panel-day1" aria-labelledby="itinerary-tab-day1">
+					<div
+						class="itinerary-spotlight mb-6 rounded-[2rem] p-6 text-white shadow-[0_20px_52px_rgba(0,123,194,0.2)]">
+						<div class="itinerary-sticker">
+							<span class="material-symbols-outlined text-sm"
+								data-icon="flight_takeoff">flight_takeoff</span>
+							<span class="text-[10px] font-black uppercase tracking-wider">出発！</span>
+						</div>
+						<p class="text-[10px] font-black uppercase tracking-[0.22em] text-tertiary">到着日</p>
+						<h3 class="mt-2 font-headline-md text-2xl leading-tight">ハノイ → カムラン → アミアナリゾート</h3>
+						<p class="mt-3 text-sm leading-relaxed text-white/78">移動、リゾートチェックイン、海辺での滞在を始める日です。</p>
+					</div>
+					<div class="itinerary-track relative space-y-5 pl-11">
+						<div
+							class="itinerary-node absolute left-0 top-2 flex h-9 w-9 items-center justify-center rounded-full bg-primary text-white border-4 border-white">
+							<span class="material-symbols-outlined text-sm"
+								data-icon="local_airport">local_airport</span>
+						</div>
+						<div class="itinerary-card rounded-[1.5rem] p-5">
+							<div class="itinerary-card-icon">
+								<span class="material-symbols-outlined" data-icon="flight_takeoff">flight_takeoff</span>
+							</div>
+							<span
+								class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">08:00
+								- 10:00</span>
+							<h4 class="mt-3 font-headline-md text-xl text-primary">カムランへ出発</h4>
+							<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">集合場所： ノイバイ空港T1ロビーに集合し、早朝便の搭乗手続きを行います。</p>
+						</div>
+						<div
+							class="itinerary-node absolute left-0 top-[150px] flex h-9 w-9 items-center justify-center rounded-full bg-secondary text-white border-4 border-white">
+							<span class="material-symbols-outlined text-sm" data-icon="restaurant">restaurant</span>
+						</div>
+						<div class="itinerary-card rounded-[1.5rem] p-5">
+							<div class="itinerary-card-icon">
+								<span class="material-symbols-outlined" data-icon="lunch_dining">lunch_dining</span>
+							</div>
+							<span
+								class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">12:30
+								- 14:00</span>
+							<h4 class="mt-3 font-headline-md text-xl text-primary">昼食・チェックイン</h4>
+							<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">地元料理を楽しみ、アミアナリゾートにチェックインします。</p>
+						</div>
+						<div
+							class="itinerary-node absolute left-0 top-[298px] flex h-9 w-9 items-center justify-center rounded-full bg-tertiary text-primary border-4 border-white">
+							<span class="material-symbols-outlined text-sm" data-icon="beach_access">beach_access</span>
+						</div>
+						<div class="itinerary-card rounded-[1.5rem] p-5">
+							<div class="itinerary-card-icon">
+								<span class="material-symbols-outlined" data-icon="pool">pool</span>
+							</div>
+							<span
+								class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">15:30
+								- 18:00</span>
+							<h4 class="mt-3 font-headline-md text-xl text-primary">自由時間</h4>
+							<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">プールやプライベートビーチでくつろぎ、初日の夕食に備えます。</p>
+						</div>
+					</div>
+				</div>
+				<div class="itinerary-panel" data-itinerary-panel="day2" role="tabpanel"
+					id="itinerary-panel-day2" aria-labelledby="itinerary-tab-day2" hidden>
+					<div
+						class="itinerary-spotlight mb-6 rounded-[2rem] p-6 text-white shadow-[0_20px_52px_rgba(0,123,194,0.2)]">
+						<p class="text-[10px] font-black uppercase tracking-[0.22em] text-tertiary">チーム活動日</p>
+						<h3 class="mt-2 font-headline-md text-2xl leading-tight">チームビルディング・ガラディナー</h3>
+						<p class="mt-3 text-sm leading-relaxed text-white/78">会社全体で楽しむメインのチーム活動日です。</p>
+					</div>
+					<div class="itinerary-track relative space-y-5 pl-11">
+						<div
+							class="itinerary-node absolute left-0 top-2 flex h-9 w-9 items-center justify-center rounded-full bg-primary text-white border-4 border-white">
+							<span class="material-symbols-outlined text-sm" data-icon="groups">groups</span>
+						</div>
+						<div class="itinerary-card rounded-[1.5rem] p-5">
+							<span
+								class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">08:30
+								- 11:30</span>
+							<h4 class="mt-3 font-headline-md text-xl text-primary">ビーチチームビルディング</h4>
+							<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">チームチャレンジ、アクティビティ、集合写真を行います。</p>
+						</div>
+						<div
+							class="itinerary-node absolute left-0 top-[150px] flex h-9 w-9 items-center justify-center rounded-full bg-secondary text-white border-4 border-white">
+							<span class="material-symbols-outlined text-sm" data-icon="celebration">celebration</span>
+						</div>
+						<div class="itinerary-card rounded-[1.5rem] p-5">
+							<span
+								class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">18:30
+								- 21:30</span>
+							<h4 class="mt-3 font-headline-md text-xl text-primary">ガラディナー</h4>
+							<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">夕食、表彰、ミニゲーム、社内ステージプログラムを予定しています。</p>
+						</div>
+					</div>
+				</div>
+				<div class="itinerary-panel" data-itinerary-panel="day3" role="tabpanel"
+					id="itinerary-panel-day3" aria-labelledby="itinerary-tab-day3" hidden>
+					<div
+						class="itinerary-spotlight mb-6 rounded-[2rem] p-6 text-white shadow-[0_20px_52px_rgba(0,123,194,0.2)]">
+						<p class="text-[10px] font-black uppercase tracking-[0.22em] text-tertiary">観光日</p>
+						<h3 class="mt-2 font-headline-md text-2xl leading-tight">島めぐり・ローカル体験
+						</h3>
+						<p class="mt-3 text-sm leading-relaxed text-white/78">ニャチャンをゆっくり楽しみ、観光と休息を満喫する日です。</p>
+					</div>
+					<div class="itinerary-track relative space-y-5 pl-11">
+						<div
+							class="itinerary-node absolute left-0 top-2 flex h-9 w-9 items-center justify-center rounded-full bg-primary text-white border-4 border-white">
+							<span class="material-symbols-outlined text-sm" data-icon="sailing">sailing</span>
+						</div>
+						<div class="itinerary-card rounded-[1.5rem] p-5">
+							<span
+								class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">09:00
+								- 15:00</span>
+							<h4 class="mt-3 font-headline-md text-xl text-primary">島めぐり</h4>
+							<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">観光、海水浴、天候に応じた軽いアクティビティを楽しみます。</p>
+						</div>
+						<div
+							class="itinerary-node absolute left-0 top-[150px] flex h-9 w-9 items-center justify-center rounded-full bg-secondary text-white border-4 border-white">
+							<span class="material-symbols-outlined text-sm" data-icon="nightlife">nightlife</span>
+						</div>
+						<div class="itinerary-card rounded-[1.5rem] p-5">
+							<span
+								class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">夜</span>
+							<h4 class="mt-3 font-headline-md text-xl text-primary">自由散策</h4>
+							<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">海辺の街を散策し、名物料理を楽しむか、リゾートで休みます。</p>
+						</div>
+					</div>
+				</div>
+				<div class="itinerary-panel" data-itinerary-panel="day4" role="tabpanel"
+					id="itinerary-panel-day4" aria-labelledby="itinerary-tab-day4" hidden>
+					<div
+						class="itinerary-spotlight mb-6 rounded-[2rem] p-6 text-white shadow-[0_20px_52px_rgba(0,123,194,0.2)]">
+						<p class="text-[10px] font-black uppercase tracking-[0.22em] text-tertiary">出発日</p>
+						<h3 class="mt-2 font-headline-md text-2xl leading-tight">チェックアウト・ハノイへ帰着</h3>
+						<p class="mt-3 text-sm leading-relaxed text-white/78">荷物をまとめ、チェックアウト後にカムラン空港へ移動します。</p>
+					</div>
+					<div class="itinerary-track relative space-y-5 pl-11">
+						<div
+							class="itinerary-node absolute left-0 top-2 flex h-9 w-9 items-center justify-center rounded-full bg-primary text-white border-4 border-white">
+							<span class="material-symbols-outlined text-sm" data-icon="luggage">luggage</span>
+						</div>
+						<div class="itinerary-card rounded-[1.5rem] p-5">
+							<span
+								class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">朝</span>
+							<h4 class="mt-3 font-headline-md text-xl text-primary">朝食・チェックアウト</h4>
+							<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">個人の荷物を確認し、リゾートでチェックアウト手続きを行います。</p>
+						</div>
+						<div
+							class="itinerary-node absolute left-0 top-[150px] flex h-9 w-9 items-center justify-center rounded-full bg-secondary text-white border-4 border-white">
+							<span class="material-symbols-outlined text-sm"
+								data-icon="flight_takeoff">flight_takeoff</span>
+						</div>
+						<div class="itinerary-card rounded-[1.5rem] p-5">
+							<span
+								class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">14:00</span>
+							<h4 class="mt-3 font-headline-md text-xl text-primary">空港へ移動</h4>
+							<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">リゾートロビーに集合し、カムラン空港へ出発します。</p>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="hidden">
+				<div class="absolute top-0 right-0 w-64 h-64 bg-secondary/10 rounded-full blur-[100px] -mr-32 -mt-32">
+				</div>
+				<div class="px-6 mb-10 relative z-10">
+					<h2 class="font-headline-md text-3xl text-primary">旅程</h2>
+					<p class="text-secondary font-label-lg uppercase tracking-widest text-[10px] mt-1 font-bold">4 日付
+						rực rỡ
+					</p>
+					<div
+						class="absolute right-6 top-0 text-secondary font-accent-hand text-2xl -rotate-12 animate-float">
+						Hết
+						mình!</div>
+				</div>
+				<!-- Interactive Tabs -->
+				<div class="flex gap-3 overflow-x-auto px-6 no-scrollbar mb-10 pb-2">
+					<button
+						class="bg-primary text-white px-8 py-4 rounded-2xl flex-shrink-0 font-label-lg shadow-lg text-sm uppercase tracking-wider">日付
+						1</button>
+					<button
+						class="bg-white text-primary px-8 py-4 rounded-2xl flex-shrink-0 font-label-lg text-sm uppercase tracking-wider border border-primary/10 shadow-sm">日付
+						2</button>
+					<button
+						class="bg-white text-primary px-8 py-4 rounded-2xl flex-shrink-0 font-label-lg text-sm uppercase tracking-wider border border-primary/10 shadow-sm">日付
+						3</button>
+					<button
+						class="bg-white text-primary px-8 py-4 rounded-2xl flex-shrink-0 font-label-lg text-sm uppercase tracking-wider border border-primary/10 shadow-sm">日付
+						4</button>
+				</div>
+				<div class="px-6 space-y-6 relative ml-4">
+					<div class="absolute left-0 top-0 bottom-0 w-[1px] bg-primary/20"></div>
+					<!-- Timeline Card 1 -->
+					<div class="relative pl-8">
+						<div
+							class="absolute -left-[9px] top-2 w-[18px] h-[18px] rounded-full bg-primary border-4 border-white">
+						</div>
+						<div class="bg-white p-6 rounded-3xl border border-primary/10 shadow-sm">
+							<span
+								class="bg-tertiary text-primary font-bold font-label-lg text-[10px] px-3 py-1 rounded-full uppercase tracking-wider">08:00
+								- 10:00</span>
+							<h4 class="font-headline-md text-xl mt-3 text-primary">カムランへ出発</h4>
+							<p class="text-on-surface-variant text-sm mt-2 leading-relaxed">集合場所： ノイバイ空港T1ロビーに集合し、早朝便の搭乗手続きを行います。</p>
+							<div class="mt-4 flex items-center gap-2 text-[10px] font-bold text-secondary uppercase">
+								<span class="material-symbols-outlined text-sm"
+									data-icon="local_airport">local_airport</span>
+								Vietnam Airlines
+							</div>
+						</div>
+					</div>
+					<!-- Timeline Card 2 -->
+					<div class="relative pl-8">
+						<div
+							class="absolute -left-[9px] top-2 w-[18px] h-[18px] rounded-full bg-white border-4 border-secondary">
+						</div>
+						<div class="bg-white p-6 rounded-3xl border border-primary/10 shadow-sm">
+							<span
+								class="bg-tertiary text-primary font-bold font-label-lg text-[10px] px-3 py-1 rounded-full uppercase tracking-wider">12:30
+								- 14:00</span>
+							<h4 class="font-headline-md text-xl mt-3 text-primary">昼食・チェックイン</h4>
+							<p class="text-on-surface-variant text-sm mt-2 leading-relaxed">Thưởng thức Nem nướng Ninh
+								Hòa và
+								nhận phòng tại Amiana Resort.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Section 5: SOUVENIRS & FOOD -->
+		<section class="py-20 relative" id="souvenir-food">
+			<div class="souvenir-current"></div>
+			<div class="souvenir-float-icon icon-a">
+				<span class="material-symbols-outlined text-3xl" data-icon="redeem">redeem</span>
+			</div>
+
+			<div class="relative z-10 px-6 mb-8">
+				<span
+					class="inline-flex items-center gap-2 rounded-full bg-white/85 px-4 py-2 text-[10px] font-black uppercase tracking-[0.2em] text-secondary shadow-sm border border-primary/10">
+					<span class="material-symbols-outlined text-sm" data-icon="shopping_bag">shopping_bag</span>
+					ローカル名物
+				</span>
+				<h2 class="font-headline-md text-3xl text-primary mt-4">ニャチャン土産・グルメ</h2>
+				<p class="mt-3 max-w-[340px] text-sm leading-relaxed text-on-surface-variant">
+					試してほしい料理と持ち帰りやすいお土産を紹介します。カインホア名物、包装が良く出所が明確なものを優先。
+				</p>
+				<div class="mt-4 flex flex-wrap gap-2">
+					<span class="local-quick-chip text-[10px] font-black uppercase tracking-wider">
+						<span class="material-symbols-outlined text-sm" data-icon="verified">verified</span>
+						買いやすい
+					</span>
+					<span class="local-quick-chip text-[10px] font-black uppercase tracking-wider">
+						<span class="material-symbols-outlined text-sm" data-icon="luggage">luggage</span>
+						持ち帰りやすい
+					</span>
+					<span class="local-quick-chip text-[10px] font-black uppercase tracking-wider">
+						<span class="material-symbols-outlined text-sm" data-icon="restaurant">restaurant</span>
+						おすすめ
+					</span>
+				</div>
+			</div>
+			<div class="relative z-10 px-6 space-y-5">
+				<div class="local-tabs" role="tablist" aria-label="内容を選択">
+					<button class="local-tab is-active text-[11px] font-black uppercase tracking-[0.12em]" type="button"
+						role="tab" aria-selected="true" aria-controls="local-panel-souvenir" id="local-tab-souvenir"
+						data-local-tab="souvenir">
+						<span class="material-symbols-outlined text-lg" data-icon="redeem">redeem</span>
+						お土産
+					</button>
+					<button class="local-tab text-[11px] font-black uppercase tracking-[0.12em]" type="button"
+						role="tab" aria-selected="false" aria-controls="local-panel-food" id="local-tab-food"
+						data-local-tab="food">
+						<span class="material-symbols-outlined text-lg"
+							data-icon="restaurant_menu">restaurant_menu</span>
+						グルメ
+					</button>
+				</div>
+				<div class="local-panel is-active slide-from-right" role="tabpanel" id="local-panel-souvenir"
+					aria-labelledby="local-tab-souvenir" data-local-panel="souvenir">
+					<div class="souvenir-feature-card rounded-[2rem] p-5">
+						<div class="flex items-start justify-between gap-4">
+							<div>
+								<p class="text-[10px] font-black uppercase tracking-[0.22em] text-secondary">お土産
+								</p>
+								<h3 class="mt-2 font-headline-md text-2xl text-primary">海の味を持ち帰る</h3>
+							</div>
+							<div
+								class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-tertiary text-primary shadow-lg">
+								<span class="material-symbols-outlined text-3xl" data-icon="redeem">redeem</span>
+							</div>
+						</div>
+						<div class="local-photo-grid mt-5">
+							<figure class="local-photo tall">
+								<img src="https://static.vinwonders.com/2022/09/yen-sao-nha-trang-5.jpg"
+									alt="Tổ yến sào" loading="lazy" />
+								<figcaption class="local-photo-caption">燕の巣</figcaption>
+							</figure>
+							<figure class="local-photo">
+								<img src="https://mia.vn/media/uploads/blog-du-lich/nem-ninh-hoa-quen-sao-dang-huong-vi-beo-bui-cua-chiec-nem-thit-nac-noi-xu-bien-mien-trung-hien-hoa-5-1622450718.jpg"
+									alt="ニンホア焼き春巻き" loading="lazy" />
+								<figcaption class="local-photo-caption">ニンホア焼き春巻き</figcaption>
+							</figure>
+							<figure class="local-photo">
+								<img src="https://tramhuongthienquang.com/wp-content/uploads/2020/09/tramhuongthienquang-nu-tram-huong-van-ninh.jpg"
+									alt="Tháp Trầm Hương Nha Trang" loading="lazy" />
+								<figcaption class="local-photo-caption">沈香</figcaption>
+							</figure>
+						</div>
+						<ul class="local-mini-list mt-5">
+							<li>
+								<span class="local-item-icon"><span class="material-symbols-outlined"
+										data-icon="workspace_premium">workspace_premium</span></span>
+								<div>
+									<h4 class="font-label-lg text-sm text-primary">カインホア産 燕の巣</h4>
+									<p class="mt-1 text-xs leading-relaxed text-on-surface-variant">高級なお土産。密封箱、ラベル、産地表示が明確なものを選びましょう。</p>
+								</div>
+							</li>
+							<li>
+								<span class="local-item-icon"><span class="material-symbols-outlined"
+										data-icon="set_meal">set_meal</span></span>
+								<div>
+									<h4 class="font-label-lg text-sm text-primary">イカの甘辛煮、乾燥海産物、魚醤</h4>
+									<p class="mt-1 text-xs leading-relaxed text-on-surface-variant">家族で分けやすいお土産。飛行機移動には真空包装タイプがおすすめです。</p>
+								</div>
+							</li>
+							<li>
+								<span class="local-item-icon"><span class="material-symbols-outlined"
+										data-icon="forest">forest</span></span>
+								<div>
+									<h4 class="font-label-lg text-sm text-primary">沈香・マンゴーライスペーパー</h4>
+									<p class="mt-1 text-xs leading-relaxed text-on-surface-variant">沈香はカインホアらしいお土産。マンゴーライスペーパーは小さく持ち運びやすく、甘酸っぱい味です。</p>
+								</div>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="local-panel" role="tabpanel" id="local-panel-food" aria-labelledby="local-tab-food"
+					data-local-panel="food" hidden>
+					<div class="food-feature-card rounded-[2rem] p-5">
+						<div class="flex items-start justify-between gap-4">
+							<div>
+								<p class="text-[10px] font-black uppercase tracking-[0.22em] text-secondary">おすすめグルメ</p>
+								<h3 class="mt-2 font-headline-md text-2xl text-primary">気軽に食べて印象に残る味</h3>
+							</div>
+							<div
+								class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-secondary text-white shadow-lg">
+								<span class="material-symbols-outlined text-3xl"
+									data-icon="restaurant_menu">restaurant_menu</span>
+							</div>
+						</div>
+						<div class="food-photo-strip mt-5">
+							<figure class="local-photo">
+								<img src="https://cdn.tgdd.vn/2021/09/CookRecipe/Avatar/bun-cha-ca-nha-trang-thumbnail.jpg"
+									alt="魚麺 Nha Trang" loading="lazy" />
+								<figcaption class="local-photo-caption">魚麺</figcaption>
+							</figure>
+							<figure class="local-photo">
+								<img src="https://cdn.justfly.vn/960x960/media/202303/20/1679306269-banh-can-2-4-nha-trang-1.jpg"
+									alt="バインカン" loading="lazy" />
+								<figcaption class="local-photo-caption">バインカン</figcaption>
+							</figure>
+							<figure class="local-photo">
+								<img src="https://mia.vn/media/uploads/blog-du-lich/thoa-man-con-them-hai-san-nha-trang-1623862923.jpg"
+									alt="Bánh xèo nhân mực Nha Trang" loading="lazy" />
+								<figcaption class="local-photo-caption">海鮮</figcaption>
+							</figure>
+						</div>
+						<div class="mt-5 grid grid-cols-2 gap-3">
+							<div class="food-dish-card rounded-[1.5rem] bg-primary/5 p-4 border border-primary/10">
+								<span class="material-symbols-outlined text-primary"
+									data-icon="ramen_dining">ramen_dining</span>
+								<h4 class="mt-2 font-label-lg text-sm text-primary">魚麺 sứa</h4>
+								<p class="mt-1 text-[11px] leading-relaxed text-on-surface-variant">澄んだスープと弾力のある魚すり身。朝食にぴったりです。</p>
+							</div>
+							<div class="food-dish-card rounded-[1.5rem] bg-secondary/5 p-4 border border-secondary/10">
+								<span class="material-symbols-outlined text-secondary"
+									data-icon="outdoor_grill">outdoor_grill</span>
+								<h4 class="mt-2 font-label-lg text-sm text-primary">Nem nướng Ninh Hòa</h4>
+								<p class="mt-1 text-[11px] leading-relaxed text-on-surface-variant">生野菜とライスペーパーで巻き、特製ソースで味わいます。</p>
+							</div>
+							<div class="food-dish-card rounded-[1.5rem] bg-tertiary/20 p-4 border border-tertiary/30">
+								<span class="material-symbols-outlined text-primary"
+									data-icon="bakery_dining">bakery_dining</span>
+								<h4 class="mt-2 font-label-lg text-sm text-primary">バインカン hải sản</h4>
+								<p class="mt-1 text-[11px] leading-relaxed text-on-surface-variant">熱々の生地にイカ・エビ・卵を入れ、発酵ソースと一緒に食べます。</p>
+							</div>
+							<div class="food-dish-card rounded-[1.5rem] bg-primary/5 p-4 border border-primary/10">
+								<span class="material-symbols-outlined text-primary"
+									data-icon="set_meal">set_meal</span>
+								<h4 class="mt-2 font-label-lg text-sm text-primary">魚サラダ・海鮮</h4>
+								<p class="mt-1 text-[11px] leading-relaxed text-on-surface-variant">海の味がしっかり。混んでいて調理が新しい店を選ぶのがおすすめです。</p>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="local-tip-card rounded-[1.5rem] p-4">
+					<div class="flex gap-3">
+						<span class="material-symbols-outlined mt-0.5 text-secondary"
+							data-icon="tips_and_updates">tips_and_updates</span>
+						<p class="text-xs leading-relaxed text-on-surface-variant">
+							ワンポイント：乾物は帰る前日までに購入。匂いの強いものは密封し、機内持ち込み可否を店舗で確認してください。
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Section 6: PREPARATION (Horizontal スクロール) -->
+		<section class="py-20 bg-background overflow-hidden" id="preparation">
+			<div class="prep-orbit"></div>
+			<div class="relative z-10 px-6 mb-8">
+				<span
+					class="inline-flex items-center gap-2 rounded-full bg-white/85 px-4 py-2 text-[10px] font-black uppercase tracking-[0.2em] text-secondary shadow-sm border border-primary/10">
+					<span class="material-symbols-outlined text-sm" data-icon="inventory_2">inventory_2</span>
+					出発前チェック
+				</span>
+				<h2 class="font-headline-md text-3xl text-primary mt-4">持ち物チェック</h2>
+			</div>
+			<div class="relative z-10 px-6 space-y-5">
+				<div class="prep-visual-board rounded-[2rem] p-4">
+					<div class="relative z-10">
+						<div class="prep-board-hero rounded-[1.75rem] p-5 text-white">
+							<div class="flex items-start justify-between gap-4">
+								<div>
+									<p class="text-[10px] font-black uppercase tracking-[0.22em] text-tertiary">Bộ đồ du
+										lịch</p>
+									<h3 class="mt-2 font-headline-md text-2xl leading-tight">Đồ cần sẵn sàng trước giờ
+										bay</h3>
+								</div>
+								<div
+									class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white/18 text-tertiary">
+									<span class="material-symbols-outlined text-3xl"
+										data-icon="flight_takeoff">flight_takeoff</span>
+								</div>
+							</div>
+							<div
+								class="mt-4 grid grid-cols-3 gap-2 text-center text-[10px] font-black uppercase tracking-wider text-white/76">
+								<span class="rounded-full border border-white/24 bg-white/12 px-2 py-2 shadow-sm backdrop-blur-sm">書類</span>
+								<span class="rounded-full border border-white/24 bg-white/12 px-2 py-2 shadow-sm backdrop-blur-sm">日焼け対策</span>
+								<span class="rounded-full border border-white/24 bg-white/12 px-2 py-2 shadow-sm backdrop-blur-sm">荷物</span>
+							</div>
+						</div>
+						<div class="mt-5 flex items-center justify-between gap-3">
+							<div
+								class="prep-section-label rounded-full px-4 py-2 text-xs font-black uppercase tracking-[0.16em]">
+								<span class="material-symbols-outlined text-base" data-icon="backpack">backpack</span>
+								個人用品
+							</div>
+							<div class="flex shrink-0 items-center gap-2">
+								<button class="prep-scroll-button" type="button" data-prep-scroll="prev"
+									aria-label="前の持ち物を見る">
+									<span class="material-symbols-outlined text-xl"
+										data-icon="chevron_left">chevron_left</span>
+								</button>
+								<button class="prep-scroll-button" type="button" data-prep-scroll="next"
+									aria-label="次の持ち物を見る">
+									<span class="material-symbols-outlined text-xl"
+										data-icon="chevron_right">chevron_right</span>
+								</button>
+							</div>
+						</div>
+						<div class="prep-scroll-strip no-scrollbar mt-4 flex gap-4 pb-3" data-prep-strip>
+							<div class="prep-mini-card min-w-[210px] rounded-[1.5rem] p-4 text-center">
+								<img class="prep-float-item mx-auto h-28 w-full object-contain"
+									src="../images/01-cccd.webp" alt="CCCD và hộ chiếu" loading="lazy" />
+								<h3 class="font-headline-md text-base text-primary">身分証明書 / パスポート</h3>
+								<p class="mt-2 text-xs font-bold leading-relaxed text-on-surface-variant">搭乗手続きに必須です</p>
+							</div>
+							<div class="prep-mini-card min-w-[210px] rounded-[1.5rem] p-4 text-center">
+								<img class="prep-float-item mx-auto h-28 w-full object-contain"
+									src="../images/pngtree-cute-cartoon-summer-beach-hat-with-sunglasses-vector-png-image_21199836.png"
+									alt="Nón đi biển và kính mát" loading="lazy" />
+								<h3 class="font-headline-md text-base text-primary">帽子・サングラス</h3>
+								<p class="mt-2 text-xs font-bold leading-relaxed text-on-surface-variant">日焼け止めと日よけ用品</p>
+							</div>
+							<div class="prep-mini-card min-w-[210px] rounded-[1.5rem] p-4 text-center">
+								<img class="prep-float-item mx-auto h-28 w-full object-contain"
+									src="../images/pngtree-summer-beach-slippers-hand-painted-starfish-simple-png-image_3804978.jpg"
+									alt="ビーチサンダル đi biển" loading="lazy" />
+								<h3 class="font-headline-md text-base text-primary">ビーチサンダル</h3>
+								<p class="mt-2 text-xs font-bold leading-relaxed text-on-surface-variant">プールとビーチで使用</p>
+							</div>
+							<div class="prep-mini-card min-w-[210px] rounded-[1.5rem] p-4 text-center">
+								<img class="prep-float-item mx-auto h-28 w-full object-contain"
+									src="../images/tui-dung-dien-thoai-chong-nuoc-ipx8-d019-3.jpg"
+									alt="防水ポーチ cho điện thoại" loading="lazy" />
+								<h3 class="font-headline-md text-base text-primary">防水ポーチ</h3>
+								<p class="mt-2 text-xs font-bold leading-relaxed text-on-surface-variant">海やカヌー移動でスマートフォンを保護</p>
+							</div>
+							<div class="prep-mini-card min-w-[210px] rounded-[1.5rem] p-4 text-center">
+								<img class="prep-float-item mx-auto h-28 w-full object-contain"
+									src="../images/pngtree-pill-icon-png-image_17242716.webp" alt="常備薬（必要な方）"
+									loading="lazy" />
+								<h3 class="font-headline-md text-base text-primary">常備薬（必要な方）</h3>
+								<p class="mt-2 text-xs font-bold leading-relaxed text-on-surface-variant">体質や処方に合う薬を準備</p>
+							</div>
+							<div class="prep-mini-card min-w-[210px] rounded-[1.5rem] p-4 text-center">
+								<img class="prep-float-item mx-auto h-28 w-full object-contain"
+									src="../images/pngtree-charging-smartphone-with-power-bank-vecto-charge-power-design-vector-picture-image_10484567.png"
+									alt="Sạc điện thoại và pin dự phòng" loading="lazy" />
+								<h3 class="font-headline-md text-base text-primary">充電器・モバイルバッテリー</h3>
+								<p class="mt-2 text-xs font-bold leading-relaxed text-on-surface-variant">移動中も連絡できるように準備</p>
+							</div>
+						</div>
+						<div class="mt-3 flex items-center gap-3">
+							<div class="prep-slider-meter flex-1" data-prep-progress></div>
+						</div>
+
+						<div
+							class="prep-section-label mt-5 rounded-full px-4 py-2 text-xs font-black uppercase tracking-[0.16em]">
+							<span class="material-symbols-outlined text-base" data-icon="luggage">luggage</span>
+							手荷物規定
+						</div>
+						<div class="mt-4 grid gap-4">
+							<div class="prep-baggage-card rounded-[1.5rem] p-4">
+								<div
+									class="prep-dark-label rounded-full px-4 py-2 text-xs font-black uppercase tracking-[0.12em]">
+									機内持ち込み手荷物</div>
+								<div class="carry-on-visual relative mx-auto mt-3 max-w-[310px] pb-16 pr-8 pt-1">
+									<img class="mx-auto h-72 w-full object-contain"
+										src="../images/pngtree-red-travel-suitcase-icon-cartoon-style-png-image_5080983.jpg"
+										alt="機内持ち込みスーツケース" loading="lazy" />
+									<div class="prep-dimension-line vertical"></div>
+									<div class="prep-dimension-line depth"></div>
+									<div class="prep-dimension-line width"></div>
+									<span
+										class="absolute right-[38px] top-[132px] rounded-full bg-white/90 px-2 py-1 text-sm font-bold text-primary shadow-sm">56cm</span>
+									<span
+										class="absolute left-[16px] bottom-5 rounded-full bg-white/85 px-2 py-1 text-sm font-bold text-primary shadow-sm">22cm</span>
+									<span
+										class="absolute right-[34px] bottom-4 rounded-full bg-white/85 px-2 py-1 text-sm font-bold text-primary shadow-sm">36cm</span>
+								</div>
+								<div class="prep-stat-row mx-auto max-w-[310px]">
+									<div class="prep-stat-chip"><b>1個</b><span>数量</span></div>
+									<div class="prep-stat-chip"><b>56 x 36 x 22</b><span>サイズ cm</span></div>
+									<div class="prep-stat-chip"><b>10kg</b><span>上限</span></div>
+								</div>
+							</div>
+
+							<div class="prep-baggage-card rounded-[1.5rem] p-4">
+								<div
+									class="prep-dark-label rounded-full px-4 py-2 text-xs font-black uppercase tracking-[0.12em]">
+									個人用品</div>
+								<div class="personal-item-visual relative mx-auto mt-4 max-w-[310px] pb-14 pr-8">
+									<img class="mx-auto h-56 w-full object-contain"
+										src="../images/pngtree-pink-cute-vector-handbag-png-image_2611779.jpg"
+										alt="個人用バッグ" loading="lazy" />
+									<div class="prep-dimension-line vertical"></div>
+									<div class="prep-dimension-line depth"></div>
+									<div class="prep-dimension-line width"></div>
+									<span
+										class="absolute right-[-40px] top-[82px] rounded-full bg-white/90 px-2 py-1 text-sm font-bold text-primary shadow-sm">30cm</span>
+									<span
+										class="absolute left-[36px] bottom-1 rounded-full bg-white/90 px-2 py-1 text-sm font-bold text-primary shadow-sm">15cm</span>
+									<span
+										class="absolute right-[58px] bottom-4 rounded-full bg-white/90 px-2 py-1 text-sm font-bold text-primary shadow-sm">40cm</span>
+								</div>
+								<div class="prep-stat-row mx-auto max-w-[310px]">
+									<div class="prep-stat-chip"><b>1個</b><span>数量</span></div>
+									<div class="prep-stat-chip"><b>30 x 40 x 15</b><span>サイズ cm</span></div>
+									<div class="prep-stat-chip"><b>2kg</b><span>上限</span></div>
+								</div>
+								<div
+									class="prep-total-badge mx-auto mt-6 flex max-w-[310px] items-center justify-center gap-3 rounded-[1.25rem] p-4 text-white">
+									<span class="font-black">機内持ち込み合計</span>
+									<span class="font-black">12KG</span>
+								</div>
+							</div>
+
+							<div class="prep-baggage-card rounded-[1.5rem] p-4">
+								<div
+									class="prep-dark-label rounded-full px-4 py-2 text-xs font-black uppercase tracking-[0.12em]">
+									預け入れ荷物</div>
+								<div class="prep-counter-scene mx-auto mt-4 max-w-[330px]">
+									<img class="mx-auto h-52 w-full object-contain" src="../images/tu_480x480.webp"
+										alt="預け入れ荷物" loading="lazy" />
+								</div>
+								<div class="prep-stat-row mx-auto mt-4 max-w-[320px]">
+									<div class="prep-stat-chip"><b>1個</b><span>数量</span></div>
+									<div class="prep-stat-chip"><b>158cm</b><span>3辺合計</span></div>
+									<div class="prep-stat-chip"><b>23kg</b><span>上限</span></div>
+								</div>
+								<div class="mt-6 grid gap-3 text-center">
+									<div>
+										<h4 class="font-headline-md text-base text-[#3e3a30]">重要な注意</h4>
+										<p
+											class="mx-auto mt-2 max-w-[260px] text-xs leading-relaxed text-on-surface-variant">
+											手荷物が規定を超える場合、空港で追加料金が発生します。</p>
+									</div>
+									<div>
+										<h4 class="font-headline-md text-base text-[#3e3a30]">壊れやすい荷物・高価品</h4>
+										<p
+											class="mx-auto mt-2 max-w-[260px] text-xs leading-relaxed text-on-surface-variant">
+											丁寧な取り扱いが必要な場合は、事前に航空会社へ相談してください。</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="hidden">
+				<div class="px-6 mb-10">
+					<h2 class="font-headline-md text-3xl text-primary">持ち物チェック</h2>
+					<p class="text-secondary font-label-lg uppercase tracking-widest text-[10px] mt-1 font-bold">チェックリスト</p>
+				</div>
+				<div class="flex gap-6 overflow-x-auto px-6 no-scrollbar pb-10">
+					<!-- Prep Card 1 -->
+					<div
+						class="min-w-[300px] bg-surface-container-low p-10 rounded-[3rem] border border-primary/10 relative overflow-hidden group">
+						<div
+							class="bg-primary/10 w-20 h-20 rounded-full flex items-center justify-center mb-8 border border-primary/20">
+							<span class="material-symbols-outlined text-primary text-4xl"
+								data-icon="checkroom">checkroom</span>
+						</div>
+						<h4 class="font-headline-md text-2xl mb-6 text-primary">Trang Phục</h4>
+						<ul class="space-y-4">
+							<li class="flex items-start gap-3">
+								<span class="material-symbols-outlined text-secondary text-lg"
+									data-icon="check_circle">check_circle</span>
+								<span class="text-sm font-bold text-on-surface">Gala: Trắng / Be / Vàng</span>
+							</li>
+							<li class="flex items-start gap-3">
+								<span class="material-symbols-outlined text-secondary text-lg"
+									data-icon="check_circle">check_circle</span>
+								<span class="text-sm font-bold text-on-surface">Hoạt động đội nhóm: Đồng phục công
+									ty</span>
+							</li>
+							<li class="flex items-start gap-3">
+								<span class="material-symbols-outlined text-secondary text-lg"
+									data-icon="check_circle">check_circle</span>
+								<span class="text-sm font-bold text-on-surface">Đồ bơi &amp; Kính râm cá nhân</span>
+							</li>
+						</ul>
+						<div class="absolute bottom-0 right-0 p-8 opacity-10 text-primary">
+							<span class="material-symbols-outlined text-[120px] -rotate-12"
+								data-icon="apparel">apparel</span>
+						</div>
+					</div>
+					<!-- Prep Card 2 -->
+					<div
+						class="min-w-[300px] bg-white p-10 rounded-[3rem] border border-primary/10 relative overflow-hidden shadow-lg">
+						<div
+							class="bg-secondary/10 w-20 h-20 rounded-full flex items-center justify-center mb-8 border border-secondary/20">
+							<span class="material-symbols-outlined text-secondary text-4xl"
+								data-icon="vaccines">vaccines</span>
+						</div>
+						<h4 class="font-headline-md text-2xl mb-6 text-primary">Sức Khỏe</h4>
+						<ul class="space-y-4">
+							<li class="flex items-start gap-3">
+								<span class="material-symbols-outlined text-primary text-lg"
+									data-icon="check_circle">check_circle</span>
+								<span class="text-sm font-bold text-on-surface">日焼け止め（SPF 50+）</span>
+							</li>
+							<li class="flex items-start gap-3">
+								<span class="material-symbols-outlined text-primary text-lg"
+									data-icon="check_circle">check_circle</span>
+								<span class="text-sm font-bold text-on-surface">Thuốc cá nhân (Say xe/tàu)</span>
+							</li>
+							<li class="flex items-start gap-3">
+								<span class="material-symbols-outlined text-primary text-lg"
+									data-icon="check_circle">check_circle</span>
+								<span class="text-sm font-bold text-on-surface">Bản sao CCCD/Hộ chiếu</span>
+							</li>
+						</ul>
+						<div class="absolute bottom-0 right-0 p-8 opacity-10 text-secondary">
+							<span class="material-symbols-outlined text-[120px] -rotate-12"
+								data-icon="health_and_safety">health_and_safety</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Section 7: CONTACT (SOS/Support) -->
+		<section
+			class="py-20 px-6 text-white text-center rounded-t-[3.5rem] relative overflow-hidden shadow-[0_-20px_50px_rgba(0,71,119,0.2)]"
+			style="background: #007BC2;" id="guide">
+			<div class="absolute inset-0 wavy-bg opacity-10"></div>
+			<div class="relative z-10">
+				<div class="support-radar"></div>
+				<span
+					class="inline-flex items-center gap-2 rounded-full bg-white/12 px-4 py-2 text-[10px] font-black uppercase tracking-[0.2em] text-tertiary border border-white/20 backdrop-blur">
+					<span class="material-symbols-outlined text-sm" data-icon="support_agent">support_agent</span>
+					サポートセンター
+				</span>
+				<h2 class="font-display-lg text-4xl mt-4 mb-3 text-white">サポートが必要ですか？</h2>
+				<p
+					class="mx-auto mb-8 max-w-[310px] text-sm font-bold uppercase tracking-[0.18em] leading-relaxed text-white/72">
+					旅行中は24時間サポート
+				</p>
+				<div class="support-card rounded-[2rem] p-6 text-left">
+					<div class="relative z-10">
+						<div class="support-hotline-row mb-6 flex items-start justify-between gap-4">
+							<div>
+								<p class="text-[10px] font-black uppercase tracking-[0.22em] text-tertiary">Hotline</p>
+								<a class="mt-2 block font-display-lg text-4xl leading-none text-white"
+									href="tel:0901234567">090 123 4567</a>
+								<p class="mt-2 text-xs font-bold uppercase tracking-wider text-white/62">緊急時はまずお電話ください</p>
+							</div>
+							<a class="support-call-button flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-secondary text-white shadow-lg"
+								href="tel:0901234567" aria-label="ホットラインに電話">
+								<span class="material-symbols-outlined text-3xl" data-icon="call">call</span>
+							</a>
+						</div>
+						<div class="grid grid-cols-2 gap-3">
+							<a class="support-chip rounded-2xl bg-white/10 p-4 text-center border border-white/12"
+								href="https://zalo.me/0901234567" target="_blank" rel="noopener noreferrer">
+								<span class="material-symbols-outlined text-2xl text-tertiary"
+									data-icon="forum">forum</span>
+								<p class="mt-2 text-[10px] font-black uppercase tracking-wider text-white">Zaloグループ
+								</p>
+							</a>
+							<a class="support-chip rounded-2xl bg-white/10 p-4 text-center border border-white/12"
+								href="#logistics">
+								<span class="material-symbols-outlined text-2xl text-tertiary"
+									data-icon="commute">commute</span>
+								<p class="mt-2 text-[10px] font-black uppercase tracking-wider text-white">集合場所</p>
+							</a>
+							<a class="support-chip rounded-2xl bg-white/10 p-4 text-center border border-white/12"
+								href="#itinerary">
+								<span class="material-symbols-outlined text-2xl text-tertiary"
+									data-icon="route">route</span>
+								<p class="mt-2 text-[10px] font-black uppercase tracking-wider text-white">旅程
+								</p>
+							</a>
+							<a class="support-chip rounded-2xl bg-white/10 p-4 text-center border border-white/12"
+								href="#preparation">
+								<span class="material-symbols-outlined text-2xl text-tertiary"
+									data-icon="inventory_2">inventory_2</span>
+								<p class="mt-2 text-[10px] font-black uppercase tracking-wider text-white">チェックリスト</p>
+							</a>
+						</div>
+						<div class="mt-5 rounded-[1.5rem] bg-white/10 p-4 border border-white/12">
+							<div class="flex items-start gap-3">
+								<span class="material-symbols-outlined mt-0.5 text-tertiary"
+									data-icon="emergency_home">emergency_home</span>
+								<div>
+									<p class="text-sm font-black uppercase tracking-wider text-white">Trường hợp khẩn
+										cấp</p>
+									<p class="mt-1 text-xs leading-relaxed text-white/68">Liên hệ hotline trước, sau đó
+										近くのリーダーまたは担当者へ報告してください。</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="mt-5 grid grid-cols-3 gap-3 text-center">
+					<div class="rounded-2xl bg-white/10 p-3 border border-white/12 backdrop-blur">
+						<p class="font-display-lg text-xl text-tertiary">24/7</p>
+						<p class="mt-1 text-[9px] font-black uppercase tracking-wider text-white/68">オンライン</p>
+					</div>
+					<div class="rounded-2xl bg-white/10 p-3 border border-white/12 backdrop-blur">
+						<p class="font-display-lg text-xl text-tertiary">3</p>
+						<p class="mt-1 text-[9px] font-black uppercase tracking-wider text-white/68">サポート窓口</p>
+					</div>
+					<div class="rounded-2xl bg-white/10 p-3 border border-white/12 backdrop-blur">
+						<p class="font-display-lg text-xl text-tertiary">SOS</p>
+						<p class="mt-1 text-[9px] font-black uppercase tracking-wider text-white/68">優先</p>
+					</div>
+				</div>
+				<div class="hidden">
+					<h2 class="font-display-lg text-4xl mb-4 text-white">サポートが必要ですか？</h2>
+					<p
+						class="text-tertiary font-body-md mb-12 text-sm max-w-[280px] mx-auto font-bold uppercase tracking-[0.2em]">
+						旅行中は24時間サポート</p>
+					<div class="space-y-4">
+						<a class="flex items-center justify-between bg-white/10 backdrop-blur-xl p-6 rounded-[1.5rem] border border-white/20 hover:bg-white/20 transition-all"
+							href="tel:0901234567">
+							<div class="text-left">
+								<p class="text-[10px] uppercase tracking-widest text-white/70 mb-1">北部ホットライン</p>
+								<p class="font-label-lg text-xl">090 123 4567</p>
+							</div>
+							<div class="w-14 h-14 rounded-2xl bg-secondary flex items-center justify-center shadow-lg">
+								<span class="material-symbols-outlined text-white" data-icon="call">call</span>
+							</div>
+						</a>
+						<a class="flex items-center justify-between bg-white/10 backdrop-blur-xl p-6 rounded-[1.5rem] border border-white/20 hover:bg-white/20 transition-all"
+							href="https://zalo.me/0901234567" target="_blank" rel="noopener noreferrer">
+							<div class="text-left">
+								<p class="text-[10px] uppercase tracking-widest text-white/70 mb-1">Zaloグループ</p>
+								<p class="font-label-lg text-xl">Tham gia nhóm</p>
+							</div>
+							<div class="w-14 h-14 rounded-2xl bg-white flex items-center justify-center shadow-lg">
+								<img alt="Zalo" class="w-8 h-8"
+									src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvfxZ_2D9zJ9ZLDz1PsCet7uymNTcMXBLMVhQOiyGFlyNJijLbSWqaJCS3zETOh5Hp9mRW_TaJFL6jBLelKnwBZMwS88LbDyojKvvaMVeaXuUjCdhUt03bZbHs1OEJox27c4WxXGoBy6pWokfkNsdz0RF9ewa8y7wg9D7p2rXtD9E_qAKt-U8lD5hsbn0AhQt4eZvvdIC9ogcwavd9zl-k1fWcxOevwHNaG6GaCA0nB1G4t43VplBkftDCTbpHOwfBaQonMd1f3Q" />
+							</div>
+						</a>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Bottom Section Menu -->
+		<nav class="bottom-guide-nav" aria-label="Menu section">
+			<div class="grid grid-cols-6 items-end px-3 pt-2 pb-3">
+				<a class="nav-item nav-home flex flex-col items-center gap-1 text-[10px] font-bold"
+					href="#home" data-section="home">
+					<span class="nav-home-button rounded-full flex items-center justify-center">
+						<span class="material-symbols-outlined text-[28px]" data-icon="home">home</span>
+					</span>
+					<span class="nav-label">ホーム</span>
+				</a>
+				<a class="nav-item flex flex-col items-center gap-1 text-[10px] font-bold" href="#logistics"
+					data-section="logistics">
+					<span class="material-symbols-outlined text-[24px]" data-icon="commute">commute</span>
+					<span class="nav-label">集合</span>
+				</a>
+				<a class="nav-item flex flex-col items-center gap-1 text-[10px] font-bold" href="#stay"
+					data-section="stay">
+					<span class="material-symbols-outlined text-[24px]" data-icon="villa">villa</span>
+					<span class="nav-label">宿泊</span>
+				</a>
+				<a class="nav-item flex flex-col items-center gap-1 text-[10px] font-bold" href="#itinerary"
+					data-section="itinerary">
+					<span class="material-symbols-outlined text-[24px]" data-icon="route">route</span>
+					<span class="nav-label">旅程</span>
+				</a>
+				<a class="nav-item flex flex-col items-center gap-1 text-[10px] font-bold" href="#souvenir-food"
+					data-section="souvenir-food">
+					<span class="material-symbols-outlined text-[24px]" data-icon="redeem">redeem</span>
+					<span class="nav-label">土産・食事</span>
+				</a>
+				<a class="nav-item flex flex-col items-center gap-1 text-[10px] font-bold" href="#guide"
+					data-section="guide">
+					<span class="material-symbols-outlined text-[24px]" data-icon="support_agent">support_agent</span>
+					<span class="nav-label">サポート</span>
+				</a>
+			</div>
+			<div class="mx-auto mb-1 h-[3px] w-8 rounded-full bg-outline-variant"></div>
+		</nav>
+	</div>
+	<script>
+		const heroSection = document.getElementById('home');
+		const fireworksCanvas = document.getElementById('fireworksCanvas');
+		const bottomNav = document.querySelector('.bottom-guide-nav');
+		const bottomNavItems = document.querySelectorAll('.bottom-guide-nav .nav-item');
+		const navSections = Array.from(bottomNavItems)
+			.map((item) => document.getElementById(item.dataset.section))
+			.filter(Boolean);
+		const animatedSections = document.querySelectorAll('section[id]');
+		const animatedItems = [
+			...document.querySelectorAll('section:not(#home) h2'),
+			...document.querySelectorAll('section:not(#home) p.font-label-lg'),
+			...document.querySelectorAll('#logistics .logistics-motion'),
+			...document.querySelectorAll('#stay .stay-card'),
+			...document.querySelectorAll('#stay .stay-time-card'),
+			...document.querySelectorAll('#stay .stay-chip'),
+			...document.querySelectorAll('#itinerary .itinerary-tab'),
+			...document.querySelectorAll('#itinerary .itinerary-spotlight'),
+			...document.querySelectorAll('#itinerary .itinerary-card'),
+			...document.querySelectorAll('#souvenir-food .souvenir-feature-card'),
+			...document.querySelectorAll('#souvenir-food .food-feature-card'),
+			...document.querySelectorAll('#souvenir-food .local-photo-grid'),
+			...document.querySelectorAll('#souvenir-food .food-photo-strip'),
+			...document.querySelectorAll('#souvenir-food .food-dish-card'),
+			...document.querySelectorAll('#souvenir-food .local-tip-card'),
+			...document.querySelectorAll('#preparation .prep-summary'),
+			...document.querySelectorAll('#preparation .prep-visual-board'),
+			...document.querySelectorAll('#preparation .prep-mini-card'),
+			...document.querySelectorAll('#preparation .prep-baggage-card'),
+			...document.querySelectorAll('#preparation .prep-card'),
+			...document.querySelectorAll('#guide .support-card'),
+			...document.querySelectorAll('#guide .support-chip'),
+			...document.querySelectorAll('footer > div > *')
+		];
+
+		animatedItems.forEach((item, index) => {
+			item.classList.add('reveal-motion');
+			item.style.setProperty('--motion-delay', `${Math.min(index % 6, 5) * 85}ms`);
+
+			if (item.matches('#logistics .logistics-card:nth-child(odd), #itinerary .itinerary-card:nth-child(odd), #souvenir-food .souvenir-feature-card')) {
+				item.classList.add('motion-left');
+			}
+
+			if (item.matches('#logistics .logistics-card:nth-child(even), #itinerary .itinerary-card:nth-child(even), #souvenir-food .food-feature-card')) {
+				item.classList.add('motion-right');
+			}
+
+			if (item.matches('#itinerary .itinerary-tab, section:not(#home) p.font-label-lg')) {
+				item.classList.add('motion-pop');
+			}
+		});
+
+		const logisticsTabs = document.querySelectorAll('[data-logistics-tab]');
+		const logisticsPanels = document.querySelectorAll('[data-logistics-panel]');
+		const localTabs = document.querySelectorAll('[data-local-tab]');
+		const localPanels = document.querySelectorAll('[data-local-panel]');
+		const playFoodDishFlip = () => {
+			const foodCards = document.querySelectorAll('[data-local-panel="food"] .food-dish-card');
+
+			foodCards.forEach((card, index) => {
+				card.classList.remove('is-flipping');
+				card.style.setProperty('--flip-delay', `${index * 95}ms`);
+			});
+
+			window.requestAnimationFrame(() => {
+				foodCards.forEach((card) => {
+					card.classList.add('is-flipping');
+				});
+			});
+		};
+
+		document.querySelectorAll('[data-local-panel="food"] .food-dish-card').forEach((card) => {
+			card.addEventListener('animationend', (event) => {
+				if (event.animationName === 'foodDishFlipIn') {
+					card.classList.remove('is-flipping');
+				}
+			});
+		});
+
+		logisticsTabs.forEach((tab) => {
+			tab.addEventListener('click', () => {
+				const selectedPanel = tab.dataset.logisticsTab;
+
+				logisticsTabs.forEach((item) => {
+					const isSelected = item === tab;
+					item.classList.toggle('is-active', isSelected);
+					item.setAttribute('aria-selected', String(isSelected));
+				});
+
+				logisticsPanels.forEach((panel) => {
+					const isActive = panel.dataset.logisticsPanel === selectedPanel;
+					panel.classList.toggle('is-active', isActive);
+					panel.toggleAttribute('hidden', !isActive);
+				});
+			});
+		});
+
+		localTabs.forEach((tab) => {
+			tab.addEventListener('click', () => {
+				const selectedPanel = tab.dataset.localTab;
+				const activeTab = document.querySelector('[data-local-tab].is-active');
+				const activeIndex = Array.from(localTabs).indexOf(activeTab);
+				const selectedIndex = Array.from(localTabs).indexOf(tab);
+				const slideClass = selectedIndex < activeIndex ? 'slide-from-left' : 'slide-from-right';
+
+				localTabs.forEach((item) => {
+					const isSelected = item === tab;
+					item.classList.toggle('is-active', isSelected);
+					item.setAttribute('aria-selected', String(isSelected));
+				});
+
+				localPanels.forEach((panel) => {
+					const isActive = panel.dataset.localPanel === selectedPanel;
+					panel.classList.toggle('is-active', isActive);
+					panel.classList.remove('slide-from-left', 'slide-from-right');
+					if (isActive) {
+						panel.classList.add(slideClass);
+					}
+					panel.toggleAttribute('hidden', !isActive);
+				});
+
+				const activePanel = document.querySelector(`[data-local-panel="${selectedPanel}"]`);
+				activePanel?.querySelectorAll('.reveal-motion').forEach((item) => {
+					item.classList.add('is-visible');
+				});
+
+				if (selectedPanel === 'food') {
+					playFoodDishFlip();
+				}
+			});
+		});
+
+		const itineraryTabs = document.querySelectorAll('[data-itinerary-tab]');
+		const itineraryPanels = document.querySelectorAll('[data-itinerary-panel]');
+		const prepStrip = document.querySelector('[data-prep-strip]');
+		const prepスクロールButtons = document.querySelectorAll('[data-prep-scroll]');
+		const prepProgress = document.querySelector('[data-prep-progress]');
+
+		if (prepStrip) {
+			let isPrepDragging = false;
+			let prepStartX = 0;
+			let prepStartスクロールLeft = 0;
+			let prepStartIndex = 0;
+			let prepAutoplayTimer = 0;
+			let prepResumeTimer = 0;
+			let prepAnimationFrame = 0;
+			let isPrepAnimating = false;
+			const prepCards = Array.from(prepStrip.querySelectorAll('.prep-mini-card'));
+			const shouldReduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+			const getPrepスクロールStep = () => {
+				const firstCard = prepCards[0];
+
+				if (!firstCard) {
+					return Math.max(220, prepStrip.clientWidth * 0.72);
+				}
+
+				const style = window.getComputedStyle(prepStrip);
+				const gap = parseFloat(style.columnGap || style.gap || 0) || 0;
+				return firstCard.getBoundingClientRect().width + gap;
+			};
+
+			const getClosestPrepIndex = () => {
+				if (!prepCards.length) {
+					return 0;
+				}
+
+				return prepCards.reduce((closestIndex, card, index) => {
+					const currentDistance = Math.abs(card.offsetLeft - prepStrip.scrollLeft);
+					const closestDistance = Math.abs(prepCards[closestIndex].offsetLeft - prepStrip.scrollLeft);
+					return currentDistance < closestDistance ? index : closestIndex;
+				}, 0);
+			};
+
+			const getPrepCardTargetLeft = (index) => {
+				const card = prepCards[Math.min(Math.max(index, 0), prepCards.length - 1)];
+				const maxスクロールLeft = prepStrip.scrollWidth - prepStrip.clientWidth;
+				return Math.min(Math.max(card?.offsetLeft || 0, 0), maxスクロールLeft);
+			};
+
+			const updatePrepActiveCard = () => {
+				if (!prepCards.length) {
+					return;
+				}
+
+				const stripCenter = prepStrip.scrollLeft + prepStrip.clientWidth / 2;
+				let activeCard = prepCards[0];
+				let activeDistance = Number.POSITIVE_INFINITY;
+
+				prepCards.forEach((card) => {
+					const cardCenter = card.offsetLeft + card.offsetWidth / 2;
+					const distance = Math.abs(cardCenter - stripCenter);
+
+					if (distance < activeDistance) {
+						activeCard = card;
+						activeDistance = distance;
+					}
+				});
+
+				prepCards.forEach((card) => {
+					card.classList.toggle('is-active', card === activeCard);
+				});
+			};
+
+			const updatePrepスクロールButtons = () => {
+				const maxスクロールLeft = prepStrip.scrollWidth - prepStrip.clientWidth - 2;
+
+				prepスクロールButtons.forEach((button) => {
+					const direction = button.dataset.prepスクロール;
+					button.disabled = direction === 'prev'
+						? prepStrip.scrollLeft <= 2
+						: prepStrip.scrollLeft >= maxスクロールLeft;
+				});
+
+				const progress = maxスクロールLeft > 0
+					? Math.min(Math.max(prepStrip.scrollLeft / maxスクロールLeft, 0), 1)
+					: 0;
+				prepProgress?.style.setProperty('--prep-progress', progress.toFixed(3));
+				updatePrepActiveCard();
+			};
+
+			const pausePrepAutoplay = () => {
+				window.clearTimeout(prepAutoplayTimer);
+				window.clearTimeout(prepResumeTimer);
+				window.cancelAnimationFrame(prepAnimationFrame);
+				prepAutoplayTimer = 0;
+				prepAnimationFrame = 0;
+				isPrepAnimating = false;
+				prepStrip.classList.remove('is-programmatic');
+			};
+
+			const easePrepSlide = (progress) => {
+				return progress < 0.5
+					? 4 * progress * progress * progress
+					: 1 - Math.pow(-2 * progress + 2, 3) / 2;
+			};
+
+			const animatePrepスクロールTo = (targetLeft, onComplete) => {
+				const startLeft = prepStrip.scrollLeft;
+				const distance = targetLeft - startLeft;
+				const duration = Math.min(Math.max(Math.abs(distance) * 2.2, 620), 980);
+				let startTime = 0;
+
+				if (Math.abs(distance) < 2) {
+					onComplete?.();
+					return;
+				}
+
+				isPrepAnimating = true;
+				prepStrip.classList.add('is-programmatic');
+
+				const step = (time) => {
+					if (!startTime) {
+						startTime = time;
+					}
+
+					const elapsed = time - startTime;
+					const progress = Math.min(elapsed / duration, 1);
+					prepStrip.scrollLeft = startLeft + distance * easePrepSlide(progress);
+
+					if (progress < 1 && isPrepAnimating) {
+						prepAnimationFrame = window.requestAnimationFrame(step);
+						return;
+					}
+
+					prepStrip.scrollLeft = targetLeft;
+					isPrepAnimating = false;
+					prepAnimationFrame = 0;
+					prepStrip.classList.remove('is-programmatic');
+					onComplete?.();
+				};
+
+				prepAnimationFrame = window.requestAnimationFrame(step);
+			};
+
+			const queueNextPrepSlide = (delay = 2600) => {
+				window.clearTimeout(prepAutoplayTimer);
+				prepAutoplayTimer = window.setTimeout(() => {
+					if (shouldReduceMotion || isPrepDragging || isPrepAnimating || prepStrip.scrollWidth <= prepStrip.clientWidth + 4) {
+						queueNextPrepSlide(delay);
+						return;
+					}
+
+					const maxスクロールLeft = prepStrip.scrollWidth - prepStrip.clientWidth;
+					const nextLeft = prepStrip.scrollLeft + getPrepスクロールStep();
+					const targetLeft = nextLeft >= maxスクロールLeft - 8 ? 0 : Math.min(nextLeft, maxスクロールLeft);
+
+					animatePrepスクロールTo(targetLeft, () => queueNextPrepSlide());
+				}, delay);
+			};
+
+			const startPrepAutoplay = () => {
+				if (shouldReduceMotion || prepAutoplayTimer || prepStrip.scrollWidth <= prepStrip.clientWidth + 4) {
+					return;
+				}
+
+				prepStrip.classList.add('is-auto-sliding');
+				queueNextPrepSlide();
+			};
+
+			const resumePrepAutoplaySoon = (delay = 1800) => {
+				if (shouldReduceMotion) {
+					return;
+				}
+
+				window.clearTimeout(prepResumeTimer);
+				prepResumeTimer = window.setTimeout(startPrepAutoplay, delay);
+			};
+
+			prepスクロールButtons.forEach((button) => {
+				button.addEventListener('click', () => {
+					pausePrepAutoplay();
+					const direction = button.dataset.prepスクロール === 'prev' ? -1 : 1;
+					animatePrepスクロールTo(getPrepCardTargetLeft(getClosestPrepIndex() + direction));
+					resumePrepAutoplaySoon();
+				});
+			});
+
+			prepStrip.addEventListener('pointerdown', (event) => {
+				if (event.pointerType === 'mouse' && event.button !== 0) {
+					return;
+				}
+
+				pausePrepAutoplay();
+
+				if (event.pointerType !== 'mouse') {
+					return;
+				}
+
+				isPrepDragging = true;
+				prepStartX = event.clientX;
+				prepStartスクロールLeft = prepStrip.scrollLeft;
+				prepStartIndex = getClosestPrepIndex();
+				prepStrip.classList.add('is-dragging');
+				prepStrip.setPointerCapture(event.pointerId);
+			});
+
+			prepStrip.addEventListener('pointermove', (event) => {
+				if (!isPrepDragging) {
+					return;
+				}
+
+				event.preventDefault();
+				prepStrip.scrollLeft = prepStartスクロールLeft - (event.clientX - prepStartX);
+			});
+
+			const stopPrepDrag = (event) => {
+				if (!isPrepDragging) {
+					return;
+				}
+
+				isPrepDragging = false;
+				prepStrip.classList.remove('is-dragging');
+
+				if (prepStrip.hasPointerCapture?.(event.pointerId)) {
+					prepStrip.releasePointerCapture(event.pointerId);
+				}
+
+				const dragDistance = event.type === 'pointercancel' ? 0 : event.clientX - prepStartX;
+				const swipeThreshold = Math.min(Math.max(getPrepスクロールStep() * 0.22, 36), 64);
+				const targetIndex = Math.abs(dragDistance) >= swipeThreshold
+					? prepStartIndex + (dragDistance < 0 ? 1 : -1)
+					: getClosestPrepIndex();
+
+				animatePrepスクロールTo(getPrepCardTargetLeft(targetIndex));
+				resumePrepAutoplaySoon();
+			};
+
+			prepStrip.addEventListener('pointerup', stopPrepDrag);
+			prepStrip.addEventListener('pointercancel', stopPrepDrag);
+			prepStrip.addEventListener('touchstart', pausePrepAutoplay, { passive: true });
+			prepStrip.addEventListener('touchend', () => resumePrepAutoplaySoon(1400), { passive: true });
+			prepStrip.addEventListener('touchcancel', () => resumePrepAutoplaySoon(1400), { passive: true });
+			prepStrip.addEventListener('mouseenter', pausePrepAutoplay);
+			prepStrip.addEventListener('mouseleave', () => resumePrepAutoplaySoon(900));
+			prepStrip.addEventListener('focusin', pausePrepAutoplay);
+			prepStrip.addEventListener('focusout', () => resumePrepAutoplaySoon(900));
+			prepStrip.addEventListener('scroll', updatePrepスクロールButtons, { passive: true });
+			window.addEventListener('resize', () => {
+				updatePrepスクロールButtons();
+				pausePrepAutoplay();
+				resumePrepAutoplaySoon(900);
+			});
+			updatePrepスクロールButtons();
+			startPrepAutoplay();
+		}
+
+		itineraryTabs.forEach((tab) => {
+			tab.addEventListener('click', () => {
+				const selectedPanel = tab.dataset.itineraryTab;
+
+				itineraryTabs.forEach((item) => {
+					const isSelected = item === tab;
+					item.classList.toggle('is-active', isSelected);
+					item.setAttribute('aria-selected', String(isSelected));
+				});
+
+				itineraryPanels.forEach((panel) => {
+					const isActive = panel.dataset.itineraryPanel === selectedPanel;
+					panel.classList.toggle('is-active', isActive);
+					panel.toggleAttribute('hidden', !isActive);
+				});
+
+				const activePanel = document.querySelector(`[data-itinerary-panel="${selectedPanel}"]`);
+				activePanel?.querySelectorAll('.reveal-motion').forEach((item) => {
+					item.classList.add('is-visible');
+				});
+			});
+		});
+
+		const setActiveNav = (sectionId) => {
+			bottomNavItems.forEach((item) => {
+				item.classList.toggle('is-active', item.dataset.section === sectionId);
+			});
+		};
+
+		const scrollToSection = (sectionId) => {
+			const targetSection = sectionId ? document.getElementById(sectionId) : null;
+
+			if (!targetSection) {
+				return;
+			}
+
+			setActiveNav(sectionId);
+
+			const shouldReduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+			targetSection.scrollIntoView({
+				behavior: shouldReduceMotion ? 'auto' : 'smooth',
+				block: 'start'
+			});
+
+			if (window.history?.replaceState) {
+				window.history.replaceState(null, '', `#${sectionId}`);
+			}
+		};
+
+		bottomNavItems.forEach((item) => {
+			item.addEventListener('click', (event) => {
+				const sectionId = item.dataset.section;
+
+				if (!sectionId) {
+					return;
+				}
+
+				event.preventDefault();
+				scrollToSection(sectionId);
+			});
+		});
+
+		document.querySelectorAll('[data-scroll-target]').forEach((trigger) => {
+			trigger.addEventListener('click', () => {
+				scrollToSection(trigger.dataset.scrollTarget);
+			});
+		});
+
+		let navFrameRequested = false;
+		const updateActiveNavByスクロール = () => {
+			const anchorY = window.innerHeight * 0.42;
+			const activeSection = navSections.find((section) => {
+				const rect = section.getBoundingClientRect();
+				return rect.top <= anchorY && rect.bottom > anchorY;
+			}) || navSections
+				.map((section) => ({
+					section,
+					distance: Math.abs(section.getBoundingClientRect().top - anchorY)
+				}))
+				.sort((a, b) => a.distance - b.distance)[0]?.section;
+
+			if (activeSection) {
+				setActiveNav(activeSection.id);
+			}
+
+			navFrameRequested = false;
+		};
+
+		const requestActiveNavUpdate = () => {
+			if (!navFrameRequested) {
+				navFrameRequested = true;
+				requestAnimationFrame(updateActiveNavByスクロール);
+			}
+		};
+
+		const motionObserver = new IntersectionObserver((entries) => {
+			entries.forEach((entry) => {
+				if (entry.isIntersecting) {
+					entry.target.classList.add('is-visible');
+					motionObserver.unobserve(entry.target);
+				}
+			});
+		}, {
+			threshold: 0.18,
+			rootMargin: '0px 0px -8% 0px'
+		});
+
+		const sectionMotionObserver = new IntersectionObserver((entries) => {
+			entries.forEach((entry) => {
+				entry.target.classList.toggle('is-section-visible', entry.isIntersecting);
+			});
+		}, {
+			threshold: 0.32
+		});
+
+		animatedItems.forEach((item) => motionObserver.observe(item));
+		animatedSections.forEach((section) => sectionMotionObserver.observe(section));
+
+		let heroFrameRequested = false;
+		const updateHeroスクロール = () => {
+			if (!heroSection) {
+				return;
+			}
+
+			const rect = heroSection.getBoundingClientRect();
+			const distance = Math.min(Math.max(-rect.top, 0), rect.height);
+			const progress = distance / rect.height;
+			heroSection.style.setProperty('--hero-progress', progress.toFixed(3));
+			bottomNav?.classList.toggle('is-hidden', progress < 0.24);
+			heroFrameRequested = false;
+		};
+
+		const requestHeroスクロール = () => {
+			if (!heroFrameRequested) {
+				heroFrameRequested = true;
+				requestAnimationFrame(updateHeroスクロール);
+			}
+		};
+
+		updateHeroスクロール();
+		updateActiveNavByスクロール();
+		window.addEventListener('scroll', () => {
+			requestHeroスクロール();
+			requestActiveNavUpdate();
+		}, { passive: true });
+		window.addEventListener('resize', () => {
+			requestHeroスクロール();
+			requestActiveNavUpdate();
+		});
+
+		const startIntroFireworks = () => {
+			if (!fireworksCanvas || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+				fireworksCanvas?.remove();
+				return;
+			}
+
+			const context = fireworksCanvas.getContext('2d');
+			const particles = [];
+			const colors = ['#FFD700', '#FF7F7F', '#FFFFFF', '#7FE7FF', '#00A8D8'];
+			let animationFrame = 0;
+			let lastBurst = 0;
+			let burstCount = 0;
+			const maxBursts = window.matchMedia('(pointer: coarse)').matches ? 4 : 9;
+
+			const resizeFireworks = () => {
+				const ratio = window.devicePixelRatio || 1;
+				fireworksCanvas.width = Math.floor(window.innerWidth * ratio);
+				fireworksCanvas.height = Math.floor(window.innerHeight * ratio);
+				fireworksCanvas.style.width = `${window.innerWidth}px`;
+				fireworksCanvas.style.height = `${window.innerHeight}px`;
+				context.setTransform(ratio, 0, 0, ratio, 0, 0);
+			};
+
+			const createBurst = (x, y) => {
+				const count = 42 + Math.floor(Math.random() * 18);
+
+				for (let index = 0; index < count; index += 1) {
+					const angle = (Math.PI * 2 * index) / count;
+					const speed = 1.6 + Math.random() * 4.2;
+					particles.push({
+						x,
+						y,
+						vx: Math.cos(angle) * speed,
+						vy: Math.sin(angle) * speed,
+						life: 68 + Math.random() * 24,
+						age: 0,
+						size: 1.4 + Math.random() * 2.3,
+						color: colors[Math.floor(Math.random() * colors.length)]
+					});
+				}
+			};
+
+			const finishFireworks = () => {
+				fireworksCanvas.classList.add('is-finished');
+				window.removeEventListener('resize', resizeFireworks);
+				setTimeout(() => fireworksCanvas.remove(), 900);
+			};
+
+			const animateFireworks = (time) => {
+				context.clearRect(0, 0, window.innerWidth, window.innerHeight);
+				context.globalCompositeOperation = 'lighter';
+
+				if (burstCount < maxBursts && time - lastBurst > 360) {
+					const x = window.innerWidth * (0.18 + Math.random() * 0.64);
+					const y = window.innerHeight * (0.16 + Math.random() * 0.36);
+					createBurst(x, y);
+					lastBurst = time;
+					burstCount += 1;
+				}
+
+				for (let index = particles.length - 1; index >= 0; index -= 1) {
+					const particle = particles[index];
+					particle.age += 1;
+					particle.x += particle.vx;
+					particle.y += particle.vy;
+					particle.vy += 0.035;
+					particle.vx *= 0.988;
+					particle.vy *= 0.988;
+
+					const progress = particle.age / particle.life;
+					const alpha = Math.max(1 - progress, 0);
+
+					context.globalAlpha = alpha;
+					context.fillStyle = particle.color;
+					context.beginPath();
+					context.arc(particle.x, particle.y, particle.size * (1 - progress * 0.35), 0, Math.PI * 2);
+					context.fill();
+
+					if (particle.age >= particle.life) {
+						particles.splice(index, 1);
+					}
+				}
+
+				context.globalAlpha = 1;
+				context.globalCompositeOperation = 'source-over';
+
+				if (burstCount >= maxBursts && particles.length === 0) {
+					finishFireworks();
+					return;
+				}
+
+				animationFrame = requestAnimationFrame(animateFireworks);
+			};
+
+			resizeFireworks();
+			window.addEventListener('resize', resizeFireworks);
+			createBurst(window.innerWidth / 2, window.innerHeight * 0.28);
+			burstCount += 1;
+			animationFrame = requestAnimationFrame(animateFireworks);
+
+			setTimeout(() => {
+				if (document.body.contains(fireworksCanvas)) {
+					cancelAnimationFrame(animationFrame);
+					finishFireworks();
+				}
+			}, 5200);
+		};
+
+		startIntroFireworks();
+	</script>
+</body>
+
+</html>
