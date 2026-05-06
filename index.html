@@ -1115,10 +1115,6 @@
 			will-change: transform, opacity;
 		}
 
-		.logistics-bus-smoke-image {
-			animation: busSmokeImageAcross 10.5s cubic-bezier(0.37, 0, 0.63, 1) infinite;
-		}
-
 		.logistics-plane-smoke-image {
 			width: 92px;
 			height: 58px;
@@ -1181,35 +1177,6 @@
 
 			100% {
 				transform: translate3d(calc(var(--guide-width) + 96px), -68%, 0) scale(0.94);
-				opacity: 0;
-			}
-		}
-
-		@keyframes busSmokeImageAcross {
-			0% {
-				transform: translate3d(-172px, -64%, 0) scaleX(-1) scale(0.78);
-				opacity: 0;
-			}
-
-			12%,
-			82% {
-				opacity: 0.86;
-			}
-
-			25% {
-				transform: translate3d(calc(var(--guide-width) * 0.16 - 52px), -65%, 0) scaleX(-1) scale(0.96);
-			}
-
-			50% {
-				transform: translate3d(calc(var(--guide-width) * 0.42 - 54px), -64%, 0) scaleX(-1) scale(1);
-			}
-
-			75% {
-				transform: translate3d(calc(var(--guide-width) * 0.68 - 52px), -65%, 0) scaleX(-1) scale(0.96);
-			}
-
-			100% {
-				transform: translate3d(calc(var(--guide-width) + 18px), -64%, 0) scaleX(-1) scale(0.78);
 				opacity: 0;
 			}
 		}
@@ -1502,6 +1469,13 @@
 			background: var(--brand-gradient);
 		}
 
+		.itinerary-spotlight>p,
+		.itinerary-spotlight>h3,
+		.itinerary-spotlight>.itinerary-sticker {
+			position: relative;
+			z-index: 2;
+		}
+
 		.itinerary-spotlight::after {
 			content: "";
 			position: absolute;
@@ -1529,13 +1503,13 @@
 		}
 
 		.itinerary-sticker {
-			position: absolute;
-			right: 18px;
-			bottom: 16px;
-			z-index: 1;
+			position: relative;
+			z-index: 2;
 			display: inline-flex;
+			width: fit-content;
 			align-items: center;
 			gap: 6px;
+			margin-bottom: 0.75rem;
 			border-radius: 9999px;
 			background: rgba(255, 255, 255, 0.18);
 			padding: 8px 10px;
@@ -2409,6 +2383,7 @@
 
 		.prep-mini-card {
 			scroll-snap-align: start;
+			scroll-snap-stop: always;
 			position: relative;
 			overflow: hidden;
 			background: rgba(255, 255, 255, 0.96);
@@ -2441,6 +2416,22 @@
 			transform: translateY(-7px) rotate(-1deg);
 			border-color: rgba(255, 215, 0, 0.72);
 			box-shadow: 0 24px 46px rgba(0, 29, 53, 0.2);
+		}
+
+		@media (pointer: coarse) {
+			.prep-scroll-strip {
+				cursor: auto;
+				scroll-snap-type: x proximity;
+				touch-action: pan-x pan-y;
+			}
+
+			.prep-mini-card {
+				scroll-snap-stop: normal;
+			}
+
+			.prep-mini-card:hover {
+				transform: none;
+			}
 		}
 
 		.prep-illustration {
@@ -5356,6 +5347,7 @@
 			let isPrepDragging = false;
 			let prepStartX = 0;
 			let prepStartScrollLeft = 0;
+			let prepStartIndex = 0;
 			let prepAutoplayTimer = 0;
 			let prepResumeTimer = 0;
 			let prepAnimationFrame = 0;
@@ -5373,6 +5365,24 @@
 				const style = window.getComputedStyle(prepStrip);
 				const gap = parseFloat(style.columnGap || style.gap || 0) || 0;
 				return firstCard.getBoundingClientRect().width + gap;
+			};
+
+			const getClosestPrepIndex = () => {
+				if (!prepCards.length) {
+					return 0;
+				}
+
+				return prepCards.reduce((closestIndex, card, index) => {
+					const currentDistance = Math.abs(card.offsetLeft - prepStrip.scrollLeft);
+					const closestDistance = Math.abs(prepCards[closestIndex].offsetLeft - prepStrip.scrollLeft);
+					return currentDistance < closestDistance ? index : closestIndex;
+				}, 0);
+			};
+
+			const getPrepCardTargetLeft = (index) => {
+				const card = prepCards[Math.min(Math.max(index, 0), prepCards.length - 1)];
+				const maxScrollLeft = prepStrip.scrollWidth - prepStrip.clientWidth;
+				return Math.min(Math.max(card?.offsetLeft || 0, 0), maxScrollLeft);
 			};
 
 			const updatePrepActiveCard = () => {
@@ -5508,12 +5518,7 @@
 				button.addEventListener('click', () => {
 					pausePrepAutoplay();
 					const direction = button.dataset.prepScroll === 'prev' ? -1 : 1;
-					animatePrepScrollTo(
-						Math.min(
-							Math.max(prepStrip.scrollLeft + direction * getPrepScrollStep(), 0),
-							prepStrip.scrollWidth - prepStrip.clientWidth
-						)
-					);
+					animatePrepScrollTo(getPrepCardTargetLeft(getClosestPrepIndex() + direction));
 					resumePrepAutoplaySoon();
 				});
 			});
@@ -5524,9 +5529,15 @@
 				}
 
 				pausePrepAutoplay();
+
+				if (event.pointerType !== 'mouse') {
+					return;
+				}
+
 				isPrepDragging = true;
 				prepStartX = event.clientX;
 				prepStartScrollLeft = prepStrip.scrollLeft;
+				prepStartIndex = getClosestPrepIndex();
 				prepStrip.classList.add('is-dragging');
 				prepStrip.setPointerCapture(event.pointerId);
 			});
@@ -5552,11 +5563,21 @@
 					prepStrip.releasePointerCapture(event.pointerId);
 				}
 
+				const dragDistance = event.type === 'pointercancel' ? 0 : event.clientX - prepStartX;
+				const swipeThreshold = Math.min(Math.max(getPrepScrollStep() * 0.22, 36), 64);
+				const targetIndex = Math.abs(dragDistance) >= swipeThreshold
+					? prepStartIndex + (dragDistance < 0 ? 1 : -1)
+					: getClosestPrepIndex();
+
+				animatePrepScrollTo(getPrepCardTargetLeft(targetIndex));
 				resumePrepAutoplaySoon();
 			};
 
 			prepStrip.addEventListener('pointerup', stopPrepDrag);
 			prepStrip.addEventListener('pointercancel', stopPrepDrag);
+			prepStrip.addEventListener('touchstart', pausePrepAutoplay, { passive: true });
+			prepStrip.addEventListener('touchend', () => resumePrepAutoplaySoon(1400), { passive: true });
+			prepStrip.addEventListener('touchcancel', () => resumePrepAutoplaySoon(1400), { passive: true });
 			prepStrip.addEventListener('mouseenter', pausePrepAutoplay);
 			prepStrip.addEventListener('mouseleave', () => resumePrepAutoplaySoon(900));
 			prepStrip.addEventListener('focusin', pausePrepAutoplay);
