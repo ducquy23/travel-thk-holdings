@@ -4213,6 +4213,116 @@
 			}
 		}
 
+		.site-footer {
+			position: relative;
+			overflow: hidden;
+			background:
+					linear-gradient(180deg, #007BC2 0%, #005f99 100%),
+					radial-gradient(circle at 18% 10%, rgba(255, 215, 0, 0.18), transparent 28%);
+			color: rgba(255, 255, 255, 0.74);
+			border-top: 1px solid rgba(255, 255, 255, 0.16);
+		}
+
+		.site-footer::before {
+			content: "";
+			position: absolute;
+			inset: 0;
+			background-image:
+					linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+					linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+			background-size: 32px 32px;
+			mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.36), transparent 82%);
+			pointer-events: none;
+		}
+
+		.footer-mark {
+			display: inline-flex;
+			align-items: center;
+			gap: 0.65rem;
+			color: #ffffff;
+			font-weight: 900;
+			letter-spacing: 0;
+		}
+
+		.footer-mark-icon {
+			display: inline-flex;
+			width: 2.75rem;
+			height: 2.75rem;
+			align-items: center;
+			justify-content: center;
+			border-radius: 1rem;
+			background: rgba(255, 255, 255, 0.12);
+			color: #FFD700;
+			border: 1px solid rgba(255, 255, 255, 0.18);
+			box-shadow: 0 14px 30px rgba(0, 29, 53, 0.18);
+		}
+
+		.footer-link {
+			color: rgba(255, 255, 255, 0.72);
+			transition: color 0.24s ease, transform 0.24s ease;
+		}
+
+		.footer-link:hover {
+			color: #ffffff;
+			transform: translateY(-1px);
+		}
+
+		.footer-desktop-meta {
+			position: relative;
+			z-index: 1;
+			display: none;
+		}
+
+		.footer-meta-card {
+			border-radius: 1.25rem;
+			background: rgba(255, 255, 255, 0.09);
+			border: 1px solid rgba(255, 255, 255, 0.14);
+			padding: 1rem;
+			backdrop-filter: blur(14px);
+		}
+
+		.footer-meta-card p:first-child {
+			color: rgba(255, 255, 255, 0.52);
+			font-size: 0.62rem;
+			font-weight: 900;
+			letter-spacing: 0.16em;
+			text-transform: uppercase;
+		}
+
+		.footer-meta-card p:last-child {
+			margin-top: 0.3rem;
+			color: #ffffff;
+			font-size: 0.95rem;
+			font-weight: 800;
+		}
+
+		@media (min-width: 1024px) {
+			.site-footer {
+				padding: 2rem 1.5rem 2.25rem;
+			}
+
+			.site-footer-inner {
+				display: flex;
+				max-width: 1180px;
+				margin: 0 auto;
+				align-items: center;
+				justify-content: space-between;
+				gap: 2rem;
+			}
+
+			.site-footer-copy {
+				text-align: right;
+			}
+
+			.footer-desktop-meta {
+				display: grid;
+				max-width: 1180px;
+				margin: 1.5rem auto 0;
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+				gap: 1rem;
+			}
+		}
+
 		@keyframes heroContentIn {
 			from {
 				opacity: 0;
@@ -6671,6 +6781,40 @@
 			</div>
 		</div>
 	</section>
+	<footer class="site-footer px-6 py-8 text-sm">
+		<div class="site-footer-inner relative z-10 space-y-5 text-center lg:space-y-0">
+			<div class="footer-mark justify-center lg:justify-start">
+				<span class="footer-mark-icon">
+					<span class="material-symbols-outlined text-2xl" data-icon="flight_takeoff">flight_takeoff</span>
+				</span>
+				<span class="font-headline-md text-xl">Nha Trang 2026</span>
+			</div>
+			<div class="hidden flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[11px] font-black uppercase tracking-[0.14em] lg:flex lg:justify-start">
+				<a class="footer-link" href="#logistics">集合</a>
+				<a class="footer-link" href="#stay">宿泊</a>
+				<a class="footer-link" href="#itinerary">旅程</a>
+				<a class="footer-link" href="#guide">サポート</a>
+			</div>
+			<div class="site-footer-copy">
+				<p class="text-xs font-bold uppercase tracking-[0.18em] text-white/56">Company trip guide</p>
+				<p class="mt-1 text-sm font-bold text-white/78">© 2026 Nha Trang Trip. All rights reserved.</p>
+			</div>
+		</div>
+		<div class="footer-desktop-meta">
+			<div class="footer-meta-card">
+				<p>日程</p>
+				<p>2026/07/06-09</p>
+			</div>
+			<div class="footer-meta-card">
+				<p>目的地</p>
+				<p>ニャチャン, カインホア</p>
+			</div>
+			<div class="footer-meta-card">
+				<p>サポート</p>
+				<p>Hotline 090 123 4567</p>
+			</div>
+		</div>
+	</footer>
 	<!-- Section Menu -->
 	<nav class="bottom-guide-nav" aria-label="Menu section">
 		<a class="desktop-nav-brand" href="#home" data-section="home">Nha Trang 2026</a>
