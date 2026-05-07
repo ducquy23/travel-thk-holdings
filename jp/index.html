@@ -4062,6 +4062,157 @@
 			background: rgba(255, 255, 255, 0.18);
 		}
 
+		@media (min-width: 1024px) {
+			#guide {
+				padding: 7rem 1.5rem 6rem;
+				border-top-left-radius: 4rem;
+				border-top-right-radius: 4rem;
+				text-align: left;
+			}
+
+			#guide>.relative.z-10 {
+				display: grid;
+				max-width: 1180px;
+				margin: 0 auto;
+				grid-template-columns: minmax(0, 0.82fr) minmax(520px, 1fr);
+				grid-template-areas:
+						"badge card"
+						"title card"
+						"copy card"
+						"stats card";
+				align-items: center;
+				gap: 0.85rem 2rem;
+			}
+
+			#guide .support-radar {
+				right: -90px;
+				top: -70px;
+				width: 420px;
+				height: 420px;
+				opacity: 0.68;
+			}
+
+			#guide>.relative.z-10>.inline-flex {
+				grid-area: badge;
+				justify-self: start;
+			}
+
+			#guide h2 {
+				grid-area: title;
+				margin: 0;
+				max-width: none;
+				white-space: nowrap;
+				font-size: 3.75rem;
+				line-height: 1;
+				letter-spacing: 0;
+			}
+
+			#guide p.mx-auto {
+				grid-area: copy;
+				max-width: 430px;
+				margin: 0;
+				font-size: 0.9rem;
+				line-height: 1.8;
+				text-align: left;
+			}
+
+			#guide .support-card {
+				grid-area: card;
+				border-radius: 2.35rem !important;
+				background:
+						linear-gradient(145deg, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.09)),
+						radial-gradient(circle at 86% 8%, rgba(255, 215, 0, 0.18), transparent 34%);
+				padding: 1.4rem !important;
+				box-shadow: 0 28px 72px rgba(0, 29, 53, 0.24);
+			}
+
+			#guide .support-card>.relative.z-10 {
+				display: grid;
+				grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+				grid-template-areas:
+						"hotline chips"
+						"emergency emergency";
+				gap: 1rem;
+			}
+
+			#guide .support-hotline-row {
+				grid-area: hotline;
+				min-height: 260px;
+				margin-bottom: 0;
+				flex-direction: column;
+				justify-content: space-between;
+				border-radius: 1.8rem;
+				background: rgba(255, 255, 255, 0.12);
+				border: 1px solid rgba(255, 255, 255, 0.18);
+				padding: 1.35rem;
+			}
+
+			#guide .support-card a[href^="tel"].block {
+				white-space: nowrap;
+				font-size: 2.65rem;
+				line-height: 1;
+			}
+
+			#guide .support-call-button {
+				width: 4.75rem;
+				height: 4.75rem;
+				border-radius: 1.45rem;
+				align-self: flex-end;
+			}
+
+			#guide .support-card .grid.grid-cols-2 {
+				grid-area: chips;
+				display: grid;
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+				gap: 0.85rem;
+			}
+
+			#guide .support-chip {
+				display: flex;
+				min-height: 122px;
+				flex-direction: column;
+				align-items: flex-start;
+				justify-content: space-between;
+				border-radius: 1.45rem !important;
+				background: rgba(255, 255, 255, 0.11);
+				padding: 1rem !important;
+				text-align: left;
+			}
+
+			#guide .support-chip .material-symbols-outlined {
+				font-size: 1.75rem;
+			}
+
+			#guide .support-chip p {
+				margin-top: 0;
+				line-height: 1.25;
+			}
+
+			#guide .support-card .mt-5.rounded-\[1\.5rem\] {
+				grid-area: emergency;
+				margin-top: 0;
+				border-radius: 1.6rem !important;
+				background: rgba(255, 127, 127, 0.16);
+				border-color: rgba(255, 255, 255, 0.18);
+				padding: 1rem !important;
+			}
+
+			#guide .mt-5.grid.grid-cols-3 {
+				grid-area: stats;
+				display: grid;
+				max-width: 430px;
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+				gap: 0.8rem;
+				margin-top: 1.4rem;
+			}
+
+			#guide .mt-5.grid.grid-cols-3>div {
+				border-radius: 1.25rem;
+				padding: 1rem;
+				text-align: left;
+			}
+		}
+
 		@keyframes heroContentIn {
 			from {
 				opacity: 0;
