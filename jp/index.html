@@ -2099,6 +2099,186 @@
 			animation: itineraryStickerFloat 3.6s ease-in-out infinite;
 		}
 
+		@media (min-width: 1024px) {
+			#itinerary .relative.z-10.px-6.mb-8 {
+				max-width: 1280px;
+				margin-left: auto;
+				margin-right: auto;
+				text-align: center;
+			}
+
+			#itinerary .relative.z-10.px-6.mb-8 > .flex {
+				justify-content: center;
+			}
+
+			#itinerary .relative.z-10.px-6.mb-8 p.mt-3,
+			#itinerary .relative.z-10.px-6.mb-8 .hidden.rounded-2xl {
+				display: none;
+			}
+
+			.itinerary-tabs {
+				max-width: 1280px;
+				margin-left: auto;
+				margin-right: auto;
+				margin-bottom: 2rem;
+				border-radius: 9999px;
+				background: rgba(255, 255, 255, 0.92);
+				border: 1px solid rgba(0, 123, 194, 0.1);
+				padding: 0.5rem;
+				box-shadow: 0 14px 38px rgba(0, 71, 119, 0.1);
+				overflow: visible;
+			}
+
+			.itinerary-tab {
+				min-width: 0 !important;
+				flex: 1 1 0;
+				border: 0;
+				border-radius: 9999px;
+				padding: 1rem 1.5rem;
+				text-align: center;
+				color: #516375;
+				box-shadow: none;
+			}
+
+			.itinerary-tab.is-active {
+				background: var(--brand-gradient);
+				color: #ffffff;
+				box-shadow: 0 14px 28px rgba(0, 123, 194, 0.2);
+				transform: none;
+				animation: none;
+			}
+
+			@media (hover: hover) and (pointer: fine) {
+				.itinerary-tab:hover {
+					background: var(--brand-gradient);
+					color: #ffffff;
+					box-shadow: 0 14px 28px rgba(0, 123, 194, 0.16);
+					transform: none;
+				}
+
+				.itinerary-tab:hover .itinerary-tab-date {
+					color: rgba(255, 255, 255, 0.72);
+				}
+			}
+
+			.itinerary-tab-date {
+				display: none !important;
+			}
+
+			#itinerary > .relative.z-10.px-6:not(.mb-8) {
+				max-width: 1280px;
+				margin-left: auto;
+				margin-right: auto;
+			}
+
+			.itinerary-panel.is-active {
+				display: grid;
+				grid-template-columns: minmax(320px, 0.92fr) minmax(0, 1.65fr);
+				gap: 2rem;
+				align-items: stretch;
+			}
+
+			.itinerary-spotlight {
+				min-height: 560px;
+				margin-bottom: 0;
+				border-radius: 2rem;
+				padding: 2rem;
+				display: flex;
+				flex-direction: column;
+				justify-content: flex-start;
+				box-shadow: 0 28px 70px rgba(0, 71, 119, 0.18);
+			}
+
+			.itinerary-spotlight > p:first-of-type {
+				color: rgba(255, 255, 255, 0.82);
+				font-size: 0.78rem;
+			}
+
+			.itinerary-spotlight h3 {
+				margin-top: 1rem;
+				font-size: clamp(2rem, 3vw, 3rem);
+				line-height: 1.08;
+			}
+
+			.itinerary-spotlight p.mt-3 {
+				max-width: 28rem;
+				margin-top: 1.5rem;
+				color: rgba(255, 255, 255, 0.82);
+				font-size: 1rem;
+				line-height: 1.75;
+			}
+
+			.itinerary-track {
+				display: grid;
+				grid-template-columns: minmax(0, 1fr);
+				gap: 1.5rem;
+				padding: 1.5rem !important;
+				border-radius: 2rem;
+				background: rgba(255, 255, 255, 0.9);
+				border: 1px solid rgba(0, 123, 194, 0.12);
+				box-shadow: 0 22px 54px rgba(0, 71, 119, 0.1);
+			}
+
+			.itinerary-track::before,
+			.itinerary-track::after,
+			.itinerary-node {
+				display: none !important;
+			}
+
+			.itinerary-card {
+				grid-column: auto;
+				display: grid;
+				grid-template-columns: 4rem minmax(0, 1fr);
+				column-gap: 1.25rem;
+				align-items: center;
+				min-height: 128px;
+				border-radius: 1.5rem;
+				background: rgba(247, 252, 255, 0.95);
+				box-shadow: none;
+			}
+
+			.itinerary-card::before {
+				display: none;
+			}
+
+			.itinerary-card:hover {
+				transform: none;
+				box-shadow: 0 14px 32px rgba(0, 71, 119, 0.1);
+			}
+
+			.itinerary-card-icon {
+				position: static;
+				grid-row: 1 / span 3;
+				width: 3.5rem;
+				height: 3.5rem;
+				border-radius: 1rem;
+				background: #ffffff;
+				box-shadow: 0 8px 18px rgba(0, 71, 119, 0.12);
+				animation: none;
+			}
+
+			.itinerary-card > span.inline-flex {
+				width: fit-content;
+				background: transparent;
+				padding: 0;
+				color: #FF7F7F;
+				font-size: 0.78rem;
+				letter-spacing: 0.16em;
+			}
+
+			.itinerary-card h4 {
+				margin-top: 0.25rem;
+				padding-right: 0;
+				color: #12324A;
+				font-size: 1.25rem;
+			}
+
+			.itinerary-card p {
+				margin-top: 0.55rem;
+				font-size: 0.95rem;
+			}
+		}
+
 		@keyframes itineraryStickerFloat {
 
 			0%,
