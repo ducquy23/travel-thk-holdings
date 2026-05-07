@@ -1470,26 +1470,52 @@
 
 			#stay .stay-card > .relative.z-10 {
 				display: grid;
-				grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-				gap: 1.25rem 1.5rem;
+				grid-template-columns: repeat(6, minmax(0, 1fr));
+				gap: 1rem;
 				padding: 1.75rem;
 			}
 
-			#stay .stay-copy,
-			#stay .stay-location,
+			#stay .stay-times {
+				grid-column: span 3;
+				margin-top: 0;
+			}
+
+			#stay .stay-amenities {
+				grid-column: span 3;
+				margin-top: 0;
+			}
+
+			#stay .stay-notes {
+				grid-column: span 4;
+				margin-top: 0;
+			}
+
+			#stay .stay-location {
+				grid-column: span 2;
+				min-height: 100%;
+				margin-top: 0;
+			}
+
 			#stay .stay-link {
-				grid-column: 1;
+				grid-column: 1 / -1;
+				margin-top: 0;
 			}
 
 			#stay .stay-times,
-			#stay .stay-amenities {
-				grid-column: 2;
-				margin-top: 0;
+			#stay .stay-amenities,
+			#stay .stay-notes {
+				align-self: stretch;
 			}
 
-			#stay .stay-location,
-			#stay .stay-link {
-				margin-top: 0;
+			#stay .stay-notes {
+				display: grid;
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+				gap: 1rem;
+			}
+
+			#stay .stay-location > .flex {
+				height: 100%;
+				align-items: center;
 			}
 		}
 
@@ -4764,9 +4790,6 @@
 					</div>
 				</div>
 				<div class="relative z-10 p-6">
-					<p class="stay-copy font-body-md text-on-surface-variant text-sm leading-relaxed">
-						静かな入り江に位置するリゾート。天然海水プールと落ち着いた空間で、海辺の滞在を楽しめます。
-					</p>
 					<div class="stay-times mt-6 grid grid-cols-2 gap-3">
 						<div
 								class="stay-time-card rounded-2xl bg-surface-container-low p-4 border border-primary/10">
@@ -4811,6 +4834,23 @@
 									  data-icon="beach_access">beach_access</span>
 							<span class="text-[10px] font-black uppercase tracking-wider text-primary">Private
 									Bay</span>
+						</div>
+					</div>
+					<div class="stay-notes mt-6 hidden grid-cols-3 gap-3">
+						<div class="rounded-2xl bg-surface-container-low p-4 border border-primary/10">
+							<p class="text-[10px] font-black uppercase tracking-widest text-on-surface-variant">Stay</p>
+							<p class="mt-1 font-headline-md text-lg leading-tight text-primary">3 nights</p>
+							<p class="mt-1 text-xs leading-relaxed text-on-surface-variant">06-09/07/2026</p>
+						</div>
+						<div class="rounded-2xl bg-surface-container-low p-4 border border-primary/10">
+							<p class="text-[10px] font-black uppercase tracking-widest text-on-surface-variant">Meet</p>
+							<p class="mt-1 font-headline-md text-lg leading-tight text-primary">Main lobby</p>
+							<p class="mt-1 text-xs leading-relaxed text-on-surface-variant">Group meeting point before transfers.</p>
+						</div>
+						<div class="rounded-2xl bg-surface-container-low p-4 border border-primary/10">
+							<p class="text-[10px] font-black uppercase tracking-widest text-on-surface-variant">Space</p>
+							<p class="mt-1 font-headline-md text-lg leading-tight text-primary">Private bay</p>
+							<p class="mt-1 text-xs leading-relaxed text-on-surface-variant">Good for rest after scheduled activities.</p>
 						</div>
 					</div>
 					<div class="stay-location mt-6 rounded-[1.5rem] bg-primary p-5 text-white">

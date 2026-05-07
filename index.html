@@ -1470,26 +1470,52 @@
 
 			#stay .stay-card > .relative.z-10 {
 				display: grid;
-				grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-				gap: 1.25rem 1.5rem;
+				grid-template-columns: repeat(6, minmax(0, 1fr));
+				gap: 1rem;
 				padding: 1.75rem;
 			}
 
-			#stay .stay-copy,
-			#stay .stay-location,
+			#stay .stay-times {
+				grid-column: span 3;
+				margin-top: 0;
+			}
+
+			#stay .stay-amenities {
+				grid-column: span 3;
+				margin-top: 0;
+			}
+
+			#stay .stay-notes {
+				grid-column: span 4;
+				margin-top: 0;
+			}
+
+			#stay .stay-location {
+				grid-column: span 2;
+				min-height: 100%;
+				margin-top: 0;
+			}
+
 			#stay .stay-link {
-				grid-column: 1;
+				grid-column: 1 / -1;
+				margin-top: 0;
 			}
 
 			#stay .stay-times,
-			#stay .stay-amenities {
-				grid-column: 2;
-				margin-top: 0;
+			#stay .stay-amenities,
+			#stay .stay-notes {
+				align-self: stretch;
 			}
 
-			#stay .stay-location,
-			#stay .stay-link {
-				margin-top: 0;
+			#stay .stay-notes {
+				display: grid;
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+				gap: 1rem;
+			}
+
+			#stay .stay-location > .flex {
+				height: 100%;
+				align-items: center;
 			}
 		}
 
@@ -2071,6 +2097,173 @@
 			border: 1px solid rgba(255, 255, 255, 0.22);
 			backdrop-filter: blur(10px);
 			animation: itineraryStickerFloat 3.6s ease-in-out infinite;
+		}
+
+		@media (min-width: 1024px) {
+			#itinerary .relative.z-10.px-6.mb-8 {
+				max-width: 1280px;
+				margin-left: auto;
+				margin-right: auto;
+				text-align: center;
+			}
+
+			#itinerary .relative.z-10.px-6.mb-8 > .flex {
+				justify-content: center;
+			}
+
+			#itinerary .relative.z-10.px-6.mb-8 p.mt-3,
+			#itinerary .relative.z-10.px-6.mb-8 .hidden.rounded-2xl {
+				display: none;
+			}
+
+			.itinerary-tabs {
+				max-width: 1280px;
+				margin-left: auto;
+				margin-right: auto;
+				margin-bottom: 2rem;
+				border-radius: 9999px;
+				background: rgba(255, 255, 255, 0.92);
+				border: 1px solid rgba(0, 123, 194, 0.1);
+				padding: 0.5rem;
+				box-shadow: 0 14px 38px rgba(0, 71, 119, 0.1);
+				overflow: visible;
+			}
+
+			.itinerary-tab {
+				min-width: 0 !important;
+				flex: 1 1 0;
+				border: 0;
+				border-radius: 9999px;
+				padding: 1rem 1.5rem;
+				text-align: center;
+				color: #516375;
+				box-shadow: none;
+			}
+
+			.itinerary-tab.is-active {
+				background: #007BC2;
+				color: #ffffff;
+				box-shadow: 0 14px 28px rgba(0, 123, 194, 0.2);
+				transform: none;
+				animation: none;
+			}
+
+			.itinerary-tab-date {
+				display: none !important;
+			}
+
+			#itinerary > .relative.z-10.px-6:not(.mb-8) {
+				max-width: 1280px;
+				margin-left: auto;
+				margin-right: auto;
+			}
+
+			.itinerary-panel.is-active {
+				display: grid;
+				grid-template-columns: minmax(320px, 0.92fr) minmax(0, 1.65fr);
+				gap: 2rem;
+				align-items: stretch;
+			}
+
+			.itinerary-spotlight {
+				min-height: 560px;
+				margin-bottom: 0;
+				border-radius: 2rem;
+				padding: 2rem;
+				display: flex;
+				flex-direction: column;
+				justify-content: flex-start;
+				box-shadow: 0 28px 70px rgba(0, 71, 119, 0.18);
+			}
+
+			.itinerary-spotlight > p:first-of-type {
+				color: rgba(255, 255, 255, 0.82);
+				font-size: 0.78rem;
+			}
+
+			.itinerary-spotlight h3 {
+				margin-top: 1rem;
+				font-size: clamp(2rem, 3vw, 3rem);
+				line-height: 1.08;
+			}
+
+			.itinerary-spotlight p.mt-3 {
+				max-width: 28rem;
+				margin-top: 1.5rem;
+				color: rgba(255, 255, 255, 0.82);
+				font-size: 1rem;
+				line-height: 1.75;
+			}
+
+			.itinerary-track {
+				display: grid;
+				grid-template-columns: minmax(0, 1fr);
+				gap: 1.5rem;
+				padding: 1.5rem !important;
+				border-radius: 2rem;
+				background: rgba(255, 255, 255, 0.9);
+				border: 1px solid rgba(0, 123, 194, 0.12);
+				box-shadow: 0 22px 54px rgba(0, 71, 119, 0.1);
+			}
+
+			.itinerary-track::before,
+			.itinerary-track::after,
+			.itinerary-node {
+				display: none !important;
+			}
+
+			.itinerary-card {
+				grid-column: auto;
+				display: grid;
+				grid-template-columns: 4rem minmax(0, 1fr);
+				column-gap: 1.25rem;
+				align-items: center;
+				min-height: 128px;
+				border-radius: 1.5rem;
+				background: rgba(247, 252, 255, 0.95);
+				box-shadow: none;
+			}
+
+			.itinerary-card::before {
+				display: none;
+			}
+
+			.itinerary-card:hover {
+				transform: none;
+				box-shadow: 0 14px 32px rgba(0, 71, 119, 0.1);
+			}
+
+			.itinerary-card-icon {
+				position: static;
+				grid-row: 1 / span 3;
+				width: 3.5rem;
+				height: 3.5rem;
+				border-radius: 1rem;
+				background: #ffffff;
+				box-shadow: 0 8px 18px rgba(0, 71, 119, 0.12);
+				animation: none;
+			}
+
+			.itinerary-card > span.inline-flex {
+				width: fit-content;
+				background: transparent;
+				padding: 0;
+				color: #FF7F7F;
+				font-size: 0.78rem;
+				letter-spacing: 0.16em;
+			}
+
+			.itinerary-card h4 {
+				margin-top: 0.25rem;
+				padding-right: 0;
+				color: #12324A;
+				font-size: 1.25rem;
+			}
+
+			.itinerary-card p {
+				margin-top: 0.55rem;
+				font-size: 0.95rem;
+			}
 		}
 
 		@keyframes itineraryStickerFloat {
@@ -4774,10 +4967,6 @@
 					</div>
 				</div>
 				<div class="relative z-10 p-6">
-					<p class="stay-copy font-body-md text-on-surface-variant text-sm leading-relaxed">
-						Nép mình bên vịnh nhỏ biệt lập, resort có hồ bơi nước mặn tự nhiên, không gian yên tĩnh và
-						nhiều góc nghỉ dưỡng sát biển.
-					</p>
 					<div class="stay-times mt-6 grid grid-cols-2 gap-3">
 						<div
 								class="stay-time-card rounded-2xl bg-surface-container-low p-4 border border-primary/10">
@@ -4822,6 +5011,23 @@
 									  data-icon="beach_access">beach_access</span>
 							<span class="text-[10px] font-black uppercase tracking-wider text-primary">Private
 									Bay</span>
+						</div>
+					</div>
+					<div class="stay-notes mt-6 hidden grid-cols-3 gap-3">
+						<div class="rounded-2xl bg-surface-container-low p-4 border border-primary/10">
+							<p class="text-[10px] font-black uppercase tracking-widest text-on-surface-variant">Lưu trú</p>
+							<p class="mt-1 font-headline-md text-lg leading-tight text-primary">3 đêm</p>
+							<p class="mt-1 text-xs leading-relaxed text-on-surface-variant">06-09/07/2026</p>
+						</div>
+						<div class="rounded-2xl bg-surface-container-low p-4 border border-primary/10">
+							<p class="text-[10px] font-black uppercase tracking-widest text-on-surface-variant">Tập trung</p>
+							<p class="mt-1 font-headline-md text-lg leading-tight text-primary">Sảnh chính</p>
+							<p class="mt-1 text-xs leading-relaxed text-on-surface-variant">Điểm hẹn khi di chuyển theo đoàn.</p>
+						</div>
+						<div class="rounded-2xl bg-surface-container-low p-4 border border-primary/10">
+							<p class="text-[10px] font-black uppercase tracking-widest text-on-surface-variant">Không gian</p>
+							<p class="mt-1 font-headline-md text-lg leading-tight text-primary">Biển riêng</p>
+							<p class="mt-1 text-xs leading-relaxed text-on-surface-variant">Phù hợp nghỉ ngơi sau lịch trình.</p>
 						</div>
 					</div>
 					<div class="stay-location mt-6 rounded-[1.5rem] bg-primary p-5 text-white">
