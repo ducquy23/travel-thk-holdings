@@ -3625,6 +3625,258 @@
 			}
 		}
 
+		@media (min-width: 1024px) {
+			#preparation {
+				padding-top: 7rem;
+				padding-bottom: 7rem;
+			}
+
+			#preparation>.relative.z-10.px-6.mb-8,
+			#preparation>.relative.z-10.px-6.space-y-5 {
+				max-width: 1180px;
+				margin-left: auto;
+				margin-right: auto;
+				padding-left: 1.5rem;
+				padding-right: 1.5rem;
+			}
+
+			#preparation>.relative.z-10.px-6.mb-8 {
+				margin-bottom: 2rem;
+				text-align: center;
+			}
+
+			#preparation h2 {
+				font-size: 2.75rem;
+				line-height: 1.06;
+			}
+
+			#preparation .prep-visual-board {
+				border-color: rgba(0, 123, 194, 0.14);
+				background:
+						linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(247, 252, 255, 0.88)),
+						radial-gradient(circle at 12% 12%, rgba(0, 123, 194, 0.12), transparent 30%),
+						radial-gradient(circle at 86% 16%, rgba(255, 215, 0, 0.18), transparent 28%);
+				box-shadow: 0 28px 70px rgba(0, 71, 119, 0.13);
+				padding: 1.5rem !important;
+			}
+
+			#preparation .prep-visual-board::before {
+				background-image:
+						linear-gradient(rgba(0, 123, 194, 0.07) 1px, transparent 1px),
+						linear-gradient(90deg, rgba(0, 123, 194, 0.07) 1px, transparent 1px);
+				mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.42), transparent 84%);
+			}
+
+			#preparation .prep-visual-board>.relative.z-10 {
+				display: grid;
+				grid-template-columns: minmax(300px, 0.74fr) minmax(0, 1.26fr);
+				grid-template-areas:
+						"hero itemLabel"
+						"hero items"
+						"hero meter"
+						"bagLabel bagLabel"
+						"bags bags";
+				gap: 1rem 1.25rem;
+			}
+
+			#preparation .prep-board-hero {
+				grid-area: hero;
+				display: flex;
+				min-height: 430px;
+				flex-direction: column;
+				justify-content: space-between;
+				padding: 1.75rem !important;
+				background:
+						var(--brand-gradient),
+						radial-gradient(circle at 82% 22%, rgba(255, 215, 0, 0.46), transparent 30%);
+			}
+
+			#preparation .prep-board-hero h3 {
+				font-size: 2.35rem;
+				line-height: 1.08;
+			}
+
+			#preparation .prep-board-hero .grid {
+				grid-template-columns: 1fr;
+				text-align: left;
+			}
+
+			#preparation .prep-board-hero .grid span {
+				padding: 0.85rem 1rem;
+			}
+
+			#preparation .prep-board-hero+.mt-5.flex {
+				grid-area: itemLabel;
+				margin-top: 0;
+			}
+
+			#preparation .prep-section-label {
+				background: rgba(0, 123, 194, 0.08);
+				color: #007BC2;
+				border-color: rgba(0, 123, 194, 0.16);
+				box-shadow: none;
+			}
+
+			#preparation .prep-scroll-button {
+				display: none;
+			}
+
+			#preparation .prep-scroll-strip {
+				grid-area: items;
+				display: grid !important;
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+				gap: 0.85rem;
+				overflow: visible;
+				padding: 0;
+				margin-top: 0;
+				cursor: default;
+				scroll-snap-type: none;
+			}
+
+			#preparation .prep-mini-card {
+				display: grid;
+				grid-template-columns: 76px minmax(0, 1fr);
+				grid-template-rows: auto auto;
+				align-items: center;
+				min-width: 0 !important;
+				min-height: 142px;
+				border-color: rgba(0, 123, 194, 0.12);
+				background: rgba(255, 255, 255, 0.86);
+				box-shadow: 0 14px 34px rgba(0, 71, 119, 0.1);
+				text-align: left;
+				padding: 1rem !important;
+			}
+
+			#preparation .prep-mini-card img {
+				grid-row: 1 / span 2;
+				height: 72px !important;
+				width: 72px;
+				object-fit: contain;
+			}
+
+			#preparation .prep-mini-card h3 {
+				align-self: end;
+				font-size: 0.98rem;
+				line-height: 1.2;
+			}
+
+			#preparation .prep-mini-card p {
+				align-self: start;
+				margin-top: 0.35rem;
+				font-size: 0.72rem;
+			}
+
+			#preparation .prep-mini-card:hover,
+			#preparation .prep-scroll-strip.is-auto-sliding .prep-mini-card.is-active {
+				transform: translateY(-3px);
+			}
+
+			#preparation .prep-scroll-strip+.mt-3.flex {
+				grid-area: meter;
+				display: none;
+			}
+
+			#preparation .prep-section-label.mt-5 {
+				grid-area: bagLabel;
+				margin-top: 0.65rem;
+			}
+
+			#preparation .prep-section-label.mt-5+.mt-4.grid {
+				grid-area: bags;
+				display: grid;
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+				gap: 1rem;
+				margin-top: 0;
+			}
+
+			#preparation .prep-baggage-card {
+				display: flex;
+				min-height: 100%;
+				flex-direction: column;
+				justify-content: flex-start;
+				border-color: rgba(0, 123, 194, 0.12);
+				background:
+						linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(234, 247, 255, 0.72));
+				padding: 1.15rem !important;
+			}
+
+			#preparation .prep-baggage-card .carry-on-visual,
+			#preparation .prep-baggage-card .personal-item-visual,
+			#preparation .prep-counter-scene {
+				max-width: 245px;
+			}
+
+			#preparation .prep-baggage-card .carry-on-visual,
+			#preparation .prep-baggage-card .personal-item-visual {
+				margin-top: 0.4rem !important;
+			}
+
+			#preparation .prep-counter-scene {
+				margin-top: 0.5rem !important;
+			}
+
+			#preparation .carry-on-visual,
+			#preparation .personal-item-visual {
+				padding-bottom: 2.7rem;
+				padding-right: 1.6rem;
+			}
+
+			#preparation .carry-on-visual img {
+				height: 12rem !important;
+			}
+
+			#preparation .personal-item-visual img,
+			#preparation .prep-counter-scene img {
+				height: 10rem !important;
+			}
+
+			#preparation .prep-dimension-line,
+			#preparation .prep-dimension-line::before,
+			#preparation .prep-dimension-line::after {
+				transform: scale(0.72);
+			}
+
+			#preparation .carry-on-visual span,
+			#preparation .personal-item-visual span {
+				font-size: 0.7rem;
+			}
+
+			#preparation .prep-stat-row {
+				margin-top: 0.75rem;
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+				max-width: none;
+				gap: 0.45rem;
+			}
+
+			#preparation .prep-stat-chip {
+				padding: 0.62rem 0.45rem;
+			}
+
+			#preparation .prep-stat-chip b {
+				font-size: 0.78rem;
+			}
+
+			#preparation .prep-stat-chip span {
+				font-size: 0.54rem;
+			}
+
+			#preparation .prep-total-badge {
+				max-width: none;
+				margin-top: 0.85rem;
+				padding: 0.85rem !important;
+			}
+
+			#preparation .prep-baggage-card .mt-6.grid {
+				margin-top: 0.9rem;
+				gap: 0.75rem;
+				text-align: left;
+			}
+
+			#preparation .prep-baggage-card .mt-6.grid p {
+				max-width: none;
+			}
+		}
+
 		#guide {
 			isolation: isolate;
 			background:
