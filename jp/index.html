@@ -3841,6 +3841,99 @@
 				font-size: 0.7rem;
 			}
 
+			#preparation .prep-dimension-line::before,
+			#preparation .prep-dimension-line::after {
+				width: 8px;
+				height: 8px;
+				transform: rotate(45deg);
+			}
+
+			#preparation .prep-dimension-line.vertical::before,
+			#preparation .prep-dimension-line.vertical::after {
+				left: -3px;
+			}
+
+			#preparation .prep-dimension-line.depth::before,
+			#preparation .prep-dimension-line.width::before,
+			#preparation .prep-dimension-line.depth::after,
+			#preparation .prep-dimension-line.width::after {
+				top: -3px;
+			}
+
+			#preparation .carry-on-visual .prep-dimension-line.vertical {
+				right: 28px;
+				top: 42px;
+				height: 116px;
+				transform: none;
+			}
+
+			#preparation .carry-on-visual .prep-dimension-line.depth {
+				left: 46px;
+				bottom: 46px;
+				width: 64px;
+				transform: rotate(30deg);
+			}
+
+			#preparation .carry-on-visual .prep-dimension-line.width {
+				left: 116px;
+				right: auto;
+				bottom: 40px;
+				width: 76px;
+				transform: rotate(-28deg);
+			}
+
+			#preparation .carry-on-visual span:nth-of-type(1) {
+				right: 0;
+				top: 92px;
+			}
+
+			#preparation .carry-on-visual span:nth-of-type(2) {
+				left: 42px;
+				bottom: 16px;
+			}
+
+			#preparation .carry-on-visual span:nth-of-type(3) {
+				right: 34px;
+				bottom: 12px;
+			}
+
+			#preparation .personal-item-visual .prep-dimension-line.vertical {
+				right: 26px;
+				top: 42px;
+				height: 84px;
+				transform: none;
+			}
+
+			#preparation .personal-item-visual .prep-dimension-line.depth {
+				left: 44px;
+				bottom: 42px;
+				width: 62px;
+				transform: rotate(22deg);
+			}
+
+			#preparation .personal-item-visual .prep-dimension-line.width {
+				left: 112px;
+				right: auto;
+				bottom: 36px;
+				width: 86px;
+				transform: rotate(-18deg);
+			}
+
+			#preparation .personal-item-visual span:nth-of-type(1) {
+				right: -2px;
+				top: 76px;
+			}
+
+			#preparation .personal-item-visual span:nth-of-type(2) {
+				left: 36px;
+				bottom: 16px;
+			}
+
+			#preparation .personal-item-visual span:nth-of-type(3) {
+				right: 16px;
+				bottom: 12px;
+			}
+
 			#preparation .prep-stat-row {
 				margin-top: 0.75rem;
 				grid-template-columns: repeat(3, minmax(0, 1fr));
