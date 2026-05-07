@@ -2211,8 +2211,8 @@
 			.itinerary-track {
 				display: grid;
 				grid-template-columns: minmax(0, 1fr);
-				gap: 1.5rem;
-				padding: 1.5rem !important;
+				gap: 1rem;
+				padding: 1.25rem !important;
 				border-radius: 2rem;
 				background: rgba(255, 255, 255, 0.9);
 				border: 1px solid rgba(0, 123, 194, 0.12);
@@ -2228,10 +2228,10 @@
 			.itinerary-card {
 				grid-column: auto;
 				display: grid;
-				grid-template-columns: 4rem minmax(0, 1fr);
+				grid-template-columns: minmax(5rem, auto) minmax(0, 1fr);
 				column-gap: 1.25rem;
 				align-items: center;
-				min-height: 128px;
+				min-height: 108px;
 				border-radius: 1.5rem;
 				background: rgba(247, 252, 255, 0.95);
 				box-shadow: none;
@@ -2267,15 +2267,16 @@
 			}
 
 			.itinerary-card h4 {
-				margin-top: 0.25rem;
+				margin-top: 0.15rem;
 				padding-right: 0;
 				color: #12324A;
 				font-size: 1.25rem;
 			}
 
 			.itinerary-card p {
-				margin-top: 0.55rem;
+				margin-top: 0.35rem;
 				font-size: 0.95rem;
+				max-width: 42rem;
 			}
 		}
 
@@ -5236,17 +5237,33 @@
 						<span class="material-symbols-outlined text-sm" data-icon="groups">groups</span>
 					</div>
 					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="groups">groups</span>
+						</div>
 							<span
 									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">08:30
 								- 11:30</span>
 						<h4 class="mt-3 font-headline-md text-xl text-primary">ビーチチームビルディング</h4>
 						<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">チームチャレンジ、アクティビティ、集合写真を行います。</p>
 					</div>
+					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="pool">pool</span>
+						</div>
+							<span
+									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">14:30
+								- 17:00</span>
+						<h4 class="mt-3 font-headline-md text-xl text-primary">リゾートで休憩</h4>
+						<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">ビーチやプールで自由に過ごし、夜のガラに向けて準備します。</p>
+					</div>
 					<div
 							class="itinerary-node absolute left-0 top-[150px] flex h-9 w-9 items-center justify-center rounded-full bg-secondary text-white border-4 border-white">
 						<span class="material-symbols-outlined text-sm" data-icon="celebration">celebration</span>
 					</div>
 					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="celebration">celebration</span>
+						</div>
 							<span
 									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">18:30
 								- 21:30</span>
@@ -5270,17 +5287,32 @@
 						<span class="material-symbols-outlined text-sm" data-icon="sailing">sailing</span>
 					</div>
 					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="sailing">sailing</span>
+						</div>
 							<span
 									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">09:00
 								- 15:00</span>
 						<h4 class="mt-3 font-headline-md text-xl text-primary">島めぐり</h4>
 						<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">観光、海水浴、天候に応じた軽いアクティビティを楽しみます。</p>
 					</div>
+					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+						</div>
+							<span
+									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">午後</span>
+						<h4 class="mt-3 font-headline-md text-xl text-primary">ローカルグルメ</h4>
+						<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">グループごとに海鮮料理やニャチャン名物を楽しみます。</p>
+					</div>
 					<div
 							class="itinerary-node absolute left-0 top-[150px] flex h-9 w-9 items-center justify-center rounded-full bg-secondary text-white border-4 border-white">
 						<span class="material-symbols-outlined text-sm" data-icon="nightlife">nightlife</span>
 					</div>
 					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="nightlife">nightlife</span>
+						</div>
 							<span
 									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">夜</span>
 						<h4 class="mt-3 font-headline-md text-xl text-primary">自由散策</h4>
@@ -5302,10 +5334,22 @@
 						<span class="material-symbols-outlined text-sm" data-icon="luggage">luggage</span>
 					</div>
 					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="luggage">luggage</span>
+						</div>
 							<span
 									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">朝</span>
 						<h4 class="mt-3 font-headline-md text-xl text-primary">朝食・チェックアウト</h4>
 						<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">個人の荷物を確認し、リゾートでチェックアウト手続きを行います。</p>
+					</div>
+					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+						</div>
+							<span
+									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">昼</span>
+						<h4 class="mt-3 font-headline-md text-xl text-primary">お土産 &amp; 昼食</h4>
+						<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">特産品を購入し、軽めの昼食後に空港移動へ備えます。</p>
 					</div>
 					<div
 							class="itinerary-node absolute left-0 top-[150px] flex h-9 w-9 items-center justify-center rounded-full bg-secondary text-white border-4 border-white">
@@ -5313,6 +5357,9 @@
 								  data-icon="flight_takeoff">flight_takeoff</span>
 					</div>
 					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="flight_takeoff">flight_takeoff</span>
+						</div>
 							<span
 									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">14:00</span>
 						<h4 class="mt-3 font-headline-md text-xl text-primary">空港へ移動</h4>

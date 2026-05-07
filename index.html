@@ -2211,8 +2211,8 @@
 			.itinerary-track {
 				display: grid;
 				grid-template-columns: minmax(0, 1fr);
-				gap: 1.5rem;
-				padding: 1.5rem !important;
+				gap: 1rem;
+				padding: 1.25rem !important;
 				border-radius: 2rem;
 				background: rgba(255, 255, 255, 0.9);
 				border: 1px solid rgba(0, 123, 194, 0.12);
@@ -2228,10 +2228,10 @@
 			.itinerary-card {
 				grid-column: auto;
 				display: grid;
-				grid-template-columns: 4rem minmax(0, 1fr);
+				grid-template-columns: minmax(5rem, auto) minmax(0, 1fr);
 				column-gap: 1.25rem;
 				align-items: center;
-				min-height: 128px;
+				min-height: 108px;
 				border-radius: 1.5rem;
 				background: rgba(247, 252, 255, 0.95);
 				box-shadow: none;
@@ -2267,15 +2267,16 @@
 			}
 
 			.itinerary-card h4 {
-				margin-top: 0.25rem;
+				margin-top: 0.15rem;
 				padding-right: 0;
 				color: #12324A;
 				font-size: 1.25rem;
 			}
 
 			.itinerary-card p {
-				margin-top: 0.55rem;
+				margin-top: 0.35rem;
 				font-size: 0.95rem;
+				max-width: 42rem;
 			}
 		}
 
@@ -5180,7 +5181,7 @@
 			<div class="itinerary-panel is-active" data-itinerary-panel="day1" role="tabpanel"
 				 id="itinerary-panel-day1" aria-labelledby="itinerary-tab-day1">
 				<div
-						class="itinerary-spotlight mb-6 rounded-[2rem] p-6 text-white shadow-[0_20px_52px_rgba(0,123,194,0.2)]">
+						class="itinerary-spotlight rounded-[2rem] p-6 text-white shadow-[0_20px_52px_rgba(0,123,194,0.2)]">
 					<div class="itinerary-sticker">
 							<span class="material-symbols-outlined text-sm"
 								  data-icon="flight_takeoff">flight_takeoff</span>
@@ -5255,6 +5256,9 @@
 						<span class="material-symbols-outlined text-sm" data-icon="groups">groups</span>
 					</div>
 					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="groups">groups</span>
+						</div>
 							<span
 									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">08:30
 								- 11:30</span>
@@ -5262,11 +5266,25 @@
 						<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">Các thử thách đội nhóm, trò
 							chơi vận động và chụp ảnh tập thể.</p>
 					</div>
+					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="pool">pool</span>
+						</div>
+							<span
+									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">14:30
+								- 17:00</span>
+						<h4 class="mt-3 font-headline-md text-xl text-primary">Nghỉ ngơi tại resort</h4>
+						<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">Tự do tắm biển, hồ bơi hoặc
+							chuẩn bị trang phục cho chương trình Gala buổi tối.</p>
+					</div>
 					<div
 							class="itinerary-node absolute left-0 top-[150px] flex h-9 w-9 items-center justify-center rounded-full bg-secondary text-white border-4 border-white">
 						<span class="material-symbols-outlined text-sm" data-icon="celebration">celebration</span>
 					</div>
 					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="celebration">celebration</span>
+						</div>
 							<span
 									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">18:30
 								- 21:30</span>
@@ -5292,6 +5310,9 @@
 						<span class="material-symbols-outlined text-sm" data-icon="sailing">sailing</span>
 					</div>
 					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="sailing">sailing</span>
+						</div>
 							<span
 									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">09:00
 								- 15:00</span>
@@ -5299,11 +5320,24 @@
 						<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">Tham quan, tắm biển và trải
 							nghiệm các hoạt động nhẹ tùy điều kiện thời tiết.</p>
 					</div>
+					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+						</div>
+							<span
+									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">Chiều</span>
+						<h4 class="mt-3 font-headline-md text-xl text-primary">Ẩm thực địa phương</h4>
+						<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">Gợi ý thưởng thức món biển
+							hoặc đặc sản Nha Trang theo nhóm nhỏ.</p>
+					</div>
 					<div
 							class="itinerary-node absolute left-0 top-[150px] flex h-9 w-9 items-center justify-center rounded-full bg-secondary text-white border-4 border-white">
 						<span class="material-symbols-outlined text-sm" data-icon="nightlife">nightlife</span>
 					</div>
 					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="nightlife">nightlife</span>
+						</div>
 							<span
 									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">Tối</span>
 						<h4 class="mt-3 font-headline-md text-xl text-primary">Tự do khám phá</h4>
@@ -5327,11 +5361,24 @@
 						<span class="material-symbols-outlined text-sm" data-icon="luggage">luggage</span>
 					</div>
 					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="luggage">luggage</span>
+						</div>
 							<span
 									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">Sáng</span>
 						<h4 class="mt-3 font-headline-md text-xl text-primary">Ăn sáng &amp; trả phòng</h4>
 						<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">Kiểm tra hành lý cá nhân,
 							hoàn tất thủ tục trả phòng tại resort.</p>
+					</div>
+					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+						</div>
+							<span
+									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">Trưa</span>
+						<h4 class="mt-3 font-headline-md text-xl text-primary">Mua quà &amp; ăn trưa</h4>
+						<p class="mt-2 text-sm leading-relaxed text-on-surface-variant">Tự do mua đặc sản, dùng bữa
+							nhẹ và chuẩn bị tập trung ra sân bay.</p>
 					</div>
 					<div
 							class="itinerary-node absolute left-0 top-[150px] flex h-9 w-9 items-center justify-center rounded-full bg-secondary text-white border-4 border-white">
@@ -5339,6 +5386,9 @@
 								  data-icon="flight_takeoff">flight_takeoff</span>
 					</div>
 					<div class="itinerary-card rounded-[1.5rem] p-5">
+						<div class="itinerary-card-icon">
+							<span class="material-symbols-outlined" data-icon="flight_takeoff">flight_takeoff</span>
+						</div>
 							<span
 									class="inline-flex rounded-full bg-tertiary px-3 py-1 text-[10px] font-black uppercase tracking-wider text-primary">14:00</span>
 						<h4 class="mt-3 font-headline-md text-xl text-primary">Di chuyển ra sân bay</h4>
